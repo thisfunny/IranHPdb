@@ -1,0 +1,20 @@
+Source,Reported,Retrieved,Status,Scope
+NCBI Datasets global taxon 210,13330,13330,complete metadata pagination,metadata only; global records are not all Iranian
+ENA global sample metadata,14202,14202,complete metadata pagination,metadata only; global records are not all Iranian
+ENA global read_run metadata,5258,5258,complete metadata pagination,metadata only; global records are not all Iranian
+ENA global assembly metadata,9710,9710,complete metadata pagination,metadata only; global records are not all Iranian
+ENA global WGS sets,7951,7951,complete metadata pagination,metadata only; global records are not all Iranian
+ncbi_biosample,330,330,identifier search completed; see screening scope,"""Helicobacter pylori"" AND (Iran OR Iranian OR Tehran OR Teheran OR Mashhad OR Shiraz OR Isfahan OR Tabriz OR Kerman OR Sari OR Yazd OR Ardabil)"
+ncbi_bioproject,32,32,identifier search completed; see screening scope,"""Helicobacter pylori"" AND (Iran OR Iranian OR Tehran OR Teheran OR Mashhad OR Shiraz OR Isfahan OR Tabriz OR Kerman OR Sari OR Yazd OR Ardabil)"
+ncbi_sra,267,267,identifier search completed; see screening scope,"""Helicobacter pylori"" AND (Iran OR Iranian OR Tehran OR Teheran OR Mashhad OR Shiraz OR Isfahan OR Tabriz OR Kerman OR Sari OR Yazd OR Ardabil)"
+ncbi_nuccore,5817,5817,identifier search completed; see screening scope,"""Helicobacter pylori"" AND (Iran OR Iranian OR Tehran OR Teheran OR Mashhad OR Shiraz OR Isfahan OR Tabriz OR Kerman OR Sari OR Yazd OR Ardabil)"
+ncbi_pubmed,1690,1690,identifier search completed; see screening scope,"""Helicobacter pylori"" AND (Iran OR Iranian OR Tehran OR Teheran OR Mashhad OR Shiraz OR Isfahan OR Tabriz OR Kerman OR Sari OR Yazd OR Ardabil)"
+pubmed_genomics,114,114,identifier search completed; see screening scope,"""Helicobacter pylori"" AND (Iran OR Iranian) AND (genome OR genomic OR ""whole genome sequencing"")"
+legacy_wgs,3079,3079,identifier search completed; see screening scope,"txid210[Organism:exp] AND (Iran OR Iranian) AND (wgs[Properties] OR ""complete genome""[Title] OR ""complete sequence""[Title])"
+Europe PMC,1156,1156,metadata retrieved; literature screening incomplete,Helicobacter pylori Iran genome
+PubMLST,80,80,restricted public subset,Unauthenticated API limits records to submissions on/before 2024-12-31; newer data not accessed
+EnteroBase,,,worksheet HTML retrieved; genome export unresolved,https://enterobase.warwick.ac.uk/a/108555; dynamic worksheet data not retrieved
+DDBJ,,,search page reached; independent results unresolved,JavaScript search shell; INSDC metadata reconciled through NCBI/ENA
+Zenodo,,,record metadata and small accession spreadsheets retrieved,10.5281/zenodo.10048320; global 2.57 GB genome archive not downloaded
+Dryad,,,unavailable via attempted public API,10.5061/dryad.v9s4mw70c: API says identifier cannot be viewed
+Crossref,581409,100,first 100 ranked metadata matches only; not exhaustive,Helicobacter pylori Iran genome

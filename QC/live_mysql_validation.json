@@ -1,0 +1,43 @@
+{
+  "status": "passed",
+  "host": "127.0.0.1",
+  "port": 3306,
+  "created_schemas": [
+    "IranHpDB_validation_20261125_203031_157865",
+    "IranHpDB"
+  ],
+  "validated_schemas": {
+    "IranHpDB_validation_20261125_203031_157865": {
+      "counts": {
+        "Strains": 320,
+        "Genomes": 211,
+        "Sequencing": 267,
+        "References": 801,
+        "Strain_References": 1099,
+        "Master_Inventory": 320,
+        "All_Assemblies": 211
+      },
+      "all_table_and_view_values_match_sqlite": true,
+      "foreign_keys_enabled": true
+    },
+    "IranHpDB": {
+      "counts": {
+        "Strains": 320,
+        "Genomes": 211,
+        "Sequencing": 267,
+        "References": 801,
+        "Strain_References": 1099,
+        "Master_Inventory": 320,
+        "All_Assemblies": 211
+      },
+      "all_table_and_view_values_match_sqlite": true,
+      "foreign_keys_enabled": true
+    }
+  },
+  "started_utc": "2026-11-25T20:30:30.565542+00:00",
+  "server_version": "8.0.34",
+  "sql_sha256": "a831313d716dd39318e57217037417e55d99d8a85352734bc0fbe7b7f88a163e",
+  "sqlite_sha256": "d48ffa10f4fb63c08237305545c661fd4d071c37cd0c4c5fde84df98f7db8a12",
+  "production_status": "created_and_validated",
+  "finished_utc": "2026-11-25T20:30:34.240189+00:00"
+}

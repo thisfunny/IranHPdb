@@ -1,0 +1,53 @@
+IRANHPDB IN MYSQL WORKBENCH
+
+Choose this option if you want to use MySQL. For the simplest experience,
+double-click Open IranHpDB.cmd in the main folder instead. Both contain the
+same collection. IranHpDB is a standalone project.
+
+STATUS ON THE ORIGINAL LAPTOP: IranHpDB was created and validated on MySQL
+8.0.34. Every value in all five tables and both views matched SQLite.
+Existing databases were preserved. Go directly to EVERYDAY USE below.
+See QC/live_mysql_validation.json for the test record.
+The one-time setup below is only needed on another server and requires
+permission from its owner. Do not import again into the existing IranHpDB.
+
+ONE-TIME SETUP (an administrator can do this for other users)
+1. Open MySQL Workbench and open your local server connection. Enter your
+   password in Workbench, never in a chat or in an SQL file.
+2. In the left SCHEMAS panel, right-click and choose Create Schema.
+   Use IranHpDB_validation_20261125, with character set utf8mb4.
+   If that name already exists, STOP and choose a new unused name.
+   Never delete or reuse an existing schema for this import.
+3. Double-click the newly created name to make it the default (bold).
+4. File > Open SQL Script: choose Database/IranHpDB.sql from this folder.
+   Execute the whole script using the lightning-bolt button. If an error
+   appears, stop; do not treat a partially imported database as ready.
+5. Open Database/check_import.sql and execute it in the same schema.
+   Expected counts: 320 isolates, 211 genomes, 267 sequencing runs,
+   801 references, 1099 evidence links. All orphan counts must be zero.
+   These are basic checks; full value-by-value comparison remains required
+   before calling the live MySQL import validated.
+6. After validation, an administrator may repeat steps 2-5 in a NEW schema
+   named IranHpDB, only if it does not already exist. Keep existing databases.
+
+EVERYDAY USE (no SQL typing needed after setup)
+1. Open your connection in Workbench.
+2. Refresh SCHEMAS, expand IranHpDB, then expand Views.
+3. Right-click Master_Inventory and choose Select Rows - Limit 1000.
+   This displays one row per isolate. The current collection has 320 rows.
+4. Read Original_Strain_Name, Genome_Availability, Assembly_Level and
+   Genome_File. Empty cells mean information was not recorded.
+5. Use the result grid's export button to save a CSV for a spreadsheet.
+6. To find a genome, take Genome_File and find that relative location in
+   the original IranHpDB folder. MySQL stores the path, not FASTA contents.
+   The offline window provides easier search, filters and FASTA copying.
+
+USEFUL WORDS
+Schema = a named database. View = a saved table-like result.
+Isolate = one bacterial sample. FASTA = the assembled DNA sequence file.
+Raw reads only = a public sequencing record without an assembled FASTA here.
+Draft = an assembly split into pieces. Provisional = coverage still has gaps.
+
+Do not edit the collection's tables while browsing. Workbench is a general
+database editor; its privileges depend on the account used to connect.
+The offline IranHpDB window always opens its SQLite database read-only.

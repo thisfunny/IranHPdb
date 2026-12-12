@@ -1,0 +1,1000 @@
+Strain_ID,BioSample_ID,Field,Original_Value,Source_URL
+IRHP000001,SAMN17865067,geo_loc_name,"Iran: Khuzestan, Sothwestern Iran",https://www.ncbi.nlm.nih.gov/biosample/SAMN17865067
+IRHP000001,SAMN17865067,collection_date,2008-02-18,https://www.ncbi.nlm.nih.gov/biosample/SAMN17865067
+IRHP000001,SAMN17865067,isolation_source,stomach,https://www.ncbi.nlm.nih.gov/biosample/SAMN17865067
+IRHP000001,SAMN17865067,host_disease,Antral (non-atrophic) gastritis + DU,https://www.ncbi.nlm.nih.gov/biosample/SAMN17865067
+IRHP000002,SAMN17865068,geo_loc_name,"Iran: Khuzestan, Sothwestern Iran",https://www.ncbi.nlm.nih.gov/biosample/SAMN17865068
+IRHP000002,SAMN17865068,collection_date,2008-02-18,https://www.ncbi.nlm.nih.gov/biosample/SAMN17865068
+IRHP000002,SAMN17865068,isolation_source,stomach,https://www.ncbi.nlm.nih.gov/biosample/SAMN17865068
+IRHP000002,SAMN17865068,host_disease,Antral (non-atrophic) gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN17865068
+IRHP000003,SAMN17865069,geo_loc_name,"Iran: Khuzestan, Sothwestern Iran",https://www.ncbi.nlm.nih.gov/biosample/SAMN17865069
+IRHP000003,SAMN17865069,collection_date,2008-02-18,https://www.ncbi.nlm.nih.gov/biosample/SAMN17865069
+IRHP000003,SAMN17865069,isolation_source,stomach,https://www.ncbi.nlm.nih.gov/biosample/SAMN17865069
+IRHP000003,SAMN17865069,host_disease,Antral (non-atrophic) gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN17865069
+IRHP000004,SAMN17865070,geo_loc_name,"Iran: Khuzestan, Sothwestern Iran",https://www.ncbi.nlm.nih.gov/biosample/SAMN17865070
+IRHP000004,SAMN17865070,collection_date,2008-02-18,https://www.ncbi.nlm.nih.gov/biosample/SAMN17865070
+IRHP000004,SAMN17865070,isolation_source,stomach,https://www.ncbi.nlm.nih.gov/biosample/SAMN17865070
+IRHP000004,SAMN17865070,host_disease,(Non-atrophic) Gastritis + duodenitis,https://www.ncbi.nlm.nih.gov/biosample/SAMN17865070
+IRHP000005,SAMN17865071,geo_loc_name,"Iran: Khuzestan, Sothwestern Iran",https://www.ncbi.nlm.nih.gov/biosample/SAMN17865071
+IRHP000005,SAMN17865071,collection_date,2008-02-18,https://www.ncbi.nlm.nih.gov/biosample/SAMN17865071
+IRHP000005,SAMN17865071,isolation_source,stomach,https://www.ncbi.nlm.nih.gov/biosample/SAMN17865071
+IRHP000005,SAMN17865071,host_disease,Atrophic gastritis (type B),https://www.ncbi.nlm.nih.gov/biosample/SAMN17865071
+IRHP000006,SAMN17865072,geo_loc_name,"Iran: Khuzestan, Sothwestern Iran",https://www.ncbi.nlm.nih.gov/biosample/SAMN17865072
+IRHP000006,SAMN17865072,collection_date,2008-02-18,https://www.ncbi.nlm.nih.gov/biosample/SAMN17865072
+IRHP000006,SAMN17865072,isolation_source,stomach,https://www.ncbi.nlm.nih.gov/biosample/SAMN17865072
+IRHP000006,SAMN17865072,host_disease,GERD A,https://www.ncbi.nlm.nih.gov/biosample/SAMN17865072
+IRHP000007,SAMN17865073,geo_loc_name,"Iran: Khuzestan, Sothwestern Iran",https://www.ncbi.nlm.nih.gov/biosample/SAMN17865073
+IRHP000007,SAMN17865073,collection_date,2008-02-18,https://www.ncbi.nlm.nih.gov/biosample/SAMN17865073
+IRHP000007,SAMN17865073,isolation_source,stomach,https://www.ncbi.nlm.nih.gov/biosample/SAMN17865073
+IRHP000007,SAMN17865073,host_disease,Antral (non-atrophic) gastritis (bulb deformity in duodenum + nodularity in antrum),https://www.ncbi.nlm.nih.gov/biosample/SAMN17865073
+IRHP000008,SAMN19960102,geo_loc_name,Iran,https://www.ncbi.nlm.nih.gov/biosample/SAMN19960102
+IRHP000009,SAMN19960103,geo_loc_name,Iran,https://www.ncbi.nlm.nih.gov/biosample/SAMN19960103
+IRHP000010,SAMN19960104,geo_loc_name,Iran,https://www.ncbi.nlm.nih.gov/biosample/SAMN19960104
+IRHP000011,SAMN19960105,geo_loc_name,Iran,https://www.ncbi.nlm.nih.gov/biosample/SAMN19960105
+IRHP000012,SAMN38511262,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511262
+IRHP000012,SAMN38511262,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511262
+IRHP000012,SAMN38511262,host_disease,Peptic ulcer disease (PUD),https://www.ncbi.nlm.nih.gov/biosample/SAMN38511262
+IRHP000013,SAMN38511263,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511263
+IRHP000013,SAMN38511263,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511263
+IRHP000013,SAMN38511263,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511263
+IRHP000014,SAMN38511264,geo_loc_name,Iran: Golestan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511264
+IRHP000014,SAMN38511264,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511264
+IRHP000014,SAMN38511264,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511264
+IRHP000015,SAMN38511265,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511265
+IRHP000015,SAMN38511265,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511265
+IRHP000015,SAMN38511265,host_disease,Peptic ulcer disease (PUD),https://www.ncbi.nlm.nih.gov/biosample/SAMN38511265
+IRHP000016,SAMN38511266,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511266
+IRHP000016,SAMN38511266,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511266
+IRHP000016,SAMN38511266,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511266
+IRHP000017,SAMN38511267,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511267
+IRHP000017,SAMN38511267,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511267
+IRHP000017,SAMN38511267,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511267
+IRHP000018,SAMN38511268,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511268
+IRHP000018,SAMN38511268,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511268
+IRHP000018,SAMN38511268,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511268
+IRHP000019,SAMN38511269,geo_loc_name,Iran: Qom,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511269
+IRHP000019,SAMN38511269,isolation_source,"Gastric biopsy, cardia",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511269
+IRHP000019,SAMN38511269,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511269
+IRHP000020,SAMN38511270,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511270
+IRHP000020,SAMN38511270,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511270
+IRHP000020,SAMN38511270,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511270
+IRHP000021,SAMN38511271,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511271
+IRHP000021,SAMN38511271,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511271
+IRHP000021,SAMN38511271,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511271
+IRHP000022,SAMN38511272,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511272
+IRHP000022,SAMN38511272,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511272
+IRHP000022,SAMN38511272,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511272
+IRHP000023,SAMN38511273,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511273
+IRHP000023,SAMN38511273,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511273
+IRHP000023,SAMN38511273,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511273
+IRHP000024,SAMN38511274,geo_loc_name,Iran: Unknown,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511274
+IRHP000024,SAMN38511274,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511274
+IRHP000024,SAMN38511274,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511274
+IRHP000025,SAMN38511275,geo_loc_name,Iran: Kermanshah,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511275
+IRHP000025,SAMN38511275,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511275
+IRHP000025,SAMN38511275,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511275
+IRHP000026,SAMN38511276,geo_loc_name,Iran: Razavi Khorasan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511276
+IRHP000026,SAMN38511276,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511276
+IRHP000026,SAMN38511276,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511276
+IRHP000027,SAMN38511277,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511277
+IRHP000027,SAMN38511277,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511277
+IRHP000027,SAMN38511277,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511277
+IRHP000028,SAMN38511278,geo_loc_name,Iran: Semnan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511278
+IRHP000028,SAMN38511278,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511278
+IRHP000028,SAMN38511278,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511278
+IRHP000029,SAMN38511279,geo_loc_name,Iran: East Azerbaijan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511279
+IRHP000029,SAMN38511279,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511279
+IRHP000029,SAMN38511279,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511279
+IRHP000030,SAMN38511280,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511280
+IRHP000030,SAMN38511280,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511280
+IRHP000030,SAMN38511280,host_disease,Intestinal metaplasia,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511280
+IRHP000031,SAMN38511281,geo_loc_name,Iran: Lorestan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511281
+IRHP000031,SAMN38511281,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511281
+IRHP000031,SAMN38511281,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511281
+IRHP000032,SAMN38511282,geo_loc_name,Iran: Kerman,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511282
+IRHP000032,SAMN38511282,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511282
+IRHP000032,SAMN38511282,host_disease,Peptic ulcer disease (PUD),https://www.ncbi.nlm.nih.gov/biosample/SAMN38511282
+IRHP000033,SAMN38511283,geo_loc_name,Iran: Lorestan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511283
+IRHP000033,SAMN38511283,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511283
+IRHP000033,SAMN38511283,host_disease,Peptic ulcer disease (PUD),https://www.ncbi.nlm.nih.gov/biosample/SAMN38511283
+IRHP000034,SAMN38511284,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511284
+IRHP000034,SAMN38511284,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511284
+IRHP000034,SAMN38511284,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511284
+IRHP000035,SAMN38511285,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511285
+IRHP000035,SAMN38511285,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511285
+IRHP000035,SAMN38511285,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511285
+IRHP000036,SAMN38511286,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511286
+IRHP000036,SAMN38511286,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511286
+IRHP000036,SAMN38511286,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511286
+IRHP000037,SAMN38511287,geo_loc_name,Iran: Khuzestan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511287
+IRHP000037,SAMN38511287,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511287
+IRHP000037,SAMN38511287,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511287
+IRHP000038,SAMN38511288,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511288
+IRHP000038,SAMN38511288,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511288
+IRHP000038,SAMN38511288,host_disease,Peptic ulcer disease (PUD),https://www.ncbi.nlm.nih.gov/biosample/SAMN38511288
+IRHP000039,SAMN38511289,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511289
+IRHP000039,SAMN38511289,isolation_source,"Gastric biopsy, corpus",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511289
+IRHP000039,SAMN38511289,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511289
+IRHP000040,SAMN38511290,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511290
+IRHP000040,SAMN38511290,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511290
+IRHP000040,SAMN38511290,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511290
+IRHP000041,SAMN38511291,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511291
+IRHP000041,SAMN38511291,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511291
+IRHP000041,SAMN38511291,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511291
+IRHP000042,SAMN38511292,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511292
+IRHP000042,SAMN38511292,isolation_source,"Gastric biopsy, cardia",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511292
+IRHP000042,SAMN38511292,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511292
+IRHP000043,SAMN38511293,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511293
+IRHP000043,SAMN38511293,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511293
+IRHP000043,SAMN38511293,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511293
+IRHP000044,SAMN38511294,geo_loc_name,Iran: Mazandaran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511294
+IRHP000044,SAMN38511294,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511294
+IRHP000044,SAMN38511294,host_disease,Peptic ulcer disease (PUD),https://www.ncbi.nlm.nih.gov/biosample/SAMN38511294
+IRHP000045,SAMN38511295,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511295
+IRHP000045,SAMN38511295,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511295
+IRHP000045,SAMN38511295,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511295
+IRHP000046,SAMN38511296,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511296
+IRHP000046,SAMN38511296,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511296
+IRHP000046,SAMN38511296,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511296
+IRHP000047,SAMN38511297,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511297
+IRHP000047,SAMN38511297,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511297
+IRHP000047,SAMN38511297,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511297
+IRHP000048,SAMN38511298,geo_loc_name,Iran: Unknown,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511298
+IRHP000048,SAMN38511298,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511298
+IRHP000048,SAMN38511298,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511298
+IRHP000049,SAMN38511299,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511299
+IRHP000049,SAMN38511299,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511299
+IRHP000049,SAMN38511299,host_disease,Intestinal metaplasia,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511299
+IRHP000050,SAMN38511300,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511300
+IRHP000050,SAMN38511300,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511300
+IRHP000050,SAMN38511300,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511300
+IRHP000051,SAMN38511301,geo_loc_name,Iran: East Azerbaijan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511301
+IRHP000051,SAMN38511301,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511301
+IRHP000051,SAMN38511301,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511301
+IRHP000052,SAMN38511302,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511302
+IRHP000052,SAMN38511302,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511302
+IRHP000052,SAMN38511302,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511302
+IRHP000053,SAMN38511303,geo_loc_name,Iran: Ardabil,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511303
+IRHP000053,SAMN38511303,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511303
+IRHP000053,SAMN38511303,host_disease,Peptic ulcer disease (PUD),https://www.ncbi.nlm.nih.gov/biosample/SAMN38511303
+IRHP000054,SAMN38511304,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511304
+IRHP000054,SAMN38511304,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511304
+IRHP000054,SAMN38511304,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511304
+IRHP000055,SAMN38511305,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511305
+IRHP000055,SAMN38511305,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511305
+IRHP000055,SAMN38511305,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511305
+IRHP000056,SAMN38511306,geo_loc_name,Iran: Lorestan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511306
+IRHP000056,SAMN38511306,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511306
+IRHP000056,SAMN38511306,host_disease,Peptic ulcer disease (PUD),https://www.ncbi.nlm.nih.gov/biosample/SAMN38511306
+IRHP000057,SAMN38511307,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511307
+IRHP000057,SAMN38511307,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511307
+IRHP000057,SAMN38511307,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511307
+IRHP000058,SAMN38511308,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511308
+IRHP000058,SAMN38511308,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511308
+IRHP000058,SAMN38511308,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511308
+IRHP000059,SAMN38511309,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511309
+IRHP000059,SAMN38511309,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511309
+IRHP000059,SAMN38511309,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511309
+IRHP000060,SAMN38511310,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511310
+IRHP000060,SAMN38511310,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511310
+IRHP000060,SAMN38511310,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511310
+IRHP000061,SAMN38511311,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511311
+IRHP000061,SAMN38511311,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511311
+IRHP000061,SAMN38511311,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511311
+IRHP000062,SAMN38511312,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511312
+IRHP000062,SAMN38511312,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511312
+IRHP000062,SAMN38511312,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511312
+IRHP000063,SAMN38511313,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511313
+IRHP000063,SAMN38511313,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511313
+IRHP000063,SAMN38511313,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511313
+IRHP000064,SAMN38511314,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511314
+IRHP000064,SAMN38511314,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511314
+IRHP000064,SAMN38511314,host_disease,Gastroesophageal eflux disease (GERD),https://www.ncbi.nlm.nih.gov/biosample/SAMN38511314
+IRHP000065,SAMN38511315,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511315
+IRHP000065,SAMN38511315,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511315
+IRHP000065,SAMN38511315,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511315
+IRHP000066,SAMN38511316,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511316
+IRHP000066,SAMN38511316,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511316
+IRHP000066,SAMN38511316,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511316
+IRHP000067,SAMN38511317,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511317
+IRHP000067,SAMN38511317,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511317
+IRHP000067,SAMN38511317,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511317
+IRHP000068,SAMN38511318,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511318
+IRHP000068,SAMN38511318,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511318
+IRHP000068,SAMN38511318,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511318
+IRHP000069,SAMN38511319,geo_loc_name,Iran: Esfahan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511319
+IRHP000069,SAMN38511319,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511319
+IRHP000069,SAMN38511319,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511319
+IRHP000070,SAMN38511320,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511320
+IRHP000070,SAMN38511320,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511320
+IRHP000070,SAMN38511320,host_disease,Gastric cancer,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511320
+IRHP000071,SAMN38511321,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511321
+IRHP000071,SAMN38511321,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511321
+IRHP000071,SAMN38511321,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511321
+IRHP000072,SAMN38511322,geo_loc_name,Iran: Zanjan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511322
+IRHP000072,SAMN38511322,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511322
+IRHP000072,SAMN38511322,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511322
+IRHP000073,SAMN38511323,geo_loc_name,Iran: Tabriz,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511323
+IRHP000073,SAMN38511323,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511323
+IRHP000073,SAMN38511323,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511323
+IRHP000074,SAMN38511324,geo_loc_name,Iran: Lorestan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511324
+IRHP000074,SAMN38511324,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511324
+IRHP000074,SAMN38511324,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511324
+IRHP000075,SAMN38511325,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511325
+IRHP000075,SAMN38511325,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511325
+IRHP000075,SAMN38511325,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511325
+IRHP000076,SAMN38511326,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511326
+IRHP000076,SAMN38511326,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511326
+IRHP000076,SAMN38511326,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511326
+IRHP000077,SAMN38511327,geo_loc_name,Iran: Esfahan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511327
+IRHP000077,SAMN38511327,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511327
+IRHP000077,SAMN38511327,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511327
+IRHP000078,SAMN38511328,geo_loc_name,Iran: Mazandaran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511328
+IRHP000078,SAMN38511328,isolation_source,"Gastric biopsy, cardia",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511328
+IRHP000078,SAMN38511328,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511328
+IRHP000079,SAMN38511329,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511329
+IRHP000079,SAMN38511329,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511329
+IRHP000079,SAMN38511329,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511329
+IRHP000080,SAMN38511330,geo_loc_name,Iran: East Azerbaijan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511330
+IRHP000080,SAMN38511330,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511330
+IRHP000080,SAMN38511330,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511330
+IRHP000081,SAMN38511331,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511331
+IRHP000081,SAMN38511331,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511331
+IRHP000081,SAMN38511331,host_disease,Peptic ulcer disease (PUD),https://www.ncbi.nlm.nih.gov/biosample/SAMN38511331
+IRHP000082,SAMN38511332,geo_loc_name,Iran: Mazandaran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511332
+IRHP000082,SAMN38511332,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511332
+IRHP000082,SAMN38511332,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511332
+IRHP000083,SAMN38511333,geo_loc_name,Iran: Kermanshah,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511333
+IRHP000083,SAMN38511333,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511333
+IRHP000083,SAMN38511333,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511333
+IRHP000084,SAMN38511334,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511334
+IRHP000084,SAMN38511334,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511334
+IRHP000084,SAMN38511334,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511334
+IRHP000085,SAMN38511335,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511335
+IRHP000085,SAMN38511335,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511335
+IRHP000085,SAMN38511335,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511335
+IRHP000086,SAMN38511336,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511336
+IRHP000086,SAMN38511336,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511336
+IRHP000086,SAMN38511336,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511336
+IRHP000087,SAMN38511337,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511337
+IRHP000087,SAMN38511337,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511337
+IRHP000087,SAMN38511337,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511337
+IRHP000088,SAMN38511338,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511338
+IRHP000088,SAMN38511338,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511338
+IRHP000088,SAMN38511338,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511338
+IRHP000089,SAMN38511339,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511339
+IRHP000089,SAMN38511339,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511339
+IRHP000089,SAMN38511339,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511339
+IRHP000090,SAMN38511340,geo_loc_name,Iran: Unknown,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511340
+IRHP000090,SAMN38511340,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511340
+IRHP000090,SAMN38511340,host_disease,Peptic ulcer disease (PUD),https://www.ncbi.nlm.nih.gov/biosample/SAMN38511340
+IRHP000091,SAMN38511341,geo_loc_name,Iran: Kermanshah,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511341
+IRHP000091,SAMN38511341,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511341
+IRHP000091,SAMN38511341,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511341
+IRHP000092,SAMN38511342,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511342
+IRHP000092,SAMN38511342,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511342
+IRHP000092,SAMN38511342,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511342
+IRHP000093,SAMN38511343,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511343
+IRHP000093,SAMN38511343,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511343
+IRHP000093,SAMN38511343,host_disease,Gastroesophageal eflux disease (GERD),https://www.ncbi.nlm.nih.gov/biosample/SAMN38511343
+IRHP000094,SAMN38511344,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511344
+IRHP000094,SAMN38511344,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511344
+IRHP000094,SAMN38511344,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511344
+IRHP000095,SAMN38511345,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511345
+IRHP000095,SAMN38511345,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511345
+IRHP000095,SAMN38511345,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511345
+IRHP000096,SAMN38511346,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511346
+IRHP000096,SAMN38511346,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511346
+IRHP000096,SAMN38511346,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511346
+IRHP000097,SAMN38511347,geo_loc_name,Iran: Kermanshah,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511347
+IRHP000097,SAMN38511347,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511347
+IRHP000097,SAMN38511347,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511347
+IRHP000098,SAMN38511348,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511348
+IRHP000098,SAMN38511348,isolation_source,"Gastric biopsy, cardia",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511348
+IRHP000098,SAMN38511348,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511348
+IRHP000099,SAMN38511349,geo_loc_name,Iran: East Azerbaijan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511349
+IRHP000099,SAMN38511349,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511349
+IRHP000099,SAMN38511349,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511349
+IRHP000100,SAMN38511350,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511350
+IRHP000100,SAMN38511350,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511350
+IRHP000100,SAMN38511350,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511350
+IRHP000101,SAMN38511351,geo_loc_name,Iran: Razavi Khorasan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511351
+IRHP000101,SAMN38511351,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511351
+IRHP000101,SAMN38511351,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511351
+IRHP000102,SAMN38511352,geo_loc_name,Iran: Tabriz,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511352
+IRHP000102,SAMN38511352,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511352
+IRHP000102,SAMN38511352,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511352
+IRHP000103,SAMN38511353,geo_loc_name,Iran: Mazandaran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511353
+IRHP000103,SAMN38511353,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511353
+IRHP000103,SAMN38511353,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511353
+IRHP000104,SAMN38511354,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511354
+IRHP000104,SAMN38511354,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511354
+IRHP000104,SAMN38511354,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511354
+IRHP000105,SAMN38511355,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511355
+IRHP000105,SAMN38511355,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511355
+IRHP000105,SAMN38511355,host_disease,Healthy,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511355
+IRHP000106,SAMN38511356,geo_loc_name,Iran: Guilan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511356
+IRHP000106,SAMN38511356,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511356
+IRHP000106,SAMN38511356,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511356
+IRHP000107,SAMN38511357,geo_loc_name,Iran: Guilan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511357
+IRHP000107,SAMN38511357,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511357
+IRHP000107,SAMN38511357,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511357
+IRHP000108,SAMN38511358,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511358
+IRHP000108,SAMN38511358,isolation_source,"Gastric biopsy, corpus",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511358
+IRHP000108,SAMN38511358,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511358
+IRHP000109,SAMN38511359,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511359
+IRHP000109,SAMN38511359,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511359
+IRHP000109,SAMN38511359,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511359
+IRHP000110,SAMN38511360,geo_loc_name,Iran: Alborz,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511360
+IRHP000110,SAMN38511360,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511360
+IRHP000110,SAMN38511360,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511360
+IRHP000111,SAMN38511361,geo_loc_name,Iran: Mazandaran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511361
+IRHP000111,SAMN38511361,isolation_source,"Gastric biopsy, cardia",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511361
+IRHP000111,SAMN38511361,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511361
+IRHP000112,SAMN38511362,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511362
+IRHP000112,SAMN38511362,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511362
+IRHP000112,SAMN38511362,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511362
+IRHP000113,SAMN38511363,geo_loc_name,Iran: Khuzestan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511363
+IRHP000113,SAMN38511363,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511363
+IRHP000113,SAMN38511363,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511363
+IRHP000114,SAMN38511364,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511364
+IRHP000114,SAMN38511364,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511364
+IRHP000114,SAMN38511364,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511364
+IRHP000115,SAMN38511365,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511365
+IRHP000115,SAMN38511365,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511365
+IRHP000115,SAMN38511365,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511365
+IRHP000116,SAMN38511366,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511366
+IRHP000116,SAMN38511366,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511366
+IRHP000116,SAMN38511366,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511366
+IRHP000117,SAMN38511367,geo_loc_name,Iran: Esfahan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511367
+IRHP000117,SAMN38511367,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511367
+IRHP000117,SAMN38511367,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511367
+IRHP000118,SAMN38511368,geo_loc_name,Iran: Ardabil,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511368
+IRHP000118,SAMN38511368,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511368
+IRHP000118,SAMN38511368,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511368
+IRHP000119,SAMN38511369,geo_loc_name,Iran: Kurdistan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511369
+IRHP000119,SAMN38511369,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511369
+IRHP000119,SAMN38511369,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511369
+IRHP000120,SAMN38511370,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511370
+IRHP000120,SAMN38511370,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511370
+IRHP000120,SAMN38511370,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511370
+IRHP000121,SAMN38511371,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511371
+IRHP000121,SAMN38511371,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511371
+IRHP000121,SAMN38511371,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511371
+IRHP000122,SAMN38511372,geo_loc_name,Iran: Kurdistan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511372
+IRHP000122,SAMN38511372,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511372
+IRHP000122,SAMN38511372,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511372
+IRHP000123,SAMN38511373,geo_loc_name,Iran: Khuzestan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511373
+IRHP000123,SAMN38511373,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511373
+IRHP000123,SAMN38511373,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511373
+IRHP000124,SAMN38511374,geo_loc_name,Iran: Guilan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511374
+IRHP000124,SAMN38511374,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511374
+IRHP000124,SAMN38511374,host_disease,Gastric cancer,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511374
+IRHP000125,SAMN38511375,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511375
+IRHP000125,SAMN38511375,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511375
+IRHP000125,SAMN38511375,host_disease,Peptic ulcer disease (PUD),https://www.ncbi.nlm.nih.gov/biosample/SAMN38511375
+IRHP000126,SAMN38511376,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511376
+IRHP000126,SAMN38511376,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511376
+IRHP000126,SAMN38511376,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511376
+IRHP000127,SAMN38511377,geo_loc_name,Iran: Esfahan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511377
+IRHP000127,SAMN38511377,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511377
+IRHP000127,SAMN38511377,host_disease,Peptic ulcer disease (PUD),https://www.ncbi.nlm.nih.gov/biosample/SAMN38511377
+IRHP000128,SAMN38511378,geo_loc_name,Iran: Khuzestan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511378
+IRHP000128,SAMN38511378,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511378
+IRHP000128,SAMN38511378,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511378
+IRHP000129,SAMN38511379,geo_loc_name,Iran: Guilan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511379
+IRHP000129,SAMN38511379,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511379
+IRHP000129,SAMN38511379,host_disease,Gastric cancer,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511379
+IRHP000130,SAMN38511380,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511380
+IRHP000130,SAMN38511380,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511380
+IRHP000130,SAMN38511380,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511380
+IRHP000131,SAMN38511381,geo_loc_name,Iran: Khuzestan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511381
+IRHP000131,SAMN38511381,isolation_source,"Gastric biopsy, corpus",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511381
+IRHP000131,SAMN38511381,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511381
+IRHP000132,SAMN38511382,geo_loc_name,Iran: Esfahan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511382
+IRHP000132,SAMN38511382,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511382
+IRHP000132,SAMN38511382,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511382
+IRHP000133,SAMN38511383,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511383
+IRHP000133,SAMN38511383,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511383
+IRHP000133,SAMN38511383,host_disease,Peptic ulcer disease (PUD),https://www.ncbi.nlm.nih.gov/biosample/SAMN38511383
+IRHP000134,SAMN38511384,geo_loc_name,Iran: Mazandaran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511384
+IRHP000134,SAMN38511384,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511384
+IRHP000134,SAMN38511384,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511384
+IRHP000135,SAMN38511385,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511385
+IRHP000135,SAMN38511385,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511385
+IRHP000135,SAMN38511385,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511385
+IRHP000136,SAMN38511386,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511386
+IRHP000136,SAMN38511386,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511386
+IRHP000136,SAMN38511386,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511386
+IRHP000137,SAMN38511387,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511387
+IRHP000137,SAMN38511387,isolation_source,"Gastric biopsy, corpus",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511387
+IRHP000137,SAMN38511387,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511387
+IRHP000138,SAMN38511388,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511388
+IRHP000138,SAMN38511388,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511388
+IRHP000138,SAMN38511388,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511388
+IRHP000139,SAMN38511389,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511389
+IRHP000139,SAMN38511389,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511389
+IRHP000139,SAMN38511389,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511389
+IRHP000140,SAMN38511390,geo_loc_name,Iran: Lorestan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511390
+IRHP000140,SAMN38511390,isolation_source,"Gastric biopsy, corpus",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511390
+IRHP000140,SAMN38511390,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511390
+IRHP000141,SAMN38511391,geo_loc_name,Iran: Mazandaran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511391
+IRHP000141,SAMN38511391,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511391
+IRHP000141,SAMN38511391,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511391
+IRHP000142,SAMN38511392,geo_loc_name,Iran: Guilan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511392
+IRHP000142,SAMN38511392,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511392
+IRHP000142,SAMN38511392,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511392
+IRHP000143,SAMN38511393,geo_loc_name,Iran: Esfahan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511393
+IRHP000143,SAMN38511393,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511393
+IRHP000143,SAMN38511393,host_disease,Peptic ulcer disease (PUD),https://www.ncbi.nlm.nih.gov/biosample/SAMN38511393
+IRHP000144,SAMN38511394,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511394
+IRHP000144,SAMN38511394,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511394
+IRHP000144,SAMN38511394,host_disease,Peptic ulcer disease (PUD),https://www.ncbi.nlm.nih.gov/biosample/SAMN38511394
+IRHP000145,SAMN38511395,geo_loc_name,Iran: Razavi Khorasan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511395
+IRHP000145,SAMN38511395,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511395
+IRHP000145,SAMN38511395,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511395
+IRHP000146,SAMN38511396,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511396
+IRHP000146,SAMN38511396,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511396
+IRHP000146,SAMN38511396,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511396
+IRHP000147,SAMN38511397,geo_loc_name,Iran: Qom,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511397
+IRHP000147,SAMN38511397,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511397
+IRHP000147,SAMN38511397,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511397
+IRHP000148,SAMN38511398,geo_loc_name,Iran: Mazandaran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511398
+IRHP000148,SAMN38511398,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511398
+IRHP000148,SAMN38511398,host_disease,Peptic ulcer disease (PUD),https://www.ncbi.nlm.nih.gov/biosample/SAMN38511398
+IRHP000149,SAMN38511399,geo_loc_name,Iran: Khuzestan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511399
+IRHP000149,SAMN38511399,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511399
+IRHP000149,SAMN38511399,host_disease,Intestinal metaplasia,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511399
+IRHP000150,SAMN38511400,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511400
+IRHP000150,SAMN38511400,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511400
+IRHP000150,SAMN38511400,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511400
+IRHP000151,SAMN38511401,geo_loc_name,Iran: Golestan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511401
+IRHP000151,SAMN38511401,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511401
+IRHP000151,SAMN38511401,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511401
+IRHP000152,SAMN38511402,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511402
+IRHP000152,SAMN38511402,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511402
+IRHP000152,SAMN38511402,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511402
+IRHP000153,SAMN38511403,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511403
+IRHP000153,SAMN38511403,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511403
+IRHP000153,SAMN38511403,host_disease,Duodenitis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511403
+IRHP000154,SAMN38511404,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511404
+IRHP000154,SAMN38511404,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511404
+IRHP000154,SAMN38511404,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511404
+IRHP000155,SAMN38511405,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511405
+IRHP000155,SAMN38511405,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511405
+IRHP000155,SAMN38511405,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511405
+IRHP000156,SAMN38511406,geo_loc_name,Iran: Zanjan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511406
+IRHP000156,SAMN38511406,isolation_source,"Gastric biopsy, corpus",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511406
+IRHP000156,SAMN38511406,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511406
+IRHP000157,SAMN38511407,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511407
+IRHP000157,SAMN38511407,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511407
+IRHP000157,SAMN38511407,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511407
+IRHP000158,SAMN38511408,geo_loc_name,Iran: Esfahan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511408
+IRHP000158,SAMN38511408,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511408
+IRHP000158,SAMN38511408,host_disease,Peptic ulcer disease (PUD),https://www.ncbi.nlm.nih.gov/biosample/SAMN38511408
+IRHP000159,SAMN38511409,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511409
+IRHP000159,SAMN38511409,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511409
+IRHP000159,SAMN38511409,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511409
+IRHP000160,SAMN38511410,geo_loc_name,Iran: Hamadan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511410
+IRHP000160,SAMN38511410,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511410
+IRHP000160,SAMN38511410,host_disease,Healthy,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511410
+IRHP000161,SAMN38511411,geo_loc_name,Iran: Kermanshah,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511411
+IRHP000161,SAMN38511411,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511411
+IRHP000161,SAMN38511411,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511411
+IRHP000162,SAMN38511412,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511412
+IRHP000162,SAMN38511412,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511412
+IRHP000162,SAMN38511412,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511412
+IRHP000163,SAMN38511413,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511413
+IRHP000163,SAMN38511413,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511413
+IRHP000163,SAMN38511413,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511413
+IRHP000164,SAMN38511414,geo_loc_name,Iran: Lorestan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511414
+IRHP000164,SAMN38511414,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511414
+IRHP000164,SAMN38511414,host_disease,Duodenitis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511414
+IRHP000165,SAMN38511415,geo_loc_name,Iran: Ardabil,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511415
+IRHP000165,SAMN38511415,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511415
+IRHP000165,SAMN38511415,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511415
+IRHP000166,SAMN38511416,geo_loc_name,Iran: Mazandaran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511416
+IRHP000166,SAMN38511416,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511416
+IRHP000166,SAMN38511416,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511416
+IRHP000167,SAMN38511417,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511417
+IRHP000167,SAMN38511417,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511417
+IRHP000167,SAMN38511417,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511417
+IRHP000168,SAMN38511418,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511418
+IRHP000168,SAMN38511418,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511418
+IRHP000168,SAMN38511418,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511418
+IRHP000169,SAMN38511419,geo_loc_name,Iran: Lorestan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511419
+IRHP000169,SAMN38511419,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511419
+IRHP000169,SAMN38511419,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511419
+IRHP000170,SAMN38511420,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511420
+IRHP000170,SAMN38511420,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511420
+IRHP000170,SAMN38511420,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511420
+IRHP000171,SAMN38511421,geo_loc_name,Iran: East Azerbaijan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511421
+IRHP000171,SAMN38511421,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511421
+IRHP000171,SAMN38511421,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511421
+IRHP000172,SAMN38511422,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511422
+IRHP000172,SAMN38511422,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511422
+IRHP000172,SAMN38511422,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511422
+IRHP000173,SAMN38511423,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511423
+IRHP000173,SAMN38511423,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511423
+IRHP000173,SAMN38511423,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511423
+IRHP000174,SAMN38511424,geo_loc_name,Iran: Kerman,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511424
+IRHP000174,SAMN38511424,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511424
+IRHP000174,SAMN38511424,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511424
+IRHP000175,SAMN38511425,geo_loc_name,Iran: Mazandaran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511425
+IRHP000175,SAMN38511425,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511425
+IRHP000175,SAMN38511425,host_disease,Barrett's esophagus,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511425
+IRHP000176,SAMN38511426,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511426
+IRHP000176,SAMN38511426,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511426
+IRHP000176,SAMN38511426,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511426
+IRHP000177,SAMN38511427,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511427
+IRHP000177,SAMN38511427,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511427
+IRHP000177,SAMN38511427,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511427
+IRHP000178,SAMN38511428,geo_loc_name,Iran: Qazvin,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511428
+IRHP000178,SAMN38511428,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511428
+IRHP000178,SAMN38511428,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511428
+IRHP000179,SAMN38511429,geo_loc_name,Iran: Fars,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511429
+IRHP000179,SAMN38511429,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511429
+IRHP000179,SAMN38511429,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511429
+IRHP000180,SAMN38511430,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511430
+IRHP000180,SAMN38511430,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511430
+IRHP000180,SAMN38511430,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511430
+IRHP000181,SAMN38511431,geo_loc_name,Iran: Esfahan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511431
+IRHP000181,SAMN38511431,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511431
+IRHP000181,SAMN38511431,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511431
+IRHP000182,SAMN38511432,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511432
+IRHP000182,SAMN38511432,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511432
+IRHP000182,SAMN38511432,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511432
+IRHP000183,SAMN38511433,geo_loc_name,Iran: Qazvin,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511433
+IRHP000183,SAMN38511433,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511433
+IRHP000183,SAMN38511433,host_disease,Peptic ulcer disease (PUD),https://www.ncbi.nlm.nih.gov/biosample/SAMN38511433
+IRHP000184,SAMN38511434,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511434
+IRHP000184,SAMN38511434,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511434
+IRHP000184,SAMN38511434,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511434
+IRHP000185,SAMN38511435,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511435
+IRHP000185,SAMN38511435,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511435
+IRHP000185,SAMN38511435,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511435
+IRHP000186,SAMN38511436,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511436
+IRHP000186,SAMN38511436,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511436
+IRHP000186,SAMN38511436,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511436
+IRHP000187,SAMN38511437,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511437
+IRHP000187,SAMN38511437,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511437
+IRHP000187,SAMN38511437,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511437
+IRHP000188,SAMN38511438,geo_loc_name,Iran: Yazd,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511438
+IRHP000188,SAMN38511438,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511438
+IRHP000188,SAMN38511438,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511438
+IRHP000189,SAMN38511439,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511439
+IRHP000189,SAMN38511439,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511439
+IRHP000189,SAMN38511439,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511439
+IRHP000190,SAMN38511440,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511440
+IRHP000190,SAMN38511440,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511440
+IRHP000190,SAMN38511440,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511440
+IRHP000191,SAMN38511441,geo_loc_name,Iran: Khuzestan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511441
+IRHP000191,SAMN38511441,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511441
+IRHP000191,SAMN38511441,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511441
+IRHP000192,SAMN38511442,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511442
+IRHP000192,SAMN38511442,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511442
+IRHP000192,SAMN38511442,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511442
+IRHP000193,SAMN38511443,geo_loc_name,Iran: Kermanshah,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511443
+IRHP000193,SAMN38511443,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511443
+IRHP000193,SAMN38511443,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511443
+IRHP000194,SAMN38511444,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511444
+IRHP000194,SAMN38511444,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511444
+IRHP000194,SAMN38511444,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511444
+IRHP000195,SAMN38511445,geo_loc_name,Iran: Guilan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511445
+IRHP000195,SAMN38511445,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511445
+IRHP000195,SAMN38511445,host_disease,Peptic ulcer disease (PUD),https://www.ncbi.nlm.nih.gov/biosample/SAMN38511445
+IRHP000196,SAMN38511446,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511446
+IRHP000196,SAMN38511446,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511446
+IRHP000196,SAMN38511446,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511446
+IRHP000197,SAMN38511447,geo_loc_name,Iran: Yazd,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511447
+IRHP000197,SAMN38511447,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511447
+IRHP000197,SAMN38511447,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511447
+IRHP000198,SAMN38511448,geo_loc_name,Iran: West Azerbaijan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511448
+IRHP000198,SAMN38511448,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511448
+IRHP000198,SAMN38511448,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511448
+IRHP000199,SAMN38511449,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511449
+IRHP000199,SAMN38511449,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511449
+IRHP000199,SAMN38511449,host_disease,Peptic ulcer disease (PUD),https://www.ncbi.nlm.nih.gov/biosample/SAMN38511449
+IRHP000200,SAMN38511450,geo_loc_name,Iran: East Azerbaijan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511450
+IRHP000200,SAMN38511450,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511450
+IRHP000200,SAMN38511450,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511450
+IRHP000201,SAMN38511451,geo_loc_name,Iran: Sistan and Baluchestan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511451
+IRHP000201,SAMN38511451,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511451
+IRHP000201,SAMN38511451,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511451
+IRHP000202,SAMN38511452,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511452
+IRHP000202,SAMN38511452,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511452
+IRHP000202,SAMN38511452,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511452
+IRHP000203,SAMN38511453,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511453
+IRHP000203,SAMN38511453,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511453
+IRHP000203,SAMN38511453,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511453
+IRHP000204,SAMN38511454,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511454
+IRHP000204,SAMN38511454,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511454
+IRHP000204,SAMN38511454,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511454
+IRHP000205,SAMN38511455,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511455
+IRHP000205,SAMN38511455,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511455
+IRHP000205,SAMN38511455,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511455
+IRHP000206,SAMN38511456,geo_loc_name,Iran: Qazvin,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511456
+IRHP000206,SAMN38511456,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511456
+IRHP000206,SAMN38511456,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511456
+IRHP000207,SAMN38511457,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511457
+IRHP000207,SAMN38511457,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511457
+IRHP000207,SAMN38511457,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511457
+IRHP000208,SAMN38511458,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511458
+IRHP000208,SAMN38511458,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511458
+IRHP000208,SAMN38511458,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511458
+IRHP000209,SAMN38511459,geo_loc_name,Iran: Markazi,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511459
+IRHP000209,SAMN38511459,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511459
+IRHP000209,SAMN38511459,host_disease,Gastric cancer,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511459
+IRHP000210,SAMN38511460,geo_loc_name,Iran: Semnan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511460
+IRHP000210,SAMN38511460,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511460
+IRHP000210,SAMN38511460,host_disease,Peptic ulcer disease (PUD),https://www.ncbi.nlm.nih.gov/biosample/SAMN38511460
+IRHP000211,SAMN38511461,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511461
+IRHP000211,SAMN38511461,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511461
+IRHP000211,SAMN38511461,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511461
+IRHP000212,SAMN38511462,geo_loc_name,Iran: Zanjan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511462
+IRHP000212,SAMN38511462,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511462
+IRHP000212,SAMN38511462,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511462
+IRHP000213,SAMN38511463,geo_loc_name,Iran: Mazandaran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511463
+IRHP000213,SAMN38511463,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511463
+IRHP000213,SAMN38511463,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511463
+IRHP000214,SAMN38511464,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511464
+IRHP000214,SAMN38511464,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511464
+IRHP000214,SAMN38511464,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511464
+IRHP000215,SAMN38511465,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511465
+IRHP000215,SAMN38511465,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511465
+IRHP000215,SAMN38511465,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511465
+IRHP000216,SAMN38511466,geo_loc_name,Iran: Lorestan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511466
+IRHP000216,SAMN38511466,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511466
+IRHP000216,SAMN38511466,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511466
+IRHP000217,SAMN38511467,geo_loc_name,Iran: Iraq,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511467
+IRHP000217,SAMN38511467,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511467
+IRHP000217,SAMN38511467,host_disease,Peptic ulcer disease (PUD),https://www.ncbi.nlm.nih.gov/biosample/SAMN38511467
+IRHP000218,SAMN38511468,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511468
+IRHP000218,SAMN38511468,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511468
+IRHP000218,SAMN38511468,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511468
+IRHP000219,SAMN38511469,geo_loc_name,Iran: Semnan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511469
+IRHP000219,SAMN38511469,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511469
+IRHP000219,SAMN38511469,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511469
+IRHP000220,SAMN38511470,geo_loc_name,Iran: Alborz,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511470
+IRHP000220,SAMN38511470,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511470
+IRHP000220,SAMN38511470,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511470
+IRHP000221,SAMN38511471,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511471
+IRHP000221,SAMN38511471,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511471
+IRHP000221,SAMN38511471,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511471
+IRHP000222,SAMN38511472,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511472
+IRHP000222,SAMN38511472,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511472
+IRHP000222,SAMN38511472,host_disease,Peptic ulcer disease (PUD),https://www.ncbi.nlm.nih.gov/biosample/SAMN38511472
+IRHP000223,SAMN38511473,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511473
+IRHP000223,SAMN38511473,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511473
+IRHP000223,SAMN38511473,host_disease,Peptic ulcer disease (PUD),https://www.ncbi.nlm.nih.gov/biosample/SAMN38511473
+IRHP000224,SAMN38511474,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511474
+IRHP000224,SAMN38511474,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511474
+IRHP000224,SAMN38511474,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511474
+IRHP000225,SAMN38511475,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511475
+IRHP000225,SAMN38511475,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511475
+IRHP000225,SAMN38511475,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511475
+IRHP000226,SAMN38511476,geo_loc_name,Iran: Mazandaran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511476
+IRHP000226,SAMN38511476,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511476
+IRHP000226,SAMN38511476,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511476
+IRHP000227,SAMN38511477,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511477
+IRHP000227,SAMN38511477,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511477
+IRHP000227,SAMN38511477,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511477
+IRHP000228,SAMN38511478,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511478
+IRHP000228,SAMN38511478,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511478
+IRHP000228,SAMN38511478,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511478
+IRHP000229,SAMN38511479,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511479
+IRHP000229,SAMN38511479,isolation_source,"Gastric biopsy, corpus",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511479
+IRHP000229,SAMN38511479,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511479
+IRHP000230,SAMN38511480,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511480
+IRHP000230,SAMN38511480,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511480
+IRHP000230,SAMN38511480,host_disease,Peptic ulcer disease (PUD),https://www.ncbi.nlm.nih.gov/biosample/SAMN38511480
+IRHP000231,SAMN38511481,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511481
+IRHP000231,SAMN38511481,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511481
+IRHP000231,SAMN38511481,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511481
+IRHP000232,SAMN38511482,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511482
+IRHP000232,SAMN38511482,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511482
+IRHP000232,SAMN38511482,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511482
+IRHP000233,SAMN38511483,geo_loc_name,Iran: Lorestan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511483
+IRHP000233,SAMN38511483,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511483
+IRHP000233,SAMN38511483,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511483
+IRHP000234,SAMN38511484,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511484
+IRHP000234,SAMN38511484,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511484
+IRHP000234,SAMN38511484,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511484
+IRHP000235,SAMN38511485,geo_loc_name,Iran: Semnan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511485
+IRHP000235,SAMN38511485,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511485
+IRHP000235,SAMN38511485,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511485
+IRHP000236,SAMN38511486,geo_loc_name,Iran: Kohgiluyeh and Boyer-Ahmad,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511486
+IRHP000236,SAMN38511486,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511486
+IRHP000236,SAMN38511486,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511486
+IRHP000237,SAMN38511487,geo_loc_name,Iran: Esfahan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511487
+IRHP000237,SAMN38511487,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511487
+IRHP000237,SAMN38511487,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511487
+IRHP000238,SAMN38511488,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511488
+IRHP000238,SAMN38511488,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511488
+IRHP000238,SAMN38511488,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511488
+IRHP000239,SAMN38511489,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511489
+IRHP000239,SAMN38511489,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511489
+IRHP000239,SAMN38511489,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511489
+IRHP000240,SAMN38511490,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511490
+IRHP000240,SAMN38511490,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511490
+IRHP000240,SAMN38511490,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511490
+IRHP000241,SAMN38511491,geo_loc_name,Iran: East Azerbaijan,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511491
+IRHP000241,SAMN38511491,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511491
+IRHP000241,SAMN38511491,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511491
+IRHP000242,SAMN38511492,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511492
+IRHP000242,SAMN38511492,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511492
+IRHP000242,SAMN38511492,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511492
+IRHP000243,SAMN38511493,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511493
+IRHP000243,SAMN38511493,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511493
+IRHP000243,SAMN38511493,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511493
+IRHP000244,SAMN38511494,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511494
+IRHP000244,SAMN38511494,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN38511494
+IRHP000244,SAMN38511494,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN38511494
+IRHP000245,SAMN39289250,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN39289250
+IRHP000245,SAMN39289250,collection_date,2021-01-18,https://www.ncbi.nlm.nih.gov/biosample/SAMN39289250
+IRHP000245,SAMN39289250,isolation_source,Gastric biopsy,https://www.ncbi.nlm.nih.gov/biosample/SAMN39289250
+IRHP000245,SAMN39289250,host_disease,gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN39289250
+IRHP000246,SAMN39323497,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN39323497
+IRHP000246,SAMN39323497,collection_date,2021-01-18,https://www.ncbi.nlm.nih.gov/biosample/SAMN39323497
+IRHP000246,SAMN39323497,isolation_source,gastric biopsy,https://www.ncbi.nlm.nih.gov/biosample/SAMN39323497
+IRHP000246,SAMN39323497,host_disease,gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN39323497
+IRHP000247,SAMN39323499,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN39323499
+IRHP000247,SAMN39323499,collection_date,2021-01-18,https://www.ncbi.nlm.nih.gov/biosample/SAMN39323499
+IRHP000247,SAMN39323499,isolation_source,gastric biopsy,https://www.ncbi.nlm.nih.gov/biosample/SAMN39323499
+IRHP000247,SAMN39323499,host_disease,gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN39323499
+IRHP000248,SAMN39330791,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN39330791
+IRHP000248,SAMN39330791,collection_date,2021-01-18,https://www.ncbi.nlm.nih.gov/biosample/SAMN39330791
+IRHP000248,SAMN39330791,isolation_source,gastric biopsy,https://www.ncbi.nlm.nih.gov/biosample/SAMN39330791
+IRHP000248,SAMN39330791,host_disease,gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN39330791
+IRHP000249,SAMN39330792,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN39330792
+IRHP000249,SAMN39330792,collection_date,2021-01-18,https://www.ncbi.nlm.nih.gov/biosample/SAMN39330792
+IRHP000249,SAMN39330792,isolation_source,gastric biopsy,https://www.ncbi.nlm.nih.gov/biosample/SAMN39330792
+IRHP000249,SAMN39330792,host_disease,gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN39330792
+IRHP000250,SAMN39330794,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN39330794
+IRHP000250,SAMN39330794,collection_date,2021-01-18,https://www.ncbi.nlm.nih.gov/biosample/SAMN39330794
+IRHP000250,SAMN39330794,isolation_source,gastric biopsy,https://www.ncbi.nlm.nih.gov/biosample/SAMN39330794
+IRHP000250,SAMN39330794,host_disease,gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN39330794
+IRHP000251,SAMN39330795,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN39330795
+IRHP000251,SAMN39330795,collection_date,2021-01-18,https://www.ncbi.nlm.nih.gov/biosample/SAMN39330795
+IRHP000251,SAMN39330795,isolation_source,gastric biopsy,https://www.ncbi.nlm.nih.gov/biosample/SAMN39330795
+IRHP000251,SAMN39330795,host_disease,gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN39330795
+IRHP000252,SAMN39330796,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN39330796
+IRHP000252,SAMN39330796,collection_date,2021-01-18,https://www.ncbi.nlm.nih.gov/biosample/SAMN39330796
+IRHP000252,SAMN39330796,isolation_source,gastric biopsy,https://www.ncbi.nlm.nih.gov/biosample/SAMN39330796
+IRHP000252,SAMN39330796,host_disease,gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN39330796
+IRHP000253,SAMN39330797,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN39330797
+IRHP000253,SAMN39330797,collection_date,2021-01-18,https://www.ncbi.nlm.nih.gov/biosample/SAMN39330797
+IRHP000253,SAMN39330797,isolation_source,gastric biopsy,https://www.ncbi.nlm.nih.gov/biosample/SAMN39330797
+IRHP000253,SAMN39330797,host_disease,gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN39330797
+IRHP000254,SAMN39330798,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN39330798
+IRHP000254,SAMN39330798,collection_date,2021-01-18,https://www.ncbi.nlm.nih.gov/biosample/SAMN39330798
+IRHP000254,SAMN39330798,isolation_source,gastric biopsy,https://www.ncbi.nlm.nih.gov/biosample/SAMN39330798
+IRHP000254,SAMN39330798,host_disease,gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN39330798
+IRHP000255,SAMN39330799,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN39330799
+IRHP000255,SAMN39330799,collection_date,2021-01-18,https://www.ncbi.nlm.nih.gov/biosample/SAMN39330799
+IRHP000255,SAMN39330799,isolation_source,gastric biopsy,https://www.ncbi.nlm.nih.gov/biosample/SAMN39330799
+IRHP000255,SAMN39330799,host_disease,gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN39330799
+IRHP000256,SAMN39330800,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN39330800
+IRHP000256,SAMN39330800,collection_date,2021-01-18,https://www.ncbi.nlm.nih.gov/biosample/SAMN39330800
+IRHP000256,SAMN39330800,isolation_source,gastric biopsy,https://www.ncbi.nlm.nih.gov/biosample/SAMN39330800
+IRHP000256,SAMN39330800,host_disease,gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN39330800
+IRHP000257,SAMN39330801,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN39330801
+IRHP000257,SAMN39330801,collection_date,2021-01-18,https://www.ncbi.nlm.nih.gov/biosample/SAMN39330801
+IRHP000257,SAMN39330801,isolation_source,gastric biopsy,https://www.ncbi.nlm.nih.gov/biosample/SAMN39330801
+IRHP000257,SAMN39330801,host_disease,gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN39330801
+IRHP000258,SAMN39330802,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN39330802
+IRHP000258,SAMN39330802,collection_date,2021-01-18,https://www.ncbi.nlm.nih.gov/biosample/SAMN39330802
+IRHP000258,SAMN39330802,isolation_source,gastric biopsy,https://www.ncbi.nlm.nih.gov/biosample/SAMN39330802
+IRHP000258,SAMN39330802,host_disease,gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN39330802
+IRHP000259,SAMN39335237,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN39335237
+IRHP000259,SAMN39335237,collection_date,2021-01-18,https://www.ncbi.nlm.nih.gov/biosample/SAMN39335237
+IRHP000259,SAMN39335237,isolation_source,gastric biopsy,https://www.ncbi.nlm.nih.gov/biosample/SAMN39335237
+IRHP000259,SAMN39335237,host_disease,gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN39335237
+IRHP000260,SAMN39335238,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN39335238
+IRHP000260,SAMN39335238,collection_date,2021-01-18,https://www.ncbi.nlm.nih.gov/biosample/SAMN39335238
+IRHP000260,SAMN39335238,isolation_source,gastric biopsy,https://www.ncbi.nlm.nih.gov/biosample/SAMN39335238
+IRHP000260,SAMN39335238,host_disease,gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN39335238
+IRHP000261,SAMN39335239,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN39335239
+IRHP000261,SAMN39335239,collection_date,2021-01-18,https://www.ncbi.nlm.nih.gov/biosample/SAMN39335239
+IRHP000261,SAMN39335239,isolation_source,gastric biopsy,https://www.ncbi.nlm.nih.gov/biosample/SAMN39335239
+IRHP000261,SAMN39335239,host_disease,gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN39335239
+IRHP000262,SAMN39335240,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN39335240
+IRHP000262,SAMN39335240,collection_date,2021-01-18,https://www.ncbi.nlm.nih.gov/biosample/SAMN39335240
+IRHP000262,SAMN39335240,isolation_source,gastric biopsy,https://www.ncbi.nlm.nih.gov/biosample/SAMN39335240
+IRHP000262,SAMN39335240,host_disease,gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN39335240
+IRHP000263,SAMN39335241,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN39335241
+IRHP000263,SAMN39335241,collection_date,2021-01-18,https://www.ncbi.nlm.nih.gov/biosample/SAMN39335241
+IRHP000263,SAMN39335241,isolation_source,gastric biopsy,https://www.ncbi.nlm.nih.gov/biosample/SAMN39335241
+IRHP000263,SAMN39335241,host_disease,gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN39335241
+IRHP000264,SAMN39335242,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN39335242
+IRHP000264,SAMN39335242,collection_date,2021-01-18,https://www.ncbi.nlm.nih.gov/biosample/SAMN39335242
+IRHP000264,SAMN39335242,isolation_source,gastric biopsy,https://www.ncbi.nlm.nih.gov/biosample/SAMN39335242
+IRHP000264,SAMN39335242,host_disease,gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN39335242
+IRHP000265,SAMN39335243,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN39335243
+IRHP000265,SAMN39335243,collection_date,2021-01-18,https://www.ncbi.nlm.nih.gov/biosample/SAMN39335243
+IRHP000265,SAMN39335243,isolation_source,gastric biopsy,https://www.ncbi.nlm.nih.gov/biosample/SAMN39335243
+IRHP000265,SAMN39335243,host_disease,gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN39335243
+IRHP000266,SAMN39335244,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN39335244
+IRHP000266,SAMN39335244,collection_date,2021-01-18,https://www.ncbi.nlm.nih.gov/biosample/SAMN39335244
+IRHP000266,SAMN39335244,isolation_source,gastric biopsy,https://www.ncbi.nlm.nih.gov/biosample/SAMN39335244
+IRHP000266,SAMN39335244,host_disease,gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN39335244
+IRHP000267,SAMN39335245,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN39335245
+IRHP000267,SAMN39335245,collection_date,2021-01-18,https://www.ncbi.nlm.nih.gov/biosample/SAMN39335245
+IRHP000267,SAMN39335245,isolation_source,gastric biopsy,https://www.ncbi.nlm.nih.gov/biosample/SAMN39335245
+IRHP000267,SAMN39335245,host_disease,gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN39335245
+IRHP000268,SAMN39335248,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN39335248
+IRHP000268,SAMN39335248,collection_date,2021-01-18,https://www.ncbi.nlm.nih.gov/biosample/SAMN39335248
+IRHP000268,SAMN39335248,isolation_source,gastric biopsy,https://www.ncbi.nlm.nih.gov/biosample/SAMN39335248
+IRHP000268,SAMN39335248,host_disease,gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN39335248
+IRHP000269,SAMN39335249,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN39335249
+IRHP000269,SAMN39335249,collection_date,2021-01-18,https://www.ncbi.nlm.nih.gov/biosample/SAMN39335249
+IRHP000269,SAMN39335249,isolation_source,gastric biopsy,https://www.ncbi.nlm.nih.gov/biosample/SAMN39335249
+IRHP000269,SAMN39335249,host_disease,gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN39335249
+IRHP000270,SAMN39335250,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN39335250
+IRHP000270,SAMN39335250,collection_date,2021-01-18,https://www.ncbi.nlm.nih.gov/biosample/SAMN39335250
+IRHP000270,SAMN39335250,isolation_source,gastric biopsy,https://www.ncbi.nlm.nih.gov/biosample/SAMN39335250
+IRHP000270,SAMN39335250,host_disease,gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN39335250
+IRHP000271,SAMN39832423,geo_loc_name,Iran: Khorasan Razavi,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832423
+IRHP000271,SAMN39832423,collection_date,2018,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832423
+IRHP000271,SAMN39832423,isolation_source,stomach,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832423
+IRHP000271,SAMN39832423,host_disease,0,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832423
+IRHP000272,SAMN39832424,geo_loc_name,Iran: Khorasan Razavi,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832424
+IRHP000272,SAMN39832424,collection_date,2018,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832424
+IRHP000272,SAMN39832424,isolation_source,stomach,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832424
+IRHP000272,SAMN39832424,host_disease,0,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832424
+IRHP000273,SAMN39832425,geo_loc_name,Iran: Ardabil,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832425
+IRHP000273,SAMN39832425,collection_date,2018,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832425
+IRHP000273,SAMN39832425,isolation_source,stomach,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832425
+IRHP000273,SAMN39832425,host_disease,0,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832425
+IRHP000274,SAMN39832426,geo_loc_name,Iran: Hormozghan,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832426
+IRHP000274,SAMN39832426,collection_date,2018,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832426
+IRHP000274,SAMN39832426,isolation_source,stomach,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832426
+IRHP000274,SAMN39832426,host_disease,0,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832426
+IRHP000275,SAMN39832427,geo_loc_name,Iran: Hormozghan,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832427
+IRHP000275,SAMN39832427,collection_date,2018,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832427
+IRHP000275,SAMN39832427,isolation_source,stomach,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832427
+IRHP000275,SAMN39832427,host_disease,0,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832427
+IRHP000276,SAMN39832428,geo_loc_name,Iran: Ardabil,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832428
+IRHP000276,SAMN39832428,collection_date,2018,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832428
+IRHP000276,SAMN39832428,isolation_source,stomach,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832428
+IRHP000276,SAMN39832428,host_disease,0,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832428
+IRHP000277,SAMN39832429,geo_loc_name,Iran: Yazd,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832429
+IRHP000277,SAMN39832429,collection_date,2018,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832429
+IRHP000277,SAMN39832429,isolation_source,stomach,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832429
+IRHP000277,SAMN39832429,host_disease,0,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832429
+IRHP000278,SAMN39832430,geo_loc_name,Iran: Yazd,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832430
+IRHP000278,SAMN39832430,collection_date,2018,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832430
+IRHP000278,SAMN39832430,isolation_source,stomach,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832430
+IRHP000278,SAMN39832430,host_disease,0,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832430
+IRHP000279,SAMN39832431,geo_loc_name,Iran: Khorasan Razavi,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832431
+IRHP000279,SAMN39832431,collection_date,2018,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832431
+IRHP000279,SAMN39832431,isolation_source,stomach,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832431
+IRHP000279,SAMN39832431,host_disease,0,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832431
+IRHP000280,SAMN39832432,geo_loc_name,Iran: Kermanshah,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832432
+IRHP000280,SAMN39832432,collection_date,2018,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832432
+IRHP000280,SAMN39832432,isolation_source,stomach,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832432
+IRHP000280,SAMN39832432,host_disease,0,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832432
+IRHP000281,SAMN39832433,geo_loc_name,Iran: Kermanshah,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832433
+IRHP000281,SAMN39832433,collection_date,2018,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832433
+IRHP000281,SAMN39832433,isolation_source,stomach,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832433
+IRHP000281,SAMN39832433,host_disease,0,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832433
+IRHP000282,SAMN39832434,geo_loc_name,Iran: Kermanshah,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832434
+IRHP000282,SAMN39832434,collection_date,2018,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832434
+IRHP000282,SAMN39832434,isolation_source,stomach,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832434
+IRHP000282,SAMN39832434,host_disease,0,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832434
+IRHP000283,SAMN39832435,geo_loc_name,Iran: Kermanshah,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832435
+IRHP000283,SAMN39832435,collection_date,2018,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832435
+IRHP000283,SAMN39832435,isolation_source,stomach,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832435
+IRHP000283,SAMN39832435,host_disease,0,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832435
+IRHP000284,SAMN39832436,geo_loc_name,Iran: Lorestan,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832436
+IRHP000284,SAMN39832436,collection_date,2018,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832436
+IRHP000284,SAMN39832436,isolation_source,stomach,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832436
+IRHP000284,SAMN39832436,host_disease,0,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832436
+IRHP000285,SAMN39832437,geo_loc_name,Iran: Lorestan,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832437
+IRHP000285,SAMN39832437,collection_date,2018,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832437
+IRHP000285,SAMN39832437,isolation_source,stomach,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832437
+IRHP000285,SAMN39832437,host_disease,0,https://www.ncbi.nlm.nih.gov/biosample/SAMN39832437
+IRHP000286,SAMN39950132,geo_loc_name,Iran,https://www.ncbi.nlm.nih.gov/biosample/SAMN39950132
+IRHP000286,SAMN39950132,isolation_source,Gastric biopsy,https://www.ncbi.nlm.nih.gov/biosample/SAMN39950132
+IRHP000287,SAMN41503786,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503786
+IRHP000287,SAMN41503786,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN41503786
+IRHP000287,SAMN41503786,host_disease,Peptic ulcer disease (PUD),https://www.ncbi.nlm.nih.gov/biosample/SAMN41503786
+IRHP000288,SAMN41503787,geo_loc_name,Iran: Hamadan,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503787
+IRHP000288,SAMN41503787,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN41503787
+IRHP000288,SAMN41503787,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503787
+IRHP000289,SAMN41503788,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503788
+IRHP000289,SAMN41503788,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN41503788
+IRHP000289,SAMN41503788,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503788
+IRHP000290,SAMN41503789,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503789
+IRHP000290,SAMN41503789,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN41503789
+IRHP000290,SAMN41503789,host_disease,Peptic ulcer disease (PUD),https://www.ncbi.nlm.nih.gov/biosample/SAMN41503789
+IRHP000291,SAMN41503790,geo_loc_name,Iran: Ardabil,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503790
+IRHP000291,SAMN41503790,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN41503790
+IRHP000291,SAMN41503790,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503790
+IRHP000292,SAMN41503791,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503791
+IRHP000292,SAMN41503791,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN41503791
+IRHP000292,SAMN41503791,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503791
+IRHP000293,SAMN41503792,geo_loc_name,Iran: East Azerbaijan,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503792
+IRHP000293,SAMN41503792,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN41503792
+IRHP000293,SAMN41503792,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503792
+IRHP000294,SAMN41503793,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503793
+IRHP000294,SAMN41503793,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN41503793
+IRHP000294,SAMN41503793,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503793
+IRHP000295,SAMN41503794,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503794
+IRHP000295,SAMN41503794,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN41503794
+IRHP000295,SAMN41503794,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503794
+IRHP000296,SAMN41503795,geo_loc_name,Iran: Guilan,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503795
+IRHP000296,SAMN41503795,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN41503795
+IRHP000296,SAMN41503795,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503795
+IRHP000297,SAMN41503796,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503796
+IRHP000297,SAMN41503796,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN41503796
+IRHP000297,SAMN41503796,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503796
+IRHP000298,SAMN41503797,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503797
+IRHP000298,SAMN41503797,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN41503797
+IRHP000298,SAMN41503797,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503797
+IRHP000299,SAMN41503798,geo_loc_name,Iran: Hamadan,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503798
+IRHP000299,SAMN41503798,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN41503798
+IRHP000299,SAMN41503798,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503798
+IRHP000300,SAMN41503799,geo_loc_name,Iran: Markazi,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503799
+IRHP000300,SAMN41503799,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN41503799
+IRHP000300,SAMN41503799,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503799
+IRHP000301,SAMN41503800,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503800
+IRHP000301,SAMN41503800,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN41503800
+IRHP000301,SAMN41503800,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503800
+IRHP000302,SAMN41503801,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503801
+IRHP000302,SAMN41503801,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN41503801
+IRHP000302,SAMN41503801,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503801
+IRHP000303,SAMN41503802,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503802
+IRHP000303,SAMN41503802,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN41503802
+IRHP000303,SAMN41503802,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503802
+IRHP000304,SAMN41503803,geo_loc_name,Iran: Golestan,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503803
+IRHP000304,SAMN41503803,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN41503803
+IRHP000304,SAMN41503803,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503803
+IRHP000305,SAMN41503804,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503804
+IRHP000305,SAMN41503804,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN41503804
+IRHP000305,SAMN41503804,host_disease,Intestinal metaplasia,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503804
+IRHP000306,SAMN41503805,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503805
+IRHP000306,SAMN41503805,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN41503805
+IRHP000306,SAMN41503805,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503805
+IRHP000307,SAMN41503806,geo_loc_name,Iran: Razavi Khorasan,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503806
+IRHP000307,SAMN41503806,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN41503806
+IRHP000307,SAMN41503806,host_disease,Peptic ulcer disease (PUD),https://www.ncbi.nlm.nih.gov/biosample/SAMN41503806
+IRHP000308,SAMN41503807,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503807
+IRHP000308,SAMN41503807,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN41503807
+IRHP000308,SAMN41503807,host_disease,Peptic ulcer disease (PUD),https://www.ncbi.nlm.nih.gov/biosample/SAMN41503807
+IRHP000309,SAMN41503808,geo_loc_name,Iran: Mazandaran,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503808
+IRHP000309,SAMN41503808,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN41503808
+IRHP000309,SAMN41503808,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503808
+IRHP000310,SAMN41503809,geo_loc_name,Iran: Esfahan,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503809
+IRHP000310,SAMN41503809,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN41503809
+IRHP000310,SAMN41503809,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503809
+IRHP000311,SAMN41503810,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503810
+IRHP000311,SAMN41503810,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN41503810
+IRHP000311,SAMN41503810,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503810
+IRHP000312,SAMN41503811,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503811
+IRHP000312,SAMN41503811,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN41503811
+IRHP000312,SAMN41503811,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503811
+IRHP000313,SAMN41503812,geo_loc_name,Iran: Hamadan,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503812
+IRHP000313,SAMN41503812,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN41503812
+IRHP000313,SAMN41503812,host_disease,Peptic ulcer disease (PUD),https://www.ncbi.nlm.nih.gov/biosample/SAMN41503812
+IRHP000314,SAMN41503813,geo_loc_name,Iran: Mazandaran,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503813
+IRHP000314,SAMN41503813,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN41503813
+IRHP000314,SAMN41503813,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503813
+IRHP000315,SAMN41503814,geo_loc_name,Iran: Guilan,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503814
+IRHP000315,SAMN41503814,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN41503814
+IRHP000315,SAMN41503814,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503814
+IRHP000316,SAMN41503815,geo_loc_name,Iran: Markazi,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503815
+IRHP000316,SAMN41503815,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN41503815
+IRHP000316,SAMN41503815,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503815
+IRHP000317,SAMN41503816,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503816
+IRHP000317,SAMN41503816,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN41503816
+IRHP000317,SAMN41503816,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503816
+IRHP000318,SAMN41503817,geo_loc_name,Iran: Esfahan,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503817
+IRHP000318,SAMN41503817,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN41503817
+IRHP000318,SAMN41503817,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503817
+IRHP000319,SAMN41503818,geo_loc_name,Iran: Golestan,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503818
+IRHP000319,SAMN41503818,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN41503818
+IRHP000319,SAMN41503818,host_disease,Peptic ulcer disease (PUD),https://www.ncbi.nlm.nih.gov/biosample/SAMN41503818
+IRHP000320,SAMN41503819,geo_loc_name,Iran: Tehran,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503819
+IRHP000320,SAMN41503819,isolation_source,"Gastric biopsy, antrum",https://www.ncbi.nlm.nih.gov/biosample/SAMN41503819
+IRHP000320,SAMN41503819,host_disease,Gastritis,https://www.ncbi.nlm.nih.gov/biosample/SAMN41503819

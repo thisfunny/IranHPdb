@@ -1,0 +1,7 @@
+# All paths are relative to the repository. No credentials are required.
+workspace = "."
+taxon = 210
+country = "Iran"
+download_batch_size = 25
+# MySQL is intentionally not connected by the workflow.
+# Import Database/IranHpDB.sql into a new empty database after your approval.

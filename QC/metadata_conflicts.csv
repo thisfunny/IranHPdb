@@ -1,0 +1,502 @@
+BioSample,Field,Value_1,Value_2,Source,Resolution
+SAMN06329531,geo_loc_name,Australia: Perth,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 Public row 1223; Table 2 TS2 row 1373,retain first value; country conflicts require review
+SAMN06329567,geo_loc_name,Australia: Perth,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 Public row 1168; Table 2 TS2 row 1388,retain first value; country conflicts require review
+SAMN06329572,geo_loc_name,Australia: Perth,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 Public row 1165; Table 2 TS2 row 1389,retain first value; country conflicts require review
+SAMN38511389,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 131; Table 2 TS2 row 5203,retain first value; country conflicts require review
+SAMN38511389,strain,1025,IR-1025,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 131; Table 2 TS2 row 5203,retain first value; country conflicts require review
+SAMN38511284,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 26; Table 2 TS2 row 5204,retain first value; country conflicts require review
+SAMN38511284,strain,1027,IR-1027,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 26; Table 2 TS2 row 5204,retain first value; country conflicts require review
+SAMN38511343,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 85; Table 2 TS2 row 5205,retain first value; country conflicts require review
+SAMN38511343,strain,1032,IR-1032,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 85; Table 2 TS2 row 5205,retain first value; country conflicts require review
+SAMN38511422,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 164; Table 2 TS2 row 5206,retain first value; country conflicts require review
+SAMN38511422,strain,1034,IR-1034,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 164; Table 2 TS2 row 5206,retain first value; country conflicts require review
+SAMN38511268,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 10; Table 2 TS2 row 5207,retain first value; country conflicts require review
+SAMN38511268,strain,1036,IR-1036,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 10; Table 2 TS2 row 5207,retain first value; country conflicts require review
+SAMN38511267,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 9; Table 2 TS2 row 5208,retain first value; country conflicts require review
+SAMN38511267,strain,1038,IR-1038,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 9; Table 2 TS2 row 5208,retain first value; country conflicts require review
+SAMN38511436,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 178; Table 2 TS2 row 5209,retain first value; country conflicts require review
+SAMN38511436,strain,1043,IR-1043,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 178; Table 2 TS2 row 5209,retain first value; country conflicts require review
+SAMN38511309,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 51; Table 2 TS2 row 5210,retain first value; country conflicts require review
+SAMN38511309,strain,139,IR-139,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 51; Table 2 TS2 row 5210,retain first value; country conflicts require review
+SAMN38511297,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 39; Table 2 TS2 row 5211,retain first value; country conflicts require review
+SAMN38511297,strain,153,IR-153,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 39; Table 2 TS2 row 5211,retain first value; country conflicts require review
+SAMN38511348,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 90; Table 2 TS2 row 5212,retain first value; country conflicts require review
+SAMN38511348,strain,15-C,IR-15C,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 90; Table 2 TS2 row 5212,retain first value; country conflicts require review
+SAMN38511380,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 122; Table 2 TS2 row 5213,retain first value; country conflicts require review
+SAMN38511380,strain,168,IR-168,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 122; Table 2 TS2 row 5213,retain first value; country conflicts require review
+SAMN38511393,geo_loc_name,Iran: Esfahan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 135; Table 2 TS2 row 5214,retain first value; country conflicts require review
+SAMN38511393,strain,HC-138,IR-HC138,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 135; Table 2 TS2 row 5214,retain first value; country conflicts require review
+SAMN38511386,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 128; Table 2 TS2 row 5215,retain first value; country conflicts require review
+SAMN38511386,strain,192,IR-192,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 128; Table 2 TS2 row 5215,retain first value; country conflicts require review
+SAMN38511381,geo_loc_name,Iran: Khuzestan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 123; Table 2 TS2 row 5216,retain first value; country conflicts require review
+SAMN38511381,strain,19-B,IR-19B,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 123; Table 2 TS2 row 5216,retain first value; country conflicts require review
+SAMN38511361,geo_loc_name,Iran: Mazandaran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 103; Table 2 TS2 row 5217,retain first value; country conflicts require review
+SAMN38511361,strain,22-C,IR-22C,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 103; Table 2 TS2 row 5217,retain first value; country conflicts require review
+SAMN38511358,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 100; Table 2 TS2 row 5218,retain first value; country conflicts require review
+SAMN38511358,strain,23-B,IR-23B,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 100; Table 2 TS2 row 5218,retain first value; country conflicts require review
+SAMN38511269,geo_loc_name,Iran: Qom,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 11; Table 2 TS2 row 5219,retain first value; country conflicts require review
+SAMN38511269,strain,42-C,IR-42C,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 11; Table 2 TS2 row 5219,retain first value; country conflicts require review
+SAMN38511289,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 31; Table 2 TS2 row 5220,retain first value; country conflicts require review
+SAMN38511289,strain,46-B,IR-46B,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 31; Table 2 TS2 row 5220,retain first value; country conflicts require review
+SAMN38511453,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 195; Table 2 TS2 row 5221,retain first value; country conflicts require review
+SAMN38511453,strain,518,IR-518,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 195; Table 2 TS2 row 5221,retain first value; country conflicts require review
+SAMN38511352,geo_loc_name,Iran: Tabriz,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 94; Table 2 TS2 row 5222,retain first value; country conflicts require review
+SAMN38511352,strain,52-A,IR-52A,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 94; Table 2 TS2 row 5222,retain first value; country conflicts require review
+SAMN38511332,geo_loc_name,Iran: Mazandaran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 74; Table 2 TS2 row 5223,retain first value; country conflicts require review
+SAMN38511332,strain,58-A,IR-58A,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 74; Table 2 TS2 row 5223,retain first value; country conflicts require review
+SAMN38511479,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 221; Table 2 TS2 row 5224,retain first value; country conflicts require review
+SAMN38511479,strain,59-B,IR-59B,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 221; Table 2 TS2 row 5224,retain first value; country conflicts require review
+SAMN38511387,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 129; Table 2 TS2 row 5225,retain first value; country conflicts require review
+SAMN38511387,strain,73-B,IR-73B,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 129; Table 2 TS2 row 5225,retain first value; country conflicts require review
+SAMN38511478,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 220; Table 2 TS2 row 5226,retain first value; country conflicts require review
+SAMN38511478,strain,732,IR-732,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 220; Table 2 TS2 row 5226,retain first value; country conflicts require review
+SAMN39832423,geo_loc_name,Iran: Khorasan Razavi,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 1462; Table 2 TS2 row 5227,retain first value; country conflicts require review
+SAMN39832424,geo_loc_name,Iran: Khorasan Razavi,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 1463; Table 2 TS2 row 5228,retain first value; country conflicts require review
+SAMN39832425,geo_loc_name,Iran: Ardabil,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 1464; Table 2 TS2 row 5229,retain first value; country conflicts require review
+SAMN39832426,geo_loc_name,Iran: Hormozghan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 1465; Table 2 TS2 row 5230,retain first value; country conflicts require review
+SAMN39832427,geo_loc_name,Iran: Hormozghan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 1466; Table 2 TS2 row 5231,retain first value; country conflicts require review
+SAMN39832428,geo_loc_name,Iran: Ardabil,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 1467; Table 2 TS2 row 5232,retain first value; country conflicts require review
+SAMN39832429,geo_loc_name,Iran: Yazd,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 1468; Table 2 TS2 row 5233,retain first value; country conflicts require review
+SAMN39832430,geo_loc_name,Iran: Yazd,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 1469; Table 2 TS2 row 5234,retain first value; country conflicts require review
+SAMN39832431,geo_loc_name,Iran: Khorasan Razavi,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 1470; Table 2 TS2 row 5235,retain first value; country conflicts require review
+SAMN39832432,geo_loc_name,Iran: Kermanshah,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 1471; Table 2 TS2 row 5236,retain first value; country conflicts require review
+SAMN39832433,geo_loc_name,Iran: Kermanshah,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 1472; Table 2 TS2 row 5237,retain first value; country conflicts require review
+SAMN39832434,geo_loc_name,Iran: Kermanshah,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 1473; Table 2 TS2 row 5238,retain first value; country conflicts require review
+SAMN39832435,geo_loc_name,Iran: Kermanshah,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 1474; Table 2 TS2 row 5239,retain first value; country conflicts require review
+SAMN39832436,geo_loc_name,Iran: Lorestan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 1475; Table 2 TS2 row 5240,retain first value; country conflicts require review
+SAMN39832437,geo_loc_name,Iran: Lorestan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 1476; Table 2 TS2 row 5241,retain first value; country conflicts require review
+SAMN38511474,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 216; Table 2 TS2 row 5242,retain first value; country conflicts require review
+SAMN38511474,strain,HC-100,IR-HC100,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 216; Table 2 TS2 row 5242,retain first value; country conflicts require review
+SAMN38511351,geo_loc_name,Iran: Razavi Khorasan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 93; Table 2 TS2 row 5243,retain first value; country conflicts require review
+SAMN38511351,strain,HC-113,IR-HC113,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 93; Table 2 TS2 row 5243,retain first value; country conflicts require review
+SAMN38511313,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 55; Table 2 TS2 row 5244,retain first value; country conflicts require review
+SAMN38511313,strain,HC-119,IR-HC119,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 55; Table 2 TS2 row 5244,retain first value; country conflicts require review
+SAMN38511370,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 112; Table 2 TS2 row 5245,retain first value; country conflicts require review
+SAMN38511370,strain,HC-132,IR-HC132,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 112; Table 2 TS2 row 5245,retain first value; country conflicts require review
+SAMN38511475,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 217; Table 2 TS2 row 5246,retain first value; country conflicts require review
+SAMN38511475,strain,HC-133,IR-HC133,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 217; Table 2 TS2 row 5246,retain first value; country conflicts require review
+SAMN38511346,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 88; Table 2 TS2 row 5247,retain first value; country conflicts require review
+SAMN38511346,strain,HC-143,IR-HC143,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 88; Table 2 TS2 row 5247,retain first value; country conflicts require review
+SAMN38511330,geo_loc_name,Iran: East Azerbaijan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 72; Table 2 TS2 row 5248,retain first value; country conflicts require review
+SAMN38511330,strain,HC-147,IR-HC147,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 72; Table 2 TS2 row 5248,retain first value; country conflicts require review
+SAMN38511491,geo_loc_name,Iran: East Azerbaijan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 233; Table 2 TS2 row 5249,retain first value; country conflicts require review
+SAMN38511491,strain,HC-149,IR-HC149,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 233; Table 2 TS2 row 5249,retain first value; country conflicts require review
+SAMN38511401,geo_loc_name,Iran: Golestan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 143; Table 2 TS2 row 5250,retain first value; country conflicts require review
+SAMN38511401,strain,HC-163,IR-HC163,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 143; Table 2 TS2 row 5250,retain first value; country conflicts require review
+SAMN38511280,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 22; Table 2 TS2 row 5251,retain first value; country conflicts require review
+SAMN38511280,strain,OC-245,IR-OC245,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 22; Table 2 TS2 row 5251,retain first value; country conflicts require review
+SAMN38511368,geo_loc_name,Iran: Ardabil,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 110; Table 2 TS2 row 5252,retain first value; country conflicts require review
+SAMN38511368,strain,HC-179,IR-HC179,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 110; Table 2 TS2 row 5252,retain first value; country conflicts require review
+SAMN38511290,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 32; Table 2 TS2 row 5253,retain first value; country conflicts require review
+SAMN38511290,strain,HC-174,IR-HC174,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 32; Table 2 TS2 row 5253,retain first value; country conflicts require review
+SAMN38511400,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 142; Table 2 TS2 row 5254,retain first value; country conflicts require review
+SAMN38511400,strain,HC-175,IR-HC175,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 142; Table 2 TS2 row 5254,retain first value; country conflicts require review
+SAMN38511300,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 42; Table 2 TS2 row 5255,retain first value; country conflicts require review
+SAMN38511300,strain,HC-176,IR-HC176,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 42; Table 2 TS2 row 5255,retain first value; country conflicts require review
+SAMN38511450,geo_loc_name,Iran: East Azerbaijan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 192; Table 2 TS2 row 5256,retain first value; country conflicts require review
+SAMN38511450,strain,HC-187,IR-HC187,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 192; Table 2 TS2 row 5256,retain first value; country conflicts require review
+SAMN38511415,geo_loc_name,Iran: Ardabil,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 157; Table 2 TS2 row 5257,retain first value; country conflicts require review
+SAMN38511415,strain,HC-188,IR-HC188,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 157; Table 2 TS2 row 5257,retain first value; country conflicts require review
+SAMN38511446,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 188; Table 2 TS2 row 5258,retain first value; country conflicts require review
+SAMN38511446,strain,HC-194,IR-HC194,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 188; Table 2 TS2 row 5258,retain first value; country conflicts require review
+SAMN38511322,geo_loc_name,Iran: Zanjan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 64; Table 2 TS2 row 5259,retain first value; country conflicts require review
+SAMN38511322,strain,HC-196,IR-HC196,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 64; Table 2 TS2 row 5259,retain first value; country conflicts require review
+SAMN38511266,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 8; Table 2 TS2 row 5260,retain first value; country conflicts require review
+SAMN38511266,strain,HC-206,IR-HC206,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 8; Table 2 TS2 row 5260,retain first value; country conflicts require review
+SAMN38511405,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 147; Table 2 TS2 row 5261,retain first value; country conflicts require review
+SAMN38511405,strain,HC-207,IR-HC207,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 147; Table 2 TS2 row 5261,retain first value; country conflicts require review
+SAMN38511439,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 181; Table 2 TS2 row 5262,retain first value; country conflicts require review
+SAMN38511439,strain,HC-208,IR-HC208,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 181; Table 2 TS2 row 5262,retain first value; country conflicts require review
+SAMN38511444,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 186; Table 2 TS2 row 5263,retain first value; country conflicts require review
+SAMN38511444,strain,HC-231,IR-HC231,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 186; Table 2 TS2 row 5263,retain first value; country conflicts require review
+SAMN38511363,geo_loc_name,Iran: Khuzestan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 105; Table 2 TS2 row 5264,retain first value; country conflicts require review
+SAMN38511363,strain,OC-236,IR-OC236,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 105; Table 2 TS2 row 5264,retain first value; country conflicts require review
+SAMN38511488,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 230; Table 2 TS2 row 5265,retain first value; country conflicts require review
+SAMN38511488,strain,HC-255,IR-HC255,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 230; Table 2 TS2 row 5265,retain first value; country conflicts require review
+SAMN38511489,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 231; Table 2 TS2 row 5266,retain first value; country conflicts require review
+SAMN38511489,strain,HC-256,IR-HC256,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 231; Table 2 TS2 row 5266,retain first value; country conflicts require review
+SAMN38511342,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 84; Table 2 TS2 row 5267,retain first value; country conflicts require review
+SAMN38511342,strain,HC-312,IR-HC312,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 84; Table 2 TS2 row 5267,retain first value; country conflicts require review
+SAMN38511492,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 234; Table 2 TS2 row 5268,retain first value; country conflicts require review
+SAMN38511492,strain,HC-320,IR-HC320,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 234; Table 2 TS2 row 5268,retain first value; country conflicts require review
+SAMN38511458,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 200; Table 2 TS2 row 5269,retain first value; country conflicts require review
+SAMN38511458,strain,HC-383,IR-HC383,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 200; Table 2 TS2 row 5269,retain first value; country conflicts require review
+SAMN38511293,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 35; Table 2 TS2 row 5270,retain first value; country conflicts require review
+SAMN38511293,strain,HC-446,IR-HC446,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 35; Table 2 TS2 row 5270,retain first value; country conflicts require review
+SAMN38511285,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 27; Table 2 TS2 row 5271,retain first value; country conflicts require review
+SAMN38511285,strain,HC-447,IR-HC447,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 27; Table 2 TS2 row 5271,retain first value; country conflicts require review
+SAMN38511482,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 224; Table 2 TS2 row 5272,retain first value; country conflicts require review
+SAMN38511482,strain,HC-452,IR-HC452,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 224; Table 2 TS2 row 5272,retain first value; country conflicts require review
+SAMN38511437,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 179; Table 2 TS2 row 5273,retain first value; country conflicts require review
+SAMN38511437,strain,HC-487,IR-HC487,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 179; Table 2 TS2 row 5273,retain first value; country conflicts require review
+SAMN38511472,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 214; Table 2 TS2 row 5274,retain first value; country conflicts require review
+SAMN38511472,strain,HC-491,IR-HC491,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 214; Table 2 TS2 row 5274,retain first value; country conflicts require review
+SAMN38511329,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 71; Table 2 TS2 row 5275,retain first value; country conflicts require review
+SAMN38511329,strain,HC-506,IR-HC506,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 71; Table 2 TS2 row 5275,retain first value; country conflicts require review
+SAMN38511383,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 125; Table 2 TS2 row 5276,retain first value; country conflicts require review
+SAMN38511383,strain,HC-514,IR-HC514,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 125; Table 2 TS2 row 5276,retain first value; country conflicts require review
+SAMN38511402,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 144; Table 2 TS2 row 5277,retain first value; country conflicts require review
+SAMN38511402,strain,HC-627,IR-HC627,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 144; Table 2 TS2 row 5277,retain first value; country conflicts require review
+SAMN38511303,geo_loc_name,Iran: Ardabil,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 45; Table 2 TS2 row 5278,retain first value; country conflicts require review
+SAMN38511303,strain,HC-70,IR-HC70,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 45; Table 2 TS2 row 5278,retain first value; country conflicts require review
+SAMN38511338,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 80; Table 2 TS2 row 5279,retain first value; country conflicts require review
+SAMN38511338,strain,HC-725,IR-HC725,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 80; Table 2 TS2 row 5279,retain first value; country conflicts require review
+SAMN38511465,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 207; Table 2 TS2 row 5280,retain first value; country conflicts require review
+SAMN38511465,strain,HC-727,IR-HC727,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 207; Table 2 TS2 row 5280,retain first value; country conflicts require review
+SAMN38511311,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 53; Table 2 TS2 row 5281,retain first value; country conflicts require review
+SAMN38511311,strain,HC-738,IR-HC738,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 53; Table 2 TS2 row 5281,retain first value; country conflicts require review
+SAMN38511419,geo_loc_name,Iran: Lorestan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 161; Table 2 TS2 row 5282,retain first value; country conflicts require review
+SAMN38511419,strain,HC-78,IR-HC78,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 161; Table 2 TS2 row 5282,retain first value; country conflicts require review
+SAMN38511420,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 162; Table 2 TS2 row 5283,retain first value; country conflicts require review
+SAMN38511420,strain,HC-87,IR-HC87,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 162; Table 2 TS2 row 5283,retain first value; country conflicts require review
+SAMN38511262,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 4; Table 2 TS2 row 5284,retain first value; country conflicts require review
+SAMN38511262,strain,OC-1005,IR-OC1005,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 4; Table 2 TS2 row 5284,retain first value; country conflicts require review
+SAMN38511425,geo_loc_name,Iran: Mazandaran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 167; Table 2 TS2 row 5285,retain first value; country conflicts require review
+SAMN38511425,strain,OC-1019,IR-OC1019,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 167; Table 2 TS2 row 5285,retain first value; country conflicts require review
+SAMN38511339,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 81; Table 2 TS2 row 5286,retain first value; country conflicts require review
+SAMN38511339,strain,OC-1021,IR-OC1021,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 81; Table 2 TS2 row 5286,retain first value; country conflicts require review
+SAMN38511493,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 235; Table 2 TS2 row 5287,retain first value; country conflicts require review
+SAMN38511493,strain,OC-1047,IR-OC1047,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 235; Table 2 TS2 row 5287,retain first value; country conflicts require review
+SAMN38511417,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 159; Table 2 TS2 row 5288,retain first value; country conflicts require review
+SAMN38511417,strain,OC-1062,IR-OC1062,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 159; Table 2 TS2 row 5288,retain first value; country conflicts require review
+SAMN38511325,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 67; Table 2 TS2 row 5289,retain first value; country conflicts require review
+SAMN38511325,strain,OC-1065,IR-OC1065,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 67; Table 2 TS2 row 5289,retain first value; country conflicts require review
+SAMN38511317,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 59; Table 2 TS2 row 5290,retain first value; country conflicts require review
+SAMN38511317,strain,OC-1094,IR-OC1094,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 59; Table 2 TS2 row 5290,retain first value; country conflicts require review
+SAMN38511374,geo_loc_name,Iran: Guilan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 116; Table 2 TS2 row 5291,retain first value; country conflicts require review
+SAMN38511374,strain,OC-1107,IR-OC1107,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 116; Table 2 TS2 row 5291,retain first value; country conflicts require review
+SAMN38511369,geo_loc_name,Iran: Kurdistan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 111; Table 2 TS2 row 5292,retain first value; country conflicts require review
+SAMN38511369,strain,OC-1110,IR-OC1110,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 111; Table 2 TS2 row 5292,retain first value; country conflicts require review
+SAMN38511468,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 210; Table 2 TS2 row 5293,retain first value; country conflicts require review
+SAMN38511468,strain,OC-1112,IR-OC1112,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 210; Table 2 TS2 row 5293,retain first value; country conflicts require review
+SAMN38511271,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 13; Table 2 TS2 row 5294,retain first value; country conflicts require review
+SAMN38511271,strain,OC-1116,IR-OC1116,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 13; Table 2 TS2 row 5294,retain first value; country conflicts require review
+SAMN38511449,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 191; Table 2 TS2 row 5295,retain first value; country conflicts require review
+SAMN38511449,strain,OC-1127,IR-OC1127,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 191; Table 2 TS2 row 5295,retain first value; country conflicts require review
+SAMN38511335,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 77; Table 2 TS2 row 5296,retain first value; country conflicts require review
+SAMN38511335,strain,OC-112,IR-OC112,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 77; Table 2 TS2 row 5296,retain first value; country conflicts require review
+SAMN41503792,geo_loc_name,Iran: East Azerbaijan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 237; Table 2 TS2 row 5297,retain first value; country conflicts require review
+SAMN38511398,geo_loc_name,Iran: Mazandaran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 140; Table 2 TS2 row 5298,retain first value; country conflicts require review
+SAMN38511398,strain,OC-151,IR-OC151,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 140; Table 2 TS2 row 5298,retain first value; country conflicts require review
+SAMN38511333,geo_loc_name,Iran: Kermanshah,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 75; Table 2 TS2 row 5299,retain first value; country conflicts require review
+SAMN38511333,strain,OC-159,IR-OC159,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 75; Table 2 TS2 row 5299,retain first value; country conflicts require review
+SAMN38511350,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 92; Table 2 TS2 row 5300,retain first value; country conflicts require review
+SAMN38511350,strain,OC-15,IR-OC15,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 92; Table 2 TS2 row 5300,retain first value; country conflicts require review
+SAMN38511457,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 199; Table 2 TS2 row 5301,retain first value; country conflicts require review
+SAMN38511457,strain,OC-175,IR-OC175,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 199; Table 2 TS2 row 5301,retain first value; country conflicts require review
+SAMN38511459,geo_loc_name,Iran: Markazi,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 201; Table 2 TS2 row 5302,retain first value; country conflicts require review
+SAMN38511459,strain,OC-179,IR-OC179,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 201; Table 2 TS2 row 5302,retain first value; country conflicts require review
+SAMN38511399,geo_loc_name,Iran: Khuzestan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 141; Table 2 TS2 row 5303,retain first value; country conflicts require review
+SAMN38511399,strain,OC-180,IR-OC180,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 141; Table 2 TS2 row 5303,retain first value; country conflicts require review
+SAMN38511483,geo_loc_name,Iran: Lorestan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 225; Table 2 TS2 row 5304,retain first value; country conflicts require review
+SAMN38511483,strain,OC-190,IR-OC190,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 225; Table 2 TS2 row 5304,retain first value; country conflicts require review
+SAMN38511391,geo_loc_name,Iran: Mazandaran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 133; Table 2 TS2 row 5305,retain first value; country conflicts require review
+SAMN38511391,strain,OC-217,IR-OC217,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 133; Table 2 TS2 row 5305,retain first value; country conflicts require review
+SAMN41503818,geo_loc_name,Iran: Golestan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 246; Table 2 TS2 row 5306,retain first value; country conflicts require review
+SAMN38511423,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 165; Table 2 TS2 row 5307,retain first value; country conflicts require review
+SAMN38511423,strain,OC-231,IR-OC231,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 165; Table 2 TS2 row 5307,retain first value; country conflicts require review
+SAMN38511273,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 15; Table 2 TS2 row 5308,retain first value; country conflicts require review
+SAMN38511273,strain,OC-239,IR-OC239,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 15; Table 2 TS2 row 5308,retain first value; country conflicts require review
+SAMN38511360,geo_loc_name,Iran: Alborz,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 102; Table 2 TS2 row 5309,retain first value; country conflicts require review
+SAMN38511360,strain,OC-23,IR-OC23,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 102; Table 2 TS2 row 5309,retain first value; country conflicts require review
+SAMN38511428,geo_loc_name,Iran: Qazvin,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 170; Table 2 TS2 row 5310,retain first value; country conflicts require review
+SAMN38511428,strain,OC-241,IR-OC241,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 170; Table 2 TS2 row 5310,retain first value; country conflicts require review
+SAMN38511441,geo_loc_name,Iran: Khuzestan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 183; Table 2 TS2 row 5311,retain first value; country conflicts require review
+SAMN38511441,strain,OC-247,IR-OC247,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 183; Table 2 TS2 row 5311,retain first value; country conflicts require review
+SAMN38511277,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 19; Table 2 TS2 row 5312,retain first value; country conflicts require review
+SAMN38511277,strain,OC-248,IR-OC248,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 19; Table 2 TS2 row 5312,retain first value; country conflicts require review
+SAMN41503811,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 242; Table 2 TS2 row 5313,retain first value; country conflicts require review
+SAMN41503788,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 236; Table 2 TS2 row 5314,retain first value; country conflicts require review
+SAMN38511354,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 96; Table 2 TS2 row 5315,retain first value; country conflicts require review
+SAMN38511354,strain,OC-256,IR-OC256,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 96; Table 2 TS2 row 5315,retain first value; country conflicts require review
+SAMN38511460,geo_loc_name,Iran: Semnan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 202; Table 2 TS2 row 5316,retain first value; country conflicts require review
+SAMN38511460,strain,OC-258,IR-OC258,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 202; Table 2 TS2 row 5316,retain first value; country conflicts require review
+SAMN38511455,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 197; Table 2 TS2 row 5317,retain first value; country conflicts require review
+SAMN38511455,strain,OC-261,IR-OC261,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 197; Table 2 TS2 row 5317,retain first value; country conflicts require review
+SAMN38511367,geo_loc_name,Iran: Esfahan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 109; Table 2 TS2 row 5318,retain first value; country conflicts require review
+SAMN38511367,strain,OC-263,IR-OC263,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 109; Table 2 TS2 row 5318,retain first value; country conflicts require review
+SAMN38511336,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 78; Table 2 TS2 row 5319,retain first value; country conflicts require review
+SAMN38511336,strain,OC-359,IR-OC359,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 78; Table 2 TS2 row 5319,retain first value; country conflicts require review
+SAMN38511379,geo_loc_name,Iran: Guilan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 121; Table 2 TS2 row 5320,retain first value; country conflicts require review
+SAMN38511379,strain,OC-283,IR-OC283,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 121; Table 2 TS2 row 5320,retain first value; country conflicts require review
+SAMN38511357,geo_loc_name,Iran: Guilan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 99; Table 2 TS2 row 5321,retain first value; country conflicts require review
+SAMN38511357,strain,OC-287,IR-OC287,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 99; Table 2 TS2 row 5321,retain first value; country conflicts require review
+SAMN38511403,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 145; Table 2 TS2 row 5322,retain first value; country conflicts require review
+SAMN38511403,strain,OC-309,IR-OC309,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 145; Table 2 TS2 row 5322,retain first value; country conflicts require review
+SAMN38511485,geo_loc_name,Iran: Semnan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 227; Table 2 TS2 row 5323,retain first value; country conflicts require review
+SAMN38511485,strain,OC-30,IR-OC30,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 227; Table 2 TS2 row 5323,retain first value; country conflicts require review
+SAMN38511473,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 215; Table 2 TS2 row 5324,retain first value; country conflicts require review
+SAMN38511473,strain,OC-348,IR-OC348,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 215; Table 2 TS2 row 5324,retain first value; country conflicts require review
+SAMN38511281,geo_loc_name,Iran: Lorestan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 23; Table 2 TS2 row 5325,retain first value; country conflicts require review
+SAMN38511281,strain,OC-353,IR-OC353,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 23; Table 2 TS2 row 5325,retain first value; country conflicts require review
+SAMN38511294,geo_loc_name,Iran: Mazandaran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 36; Table 2 TS2 row 5326,retain first value; country conflicts require review
+SAMN38511294,strain,OC-364,IR-OC364,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 36; Table 2 TS2 row 5326,retain first value; country conflicts require review
+SAMN38511470,geo_loc_name,Iran: Alborz,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 212; Table 2 TS2 row 5327,retain first value; country conflicts require review
+SAMN38511470,strain,OC-373,IR-OC373,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 212; Table 2 TS2 row 5327,retain first value; country conflicts require review
+SAMN38511272,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 14; Table 2 TS2 row 5328,retain first value; country conflicts require review
+SAMN38511272,strain,OC-375,IR-OC375,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 14; Table 2 TS2 row 5328,retain first value; country conflicts require review
+SAMN38511463,geo_loc_name,Iran: Mazandaran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 205; Table 2 TS2 row 5329,retain first value; country conflicts require review
+SAMN38511463,strain,OC-3,IR-OC3,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 205; Table 2 TS2 row 5329,retain first value; country conflicts require review
+SAMN38511301,geo_loc_name,Iran: East Azerbaijan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 43; Table 2 TS2 row 5330,retain first value; country conflicts require review
+SAMN38511301,strain,OC-427,IR-OC427,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 43; Table 2 TS2 row 5330,retain first value; country conflicts require review
+SAMN38511432,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 174; Table 2 TS2 row 5331,retain first value; country conflicts require review
+SAMN38511432,strain,OC-442,IR-OC442,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 174; Table 2 TS2 row 5331,retain first value; country conflicts require review
+SAMN38511412,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 154; Table 2 TS2 row 5332,retain first value; country conflicts require review
+SAMN38511412,strain,OC-443,IR-OC443,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 154; Table 2 TS2 row 5332,retain first value; country conflicts require review
+SAMN38511471,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 213; Table 2 TS2 row 5333,retain first value; country conflicts require review
+SAMN38511471,strain,OC-454,IR-OC454,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 213; Table 2 TS2 row 5333,retain first value; country conflicts require review
+SAMN38511362,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 104; Table 2 TS2 row 5334,retain first value; country conflicts require review
+SAMN38511362,strain,OC-457,IR-OC457,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 104; Table 2 TS2 row 5334,retain first value; country conflicts require review
+SAMN38511340,geo_loc_name,Iran: Unknown,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 82; Table 2 TS2 row 5335,retain first value; country conflicts require review
+SAMN38511340,strain,OC-467,IR-OC467,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 82; Table 2 TS2 row 5335,retain first value; country conflicts require review
+SAMN38511288,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 30; Table 2 TS2 row 5336,retain first value; country conflicts require review
+SAMN38511288,strain,OC-468,IR-OC468,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 30; Table 2 TS2 row 5336,retain first value; country conflicts require review
+SAMN38511275,geo_loc_name,Iran: Kermanshah,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 17; Table 2 TS2 row 5337,retain first value; country conflicts require review
+SAMN38511275,strain,OC-473,IR-OC473,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 17; Table 2 TS2 row 5337,retain first value; country conflicts require review
+SAMN38511443,geo_loc_name,Iran: Kermanshah,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 185; Table 2 TS2 row 5338,retain first value; country conflicts require review
+SAMN38511443,strain,OC-474,IR-OC474,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 185; Table 2 TS2 row 5338,retain first value; country conflicts require review
+SAMN38511353,geo_loc_name,Iran: Mazandaran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 95; Table 2 TS2 row 5339,retain first value; country conflicts require review
+SAMN38511353,strain,OC-485,IR-OC485,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 95; Table 2 TS2 row 5339,retain first value; country conflicts require review
+SAMN38511359,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 101; Table 2 TS2 row 5340,retain first value; country conflicts require review
+SAMN38511359,strain,OC-494,IR-OC494,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 101; Table 2 TS2 row 5340,retain first value; country conflicts require review
+SAMN38511484,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 226; Table 2 TS2 row 5341,retain first value; country conflicts require review
+SAMN38511484,strain,OC-4,IR-OC4,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 226; Table 2 TS2 row 5341,retain first value; country conflicts require review
+SAMN38511397,geo_loc_name,Iran: Qom,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 139; Table 2 TS2 row 5342,retain first value; country conflicts require review
+SAMN38511397,strain,OC-505,IR-OC505,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 139; Table 2 TS2 row 5342,retain first value; country conflicts require review
+SAMN38511435,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 177; Table 2 TS2 row 5343,retain first value; country conflicts require review
+SAMN38511435,strain,OC-528,IR-OC528,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 177; Table 2 TS2 row 5343,retain first value; country conflicts require review
+SAMN38511413,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 155; Table 2 TS2 row 5344,retain first value; country conflicts require review
+SAMN38511413,strain,OC-542,IR-OC542,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 155; Table 2 TS2 row 5344,retain first value; country conflicts require review
+SAMN38511264,geo_loc_name,Iran: Golestan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 6; Table 2 TS2 row 5345,retain first value; country conflicts require review
+SAMN38511264,strain,OC-543,IR-OC543,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 6; Table 2 TS2 row 5345,retain first value; country conflicts require review
+SAMN38511312,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 54; Table 2 TS2 row 5346,retain first value; country conflicts require review
+SAMN38511312,strain,OC-546,IR-OC546,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 54; Table 2 TS2 row 5346,retain first value; country conflicts require review
+SAMN38511319,geo_loc_name,Iran: Esfahan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 61; Table 2 TS2 row 5347,retain first value; country conflicts require review
+SAMN38511319,strain,OC-561,IR-OC561,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 61; Table 2 TS2 row 5347,retain first value; country conflicts require review
+SAMN38511395,geo_loc_name,Iran: Razavi Khorasan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 137; Table 2 TS2 row 5348,retain first value; country conflicts require review
+SAMN38511395,strain,OC-562,IR-OC562,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 137; Table 2 TS2 row 5348,retain first value; country conflicts require review
+SAMN38511404,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 146; Table 2 TS2 row 5349,retain first value; country conflicts require review
+SAMN38511404,strain,OC-571,IR-OC571,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 146; Table 2 TS2 row 5349,retain first value; country conflicts require review
+SAMN38511430,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 172; Table 2 TS2 row 5350,retain first value; country conflicts require review
+SAMN38511430,strain,OC-576,IR-OC576,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 172; Table 2 TS2 row 5350,retain first value; country conflicts require review
+SAMN38511320,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 62; Table 2 TS2 row 5351,retain first value; country conflicts require review
+SAMN38511320,strain,OC-585,IR-OC585,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 62; Table 2 TS2 row 5351,retain first value; country conflicts require review
+SAMN38511440,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 182; Table 2 TS2 row 5352,retain first value; country conflicts require review
+SAMN38511440,strain,OC-601,IR-OC601,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 182; Table 2 TS2 row 5352,retain first value; country conflicts require review
+SAMN38511349,geo_loc_name,Iran: East Azerbaijan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 91; Table 2 TS2 row 5353,retain first value; country conflicts require review
+SAMN38511349,strain,OC-611,IR-OC611,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 91; Table 2 TS2 row 5353,retain first value; country conflicts require review
+SAMN38511377,geo_loc_name,Iran: Esfahan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 119; Table 2 TS2 row 5354,retain first value; country conflicts require review
+SAMN38511377,strain,OC-630,IR-OC630,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 119; Table 2 TS2 row 5354,retain first value; country conflicts require review
+SAMN38511306,geo_loc_name,Iran: Lorestan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 48; Table 2 TS2 row 5355,retain first value; country conflicts require review
+SAMN38511306,strain,OC-639,IR-OC639,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 48; Table 2 TS2 row 5355,retain first value; country conflicts require review
+SAMN38511344,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 86; Table 2 TS2 row 5356,retain first value; country conflicts require review
+SAMN38511344,strain,OC-652,IR-OC652,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 86; Table 2 TS2 row 5356,retain first value; country conflicts require review
+SAMN38511461,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 203; Table 2 TS2 row 5357,retain first value; country conflicts require review
+SAMN38511461,strain,OC-661,IR-OC661,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 203; Table 2 TS2 row 5357,retain first value; country conflicts require review
+SAMN38511376,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 118; Table 2 TS2 row 5358,retain first value; country conflicts require review
+SAMN38511376,strain,OC-806,IR-OC806,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 118; Table 2 TS2 row 5358,retain first value; country conflicts require review
+SAMN38511286,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 28; Table 2 TS2 row 5359,retain first value; country conflicts require review
+SAMN38511286,strain,OC-681,IR-OC681,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 28; Table 2 TS2 row 5359,retain first value; country conflicts require review
+SAMN38511305,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 47; Table 2 TS2 row 5360,retain first value; country conflicts require review
+SAMN38511305,strain,OC-689,IR-OC689,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 47; Table 2 TS2 row 5360,retain first value; country conflicts require review
+SAMN38511408,geo_loc_name,Iran: Esfahan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 150; Table 2 TS2 row 5361,retain first value; country conflicts require review
+SAMN38511408,strain,OC-691,IR-OC691,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 150; Table 2 TS2 row 5361,retain first value; country conflicts require review
+SAMN38511424,geo_loc_name,Iran: Kerman,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 166; Table 2 TS2 row 5362,retain first value; country conflicts require review
+SAMN38511424,strain,OC-702,IR-OC702,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 166; Table 2 TS2 row 5362,retain first value; country conflicts require review
+SAMN38511278,geo_loc_name,Iran: Semnan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 20; Table 2 TS2 row 5363,retain first value; country conflicts require review
+SAMN38511278,strain,OC-722,IR-OC722,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 20; Table 2 TS2 row 5363,retain first value; country conflicts require review
+SAMN38511410,geo_loc_name,Iran: Hamadan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 152; Table 2 TS2 row 5364,retain first value; country conflicts require review
+SAMN38511410,strain,OC-731,IR-OC731,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 152; Table 2 TS2 row 5364,retain first value; country conflicts require review
+SAMN38511414,geo_loc_name,Iran: Lorestan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 156; Table 2 TS2 row 5365,retain first value; country conflicts require review
+SAMN38511414,strain,OC-739,IR-OC739,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 156; Table 2 TS2 row 5365,retain first value; country conflicts require review
+SAMN41503812,geo_loc_name,Iran: Hamadan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 243; Table 2 TS2 row 5366,retain first value; country conflicts require review
+SAMN38511480,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 222; Table 2 TS2 row 5367,retain first value; country conflicts require review
+SAMN38511480,strain,OC-748,IR-OC748,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 222; Table 2 TS2 row 5367,retain first value; country conflicts require review
+SAMN38511345,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 87; Table 2 TS2 row 5368,retain first value; country conflicts require review
+SAMN38511345,strain,OC-751,IR-OC751,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 87; Table 2 TS2 row 5368,retain first value; country conflicts require review
+SAMN38511298,geo_loc_name,Iran: Unknown,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 40; Table 2 TS2 row 5369,retain first value; country conflicts require review
+SAMN38511298,strain,OC-776,IR-OC776,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 40; Table 2 TS2 row 5369,retain first value; country conflicts require review
+SAMN38511477,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 219; Table 2 TS2 row 5370,retain first value; country conflicts require review
+SAMN38511477,strain,OC-796,IR-OC796,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 219; Table 2 TS2 row 5370,retain first value; country conflicts require review
+SAMN38511407,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 149; Table 2 TS2 row 5371,retain first value; country conflicts require review
+SAMN38511407,strain,OC-795,IR-OC795,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 149; Table 2 TS2 row 5371,retain first value; country conflicts require review
+SAMN38511356,geo_loc_name,Iran: Guilan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 98; Table 2 TS2 row 5372,retain first value; country conflicts require review
+SAMN38511356,strain,OC-803,IR-OC803,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 98; Table 2 TS2 row 5372,retain first value; country conflicts require review
+SAMN38511392,geo_loc_name,Iran: Guilan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 134; Table 2 TS2 row 5373,retain first value; country conflicts require review
+SAMN38511392,strain,OC-805,IR-OC805,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 134; Table 2 TS2 row 5373,retain first value; country conflicts require review
+SAMN38511337,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 79; Table 2 TS2 row 5374,retain first value; country conflicts require review
+SAMN38511337,strain,OC-808,IR-OC808,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 79; Table 2 TS2 row 5374,retain first value; country conflicts require review
+SAMN38511279,geo_loc_name,Iran: East Azerbaijan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 21; Table 2 TS2 row 5375,retain first value; country conflicts require review
+SAMN38511279,strain,OC-80,IR-OC80,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 21; Table 2 TS2 row 5375,retain first value; country conflicts require review
+SAMN38511314,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 56; Table 2 TS2 row 5376,retain first value; country conflicts require review
+SAMN38511314,strain,OC-813,IR-OC813,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 56; Table 2 TS2 row 5376,retain first value; country conflicts require review
+SAMN38511283,geo_loc_name,Iran: Lorestan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 25; Table 2 TS2 row 5377,retain first value; country conflicts require review
+SAMN38511283,strain,OC-814,IR-OC814,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 25; Table 2 TS2 row 5377,retain first value; country conflicts require review
+SAMN38511341,geo_loc_name,Iran: Kermanshah,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 83; Table 2 TS2 row 5378,retain first value; country conflicts require review
+SAMN38511341,strain,OC-815,IR-OC815,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 83; Table 2 TS2 row 5378,retain first value; country conflicts require review
+SAMN38511331,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 73; Table 2 TS2 row 5379,retain first value; country conflicts require review
+SAMN38511331,strain,OC-816,IR-OC816,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 73; Table 2 TS2 row 5379,retain first value; country conflicts require review
+SAMN38511421,geo_loc_name,Iran: East Azerbaijan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 163; Table 2 TS2 row 5380,retain first value; country conflicts require review
+SAMN38511421,strain,OC-819,IR-OC819,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 163; Table 2 TS2 row 5380,retain first value; country conflicts require review
+SAMN38511416,geo_loc_name,Iran: Mazandaran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 158; Table 2 TS2 row 5381,retain first value; country conflicts require review
+SAMN38511416,strain,OC-81,IR-OC81,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 158; Table 2 TS2 row 5381,retain first value; country conflicts require review
+SAMN38511265,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 7; Table 2 TS2 row 5382,retain first value; country conflicts require review
+SAMN38511265,strain,OC-840,IR-OC840,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 7; Table 2 TS2 row 5382,retain first value; country conflicts require review
+SAMN41503817,geo_loc_name,Iran: Esfahan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 245; Table 2 TS2 row 5383,retain first value; country conflicts require review
+SAMN38511282,geo_loc_name,Iran: Kerman,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 24; Table 2 TS2 row 5384,retain first value; country conflicts require review
+SAMN38511282,strain,OC-854,IR-OC854,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 24; Table 2 TS2 row 5384,retain first value; country conflicts require review
+SAMN38511467,geo_loc_name,Iran: Iraq,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 209; Table 2 TS2 row 5385,retain first value; country conflicts require review
+SAMN38511467,strain,OC-897,IR-OC897,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 209; Table 2 TS2 row 5385,retain first value; country conflicts require review
+SAMN38511385,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 127; Table 2 TS2 row 5386,retain first value; country conflicts require review
+SAMN38511385,strain,OC-910,IR-OC910,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 127; Table 2 TS2 row 5386,retain first value; country conflicts require review
+SAMN38511445,geo_loc_name,Iran: Guilan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 187; Table 2 TS2 row 5387,retain first value; country conflicts require review
+SAMN38511445,strain,OC-912,IR-OC912,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 187; Table 2 TS2 row 5387,retain first value; country conflicts require review
+SAMN38511394,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 136; Table 2 TS2 row 5388,retain first value; country conflicts require review
+SAMN38511394,strain,OC-913,IR-OC913,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 136; Table 2 TS2 row 5388,retain first value; country conflicts require review
+SAMN38511327,geo_loc_name,Iran: Esfahan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 69; Table 2 TS2 row 5389,retain first value; country conflicts require review
+SAMN38511327,strain,OC-937,IR-OC937,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 69; Table 2 TS2 row 5389,retain first value; country conflicts require review
+SAMN38511433,geo_loc_name,Iran: Qazvin,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 175; Table 2 TS2 row 5390,retain first value; country conflicts require review
+SAMN38511433,strain,OC-939,IR-OC939,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 175; Table 2 TS2 row 5390,retain first value; country conflicts require review
+SAMN38511365,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 107; Table 2 TS2 row 5391,retain first value; country conflicts require review
+SAMN38511365,strain,OC-944,IR-OC944,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 107; Table 2 TS2 row 5391,retain first value; country conflicts require review
+SAMN38511447,geo_loc_name,Iran: Yazd,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 189; Table 2 TS2 row 5392,retain first value; country conflicts require review
+SAMN38511447,strain,OC-945,IR-OC945,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 189; Table 2 TS2 row 5392,retain first value; country conflicts require review
+SAMN38511321,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 63; Table 2 TS2 row 5393,retain first value; country conflicts require review
+SAMN38511321,strain,OC-947,IR-OC947,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 63; Table 2 TS2 row 5393,retain first value; country conflicts require review
+SAMN38511304,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 46; Table 2 TS2 row 5394,retain first value; country conflicts require review
+SAMN38511304,strain,OC-953,IR-OC953,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 46; Table 2 TS2 row 5394,retain first value; country conflicts require review
+SAMN38511302,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 44; Table 2 TS2 row 5395,retain first value; country conflicts require review
+SAMN38511302,strain,OC-963,IR-OC963,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 44; Table 2 TS2 row 5395,retain first value; country conflicts require review
+SAMN38511318,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 60; Table 2 TS2 row 5396,retain first value; country conflicts require review
+SAMN38511318,strain,OC-971,IR-OC971,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 60; Table 2 TS2 row 5396,retain first value; country conflicts require review
+SAMN38511299,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 41; Table 2 TS2 row 5397,retain first value; country conflicts require review
+SAMN38511299,strain,OC-975,IR-OC975,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 41; Table 2 TS2 row 5397,retain first value; country conflicts require review
+SAMN38511462,geo_loc_name,Iran: Zanjan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 204; Table 2 TS2 row 5398,retain first value; country conflicts require review
+SAMN38511462,strain,S-104,IR-S104,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 204; Table 2 TS2 row 5398,retain first value; country conflicts require review
+SAMN38511334,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 76; Table 2 TS2 row 5399,retain first value; country conflicts require review
+SAMN38511334,strain,S-12,IR-S12,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 76; Table 2 TS2 row 5399,retain first value; country conflicts require review
+SAMN38511310,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 52; Table 2 TS2 row 5400,retain first value; country conflicts require review
+SAMN38511310,strain,S-15,IR-S15,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 52; Table 2 TS2 row 5400,retain first value; country conflicts require review
+SAMN38511316,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 58; Table 2 TS2 row 5401,retain first value; country conflicts require review
+SAMN38511316,strain,S-16,IR-S16,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 58; Table 2 TS2 row 5401,retain first value; country conflicts require review
+SAMN38511426,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 168; Table 2 TS2 row 5402,retain first value; country conflicts require review
+SAMN38511426,strain,S-18,IR-S18,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 168; Table 2 TS2 row 5402,retain first value; country conflicts require review
+SAMN38511429,geo_loc_name,Iran: Fars,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 171; Table 2 TS2 row 5403,retain first value; country conflicts require review
+SAMN38511429,strain,S-1,IR-S1,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 171; Table 2 TS2 row 5403,retain first value; country conflicts require review
+SAMN38511270,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 12; Table 2 TS2 row 5404,retain first value; country conflicts require review
+SAMN38511270,strain,S-20,IR-S20,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 12; Table 2 TS2 row 5404,retain first value; country conflicts require review
+SAMN38511454,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 196; Table 2 TS2 row 5405,retain first value; country conflicts require review
+SAMN38511454,strain,S-21,IR-S21,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 196; Table 2 TS2 row 5405,retain first value; country conflicts require review
+SAMN38511448,geo_loc_name,Iran: West Azerbaijan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 190; Table 2 TS2 row 5406,retain first value; country conflicts require review
+SAMN38511448,strain,S-22,IR-S22,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 190; Table 2 TS2 row 5406,retain first value; country conflicts require review
+SAMN38511274,geo_loc_name,Iran: Unknown,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 16; Table 2 TS2 row 5407,retain first value; country conflicts require review
+SAMN38511274,strain,S-2,IR-S2,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 16; Table 2 TS2 row 5407,retain first value; country conflicts require review
+SAMN38511295,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 37; Table 2 TS2 row 5408,retain first value; country conflicts require review
+SAMN38511295,strain,S-31,IR-S31,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 37; Table 2 TS2 row 5408,retain first value; country conflicts require review
+SAMN38511411,geo_loc_name,Iran: Kermanshah,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 153; Table 2 TS2 row 5409,retain first value; country conflicts require review
+SAMN38511411,strain,S-35,IR-S35,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 153; Table 2 TS2 row 5409,retain first value; country conflicts require review
+SAMN38511427,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 169; Table 2 TS2 row 5410,retain first value; country conflicts require review
+SAMN38511427,strain,S-38,IR-S38,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 169; Table 2 TS2 row 5410,retain first value; country conflicts require review
+SAMN38511466,geo_loc_name,Iran: Lorestan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 208; Table 2 TS2 row 5411,retain first value; country conflicts require review
+SAMN38511466,strain,S-3,IR-S3,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 208; Table 2 TS2 row 5411,retain first value; country conflicts require review
+SAMN38511372,geo_loc_name,Iran: Kurdistan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 114; Table 2 TS2 row 5412,retain first value; country conflicts require review
+SAMN38511372,strain,S-43,IR-S43,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 114; Table 2 TS2 row 5412,retain first value; country conflicts require review
+SAMN38511347,geo_loc_name,Iran: Kermanshah,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 89; Table 2 TS2 row 5413,retain first value; country conflicts require review
+SAMN38511347,strain,S-45,IR-S45,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 89; Table 2 TS2 row 5413,retain first value; country conflicts require review
+SAMN38511382,geo_loc_name,Iran: Esfahan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 124; Table 2 TS2 row 5414,retain first value; country conflicts require review
+SAMN38511382,strain,S-47,IR-S47,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 124; Table 2 TS2 row 5414,retain first value; country conflicts require review
+SAMN38511324,geo_loc_name,Iran: Lorestan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 66; Table 2 TS2 row 5415,retain first value; country conflicts require review
+SAMN38511324,strain,S-49,IR-S49,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 66; Table 2 TS2 row 5415,retain first value; country conflicts require review
+SAMN38511487,geo_loc_name,Iran: Esfahan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 229; Table 2 TS2 row 5416,retain first value; country conflicts require review
+SAMN38511487,strain,S-50,IR-S50,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 229; Table 2 TS2 row 5416,retain first value; country conflicts require review
+SAMN38511326,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 68; Table 2 TS2 row 5417,retain first value; country conflicts require review
+SAMN38511326,strain,S-54,IR-S54,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 68; Table 2 TS2 row 5417,retain first value; country conflicts require review
+SAMN38511315,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 57; Table 2 TS2 row 5418,retain first value; country conflicts require review
+SAMN38511315,strain,S-57,IR-S57,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 57; Table 2 TS2 row 5418,retain first value; country conflicts require review
+SAMN38511396,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 138; Table 2 TS2 row 5419,retain first value; country conflicts require review
+SAMN38511396,strain,S-5,IR-S5,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 138; Table 2 TS2 row 5419,retain first value; country conflicts require review
+SAMN38511434,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 176; Table 2 TS2 row 5420,retain first value; country conflicts require review
+SAMN38511434,strain,S-61,IR-S61,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 176; Table 2 TS2 row 5420,retain first value; country conflicts require review
+SAMN38511263,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 5; Table 2 TS2 row 5421,retain first value; country conflicts require review
+SAMN38511263,strain,S-65,IR-S65,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 5; Table 2 TS2 row 5421,retain first value; country conflicts require review
+SAMN38511287,geo_loc_name,Iran: Khuzestan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 29; Table 2 TS2 row 5422,retain first value; country conflicts require review
+SAMN38511287,strain,S-66,IR-S66,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 29; Table 2 TS2 row 5422,retain first value; country conflicts require review
+SAMN38511490,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 232; Table 2 TS2 row 5423,retain first value; country conflicts require review
+SAMN38511490,strain,S-67,IR-S67,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 232; Table 2 TS2 row 5423,retain first value; country conflicts require review
+SAMN38511355,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 97; Table 2 TS2 row 5424,retain first value; country conflicts require review
+SAMN38511355,strain,S-6,IR-S6,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 97; Table 2 TS2 row 5424,retain first value; country conflicts require review
+SAMN38511469,geo_loc_name,Iran: Semnan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 211; Table 2 TS2 row 5425,retain first value; country conflicts require review
+SAMN38511469,strain,S-73,IR-S73,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 211; Table 2 TS2 row 5425,retain first value; country conflicts require review
+SAMN38511323,geo_loc_name,Iran: Tabriz,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 65; Table 2 TS2 row 5426,retain first value; country conflicts require review
+SAMN38511323,strain,S-75,IR-S75,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 65; Table 2 TS2 row 5426,retain first value; country conflicts require review
+SAMN38511486,geo_loc_name,Iran: Kohgiluyeh and Boyer-Ahmad,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 228; Table 2 TS2 row 5427,retain first value; country conflicts require review
+SAMN38511486,strain,S-78,IR-S78,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 228; Table 2 TS2 row 5427,retain first value; country conflicts require review
+SAMN38511452,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 194; Table 2 TS2 row 5428,retain first value; country conflicts require review
+SAMN38511452,strain,S-79,IR-S79,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 194; Table 2 TS2 row 5428,retain first value; country conflicts require review
+SAMN38511451,geo_loc_name,Iran: Sistan and Baluchestan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 193; Table 2 TS2 row 5429,retain first value; country conflicts require review
+SAMN38511451,strain,S-7,IR-S7,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 193; Table 2 TS2 row 5429,retain first value; country conflicts require review
+SAMN38511442,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 184; Table 2 TS2 row 5430,retain first value; country conflicts require review
+SAMN38511442,strain,S-80,IR-S80,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 184; Table 2 TS2 row 5430,retain first value; country conflicts require review
+SAMN38511438,geo_loc_name,Iran: Yazd,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 180; Table 2 TS2 row 5431,retain first value; country conflicts require review
+SAMN38511438,strain,S-84,IR-S84,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 180; Table 2 TS2 row 5431,retain first value; country conflicts require review
+SAMN38511418,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 160; Table 2 TS2 row 5432,retain first value; country conflicts require review
+SAMN38511418,strain,S-85,IR-S85,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 160; Table 2 TS2 row 5432,retain first value; country conflicts require review
+SAMN38511308,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 50; Table 2 TS2 row 5433,retain first value; country conflicts require review
+SAMN38511308,strain,S-91,IR-S91,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 50; Table 2 TS2 row 5433,retain first value; country conflicts require review
+SAMN38511481,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 223; Table 2 TS2 row 5434,retain first value; country conflicts require review
+SAMN38511481,strain,S-97,IR-S97,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 223; Table 2 TS2 row 5434,retain first value; country conflicts require review
+SAMN38511366,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 108; Table 2 TS2 row 5435,retain first value; country conflicts require review
+SAMN38511366,strain,S-99,IR-S99,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 108; Table 2 TS2 row 5435,retain first value; country conflicts require review
+SAMN17865067,geo_loc_name,"Iran: Khuzestan, Sothwestern Iran",Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 Public row 1833; Table 2 TS2 row 6205,retain first value; country conflicts require review
+SAMN17865068,geo_loc_name,"Iran: Khuzestan, Sothwestern Iran",Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 Public row 1834; Table 2 TS2 row 6206,retain first value; country conflicts require review
+SAMN17865069,geo_loc_name,"Iran: Khuzestan, Sothwestern Iran",Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 Public row 1785; Table 2 TS2 row 6207,retain first value; country conflicts require review
+SAMN17865070,geo_loc_name,"Iran: Khuzestan, Sothwestern Iran",Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 Public row 1784; Table 2 TS2 row 6208,retain first value; country conflicts require review
+SAMN17865071,geo_loc_name,"Iran: Khuzestan, Sothwestern Iran",Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 Public row 1835; Table 2 TS2 row 6209,retain first value; country conflicts require review
+SAMN17865072,geo_loc_name,"Iran: Khuzestan, Sothwestern Iran",Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 Public row 1783; Table 2 TS2 row 6210,retain first value; country conflicts require review
+SAMN17865073,geo_loc_name,"Iran: Khuzestan, Sothwestern Iran",Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 Public row 1836; Table 2 TS2 row 6211,retain first value; country conflicts require review
+SAMN38511375,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 117; Table 2 TS2 row 8894,retain first value; country conflicts require review
+SAMN38511375,strain,HC-168,IR-HC168,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 117; Table 2 TS2 row 8894,retain first value; country conflicts require review
+SAMN38511409,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 151; Table 2 TS2 row 8895,retain first value; country conflicts require review
+SAMN38511409,strain,173,IR-173,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 151; Table 2 TS2 row 8895,retain first value; country conflicts require review
+SAMN38511388,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 130; Table 2 TS2 row 8896,retain first value; country conflicts require review
+SAMN38511388,strain,OC-192,IR-OC192,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 130; Table 2 TS2 row 8896,retain first value; country conflicts require review
+SAMN38511373,geo_loc_name,Iran: Khuzestan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 115; Table 2 TS2 row 8897,retain first value; country conflicts require review
+SAMN38511373,strain,19-A,IR-19A-Hp,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 115; Table 2 TS2 row 8897,retain first value; country conflicts require review
+SAMN38511384,geo_loc_name,Iran: Mazandaran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 126; Table 2 TS2 row 8898,retain first value; country conflicts require review
+SAMN38511384,strain,22-A,IR-22A-Hp,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 126; Table 2 TS2 row 8898,retain first value; country conflicts require review
+SAMN38511292,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 34; Table 2 TS2 row 8899,retain first value; country conflicts require review
+SAMN38511292,strain,46-C,IR-46C-Hp,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 34; Table 2 TS2 row 8899,retain first value; country conflicts require review
+SAMN38511296,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 38; Table 2 TS2 row 8900,retain first value; country conflicts require review
+SAMN38511296,strain,46-A,IR-46A,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 38; Table 2 TS2 row 8900,retain first value; country conflicts require review
+SAMN38511406,geo_loc_name,Iran: Zanjan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 148; Table 2 TS2 row 8901,retain first value; country conflicts require review
+SAMN38511406,strain,52-B,IR-52B-Hp,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 148; Table 2 TS2 row 8901,retain first value; country conflicts require review
+SAMN38511328,geo_loc_name,Iran: Mazandaran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 70; Table 2 TS2 row 8902,retain first value; country conflicts require review
+SAMN38511328,strain,58-C,IR-58C-Hp,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 70; Table 2 TS2 row 8902,retain first value; country conflicts require review
+SAMN38511390,geo_loc_name,Iran: Lorestan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 132; Table 2 TS2 row 8903,retain first value; country conflicts require review
+SAMN38511390,strain,72-B,IR-72B,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 132; Table 2 TS2 row 8903,retain first value; country conflicts require review
+SAMN41503803,geo_loc_name,Iran: Golestan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 239; Table 2 TS2 row 8904,retain first value; country conflicts require review
+SAMN38511276,geo_loc_name,Iran: Razavi Khorasan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 18; Table 2 TS2 row 8905,retain first value; country conflicts require review
+SAMN38511276,strain,HC-164,IR-HC164,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 18; Table 2 TS2 row 8905,retain first value; country conflicts require review
+SAMN38511364,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 106; Table 2 TS2 row 8906,retain first value; country conflicts require review
+SAMN38511364,strain,HC-172,IR-HC172-Hp,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 106; Table 2 TS2 row 8906,retain first value; country conflicts require review
+SAMN41503815,geo_loc_name,Iran: Markazi,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 244; Table 2 TS2 row 8907,retain first value; country conflicts require review
+SAMN38511291,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 33; Table 2 TS2 row 8908,retain first value; country conflicts require review
+SAMN38511291,strain,OC-1046,IR-OC1046,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 33; Table 2 TS2 row 8908,retain first value; country conflicts require review
+SAMN41503793,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 238; Table 2 TS2 row 8909,retain first value; country conflicts require review
+SAMN38511456,geo_loc_name,Iran: Qazvin,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 198; Table 2 TS2 row 8910,retain first value; country conflicts require review
+SAMN38511456,strain,OC-1051,IR-OC1051,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 198; Table 2 TS2 row 8910,retain first value; country conflicts require review
+SAMN38511371,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 113; Table 2 TS2 row 8911,retain first value; country conflicts require review
+SAMN38511371,strain,HC-236,IR-HC236,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 113; Table 2 TS2 row 8911,retain first value; country conflicts require review
+SAMN41503819,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 247; Table 2 TS2 row 8912,retain first value; country conflicts require review
+SAMN38511307,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 49; Table 2 TS2 row 8913,retain first value; country conflicts require review
+SAMN38511307,strain,OC-232,IR-OC232,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 49; Table 2 TS2 row 8913,retain first value; country conflicts require review
+SAMN38511431,geo_loc_name,Iran: Esfahan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 173; Table 2 TS2 row 8914,retain first value; country conflicts require review
+SAMN38511431,strain,OC-237,IR-OC237,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 173; Table 2 TS2 row 8914,retain first value; country conflicts require review
+SAMN38511464,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 206; Table 2 TS2 row 8915,retain first value; country conflicts require review
+SAMN38511464,strain,OC-273,IR-OC273,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 206; Table 2 TS2 row 8915,retain first value; country conflicts require review
+SAMN41503805,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 241; Table 2 TS2 row 8916,retain first value; country conflicts require review
+SAMN41503804,geo_loc_name,Iran: Tehran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 240; Table 2 TS2 row 8917,retain first value; country conflicts require review
+SAMN38511378,geo_loc_name,Iran: Khuzestan,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 120; Table 2 TS2 row 8918,retain first value; country conflicts require review
+SAMN38511378,strain,OC-664,IR-OC664,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 120; Table 2 TS2 row 8918,retain first value; country conflicts require review
+SAMN38511476,geo_loc_name,Iran: Mazandaran,Iran,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 218; Table 2 TS2 row 8919,retain first value; country conflicts require review
+SAMN38511476,strain,OC-793,IR-OC793,https://doi.org/10.1038/s41586-024-07991-z Table 1 New row 218; Table 2 TS2 row 8919,retain first value; country conflicts require review

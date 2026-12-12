@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite the dated provisional compilation and original genome sources in Metadata/References.csv."
+type: dataset
+title: "IranHpDB: provisional public Iranian Helicobacter pylori genome collection"
+version: "0.1.4-provisional"
+date-released: "2026-11-25"
+authors:
+  - family-names: "Najafi Disfani"
+    given-names: "Mohammadreza"
+abstract: "A provisional offline catalogue of public Iranian Helicobacter pylori WGS isolates with verified genome FASTAs and public-source evidence. See the accompanying source coverage limitations."
+repository-code: "https://github.com/thisfunny/IranHPdb"
+url: "https://github.com/thisfunny/IranHPdb/releases/tag/v0.1.4-provisional"

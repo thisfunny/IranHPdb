@@ -1,0 +1,1 @@
+IranHpDB.exe bundles CPython 3.12.2 and its standard-library components, including Tcl/Tk and SQLite, using PyInstaller 6.22.3. Python-LICENSE.txt includes third-party notices. PyInstaller has a bootloader exception for bundled applications; see its included license. Genomes retain their source terms; see README.md.

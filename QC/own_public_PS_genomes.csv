@@ -1,0 +1,27 @@
+Public_Strain_Name,IranHpDB_ID,BioProject,BioSample,GCA_GCF,WGS_Accession,SRA_Runs,DOI,Evidence_Description,Mapping_Status,FASTA_Availability
+PSA2,IRHP000254,PRJNA1063236,SAMN39330798,GCA_041645725.1,JBCPWZ01,,10.1186/s12866-026-05688-z,"Supplementary Table S1 (MOESM2), row 2",public PS identity and assembly confirmed,verified
+PSA3,IRHP000255,PRJNA1063235,SAMN39330799,GCA_041645745.1,JBCPXA01,,10.1186/s12866-026-05688-z,"Supplementary Table S1 (MOESM2), row 3",public PS identity and assembly confirmed,verified
+PSA4,IRHP000256,PRJNA1063234,SAMN39330800,GCA_041645755.1,JBCPXB01,,10.1186/s12866-026-05688-z,"Supplementary Table S1 (MOESM2), row 4",public PS identity and assembly confirmed,verified
+PSB3,IRHP000257,PRJNA1063233,SAMN39330801,GCA_041645775.1,JBCPXC01,,10.1186/s12866-026-05688-z,"Supplementary Table S1 (MOESM2), row 5",public PS identity and assembly confirmed,verified
+PSB4,IRHP000258,PRJNA1063232,SAMN39330802,GCA_041645795.1,JBCPXD01,,10.1186/s12866-026-05688-z,"Supplementary Table S1 (MOESM2), row 6",public PS identity and assembly confirmed,verified
+PSC2,IRHP000262,PRJNA1063344,SAMN39335240,GCA_041645895.1,JBCPXH01,,10.1186/s12866-026-05688-z,"Supplementary Table S1 (MOESM2), row 7",public PS identity and assembly confirmed,verified
+PSC4,IRHP000263,PRJNA1063343,SAMN39335241,GCA_041645855.1,JBCPXI01,,10.1186/s12866-026-05688-z,"Supplementary Table S1 (MOESM2), row 8",public PS identity and assembly confirmed,verified
+PSD2,IRHP000268,PRJNA1063348,SAMN39335248,GCA_041646005.1,JBCPXN01,,10.1186/s12866-026-05688-z,"Supplementary Table S1 (MOESM2), row 10",public PS identity and assembly confirmed,verified
+PSD3,IRHP000269,PRJNA1063347,SAMN39335249,GCA_041646065.1,JBCPXO01,,10.1186/s12866-026-05688-z,"Supplementary Table S1 (MOESM2), row 11",public PS identity and assembly confirmed,verified
+PSD4,IRHP000270,PRJNA1063345,SAMN39335250,GCA_041646025.1,JBCPXP01,,10.1186/s12866-026-05688-z,"Supplementary Table S1 (MOESM2), row 12",public PS identity and assembly confirmed,verified
+PSE2,IRHP000247,PRJNA1062828,SAMN39323499,GCA_041729285.1,JAYMYD01,,10.1186/s12866-026-05688-z,"Supplementary Table S1 (MOESM2), row 14",public PS identity and assembly confirmed,verified
+PSE3,IRHP000245,PRJNA1062141,SAMN39289250,GCA_041645605.1,JAYLVP01,,10.1186/s12866-026-05688-z,"Supplementary Table S1 (MOESM2), row 15",public PS identity and assembly confirmed,verified
+PSE4,IRHP000246,PRJNA1062829,SAMN39323497,GCA_041645585.1,JAYMYC01,,10.1186/s12866-026-05688-z,"Supplementary Table S1 (MOESM2), row 16",public PS identity and assembly confirmed,verified
+PSG3,IRHP000250,PRJNA1063231,SAMN39330794,GCA_041645635.1,JBCPWV01,,10.1186/s12866-026-05688-z,"Supplementary Table S1 (MOESM2), row 18",public PS identity and assembly confirmed,verified
+PSG4,IRHP000251,PRJNA1063230,SAMN39330795,GCA_041645665.1,JBCPWW01,,10.1186/s12866-026-05688-z,"Supplementary Table S1 (MOESM2), row 19",public PS identity and assembly confirmed,verified
+PSH1,IRHP000264,PRJNA1063342,SAMN39335242,GCA_041645915.1,JBCPXJ01,,10.1186/s12866-026-05688-z,"Supplementary Table S1 (MOESM2), row 20",public PS identity and assembly confirmed,verified
+PSH3,IRHP000265,PRJNA1063341,SAMN39335243,GCA_041645935.1,JBCPXK01,,10.1186/s12866-026-05688-z,"Supplementary Table S1 (MOESM2), row 21",public PS identity and assembly confirmed,verified
+PSK2,IRHP000259,PRJNA1063335,SAMN39335237,GCA_041645815.1,JBCPXE01,,10.1186/s12866-026-05688-z,"Supplementary Table S1 (MOESM2), row 22",public PS identity and assembly confirmed,verified
+PSK3,IRHP000260,PRJNA1063337,SAMN39335238,GCA_041645865.1,JBCPXF01,,10.1186/s12866-026-05688-z,"Supplementary Table S1 (MOESM2), row 23",public PS identity and assembly confirmed,verified
+PSK4,IRHP000261,PRJNA1063336,SAMN39335239,GCA_041645875.1,JBCPXG01,,10.1186/s12866-026-05688-z,"Supplementary Table S1 (MOESM2), row 24",public PS identity and assembly confirmed,verified
+PSM1,IRHP000266,PRJNA1063340,SAMN39335244,GCA_041645975.1,JBCPXL01,,10.1186/s12866-026-05688-z,"Supplementary Table S1 (MOESM2), row 25",public PS identity and assembly confirmed,verified
+PSM4,IRHP000267,PRJNA1063338,SAMN39335245,GCA_041645995.1,JBCPXM01,,10.1186/s12866-026-05688-z,"Supplementary Table S1 (MOESM2), row 27",public PS identity and assembly confirmed,verified
+PSO1,IRHP000248,PRJNA1063229,SAMN39330791,GCA_041645625.1,JBCPWT01,,10.1186/s12866-026-05688-z,"Supplementary Table S1 (MOESM2), row 28",public PS identity and assembly confirmed,verified
+PSO2,IRHP000249,PRJNA1063228,SAMN39330792,GCA_041645575.1,JBCPWU01,,10.1186/s12866-026-05688-z,"Supplementary Table S1 (MOESM2), row 29",public PS identity and assembly confirmed,verified
+PSO3,IRHP000252,PRJNA1063227,SAMN39330796,GCA_041645685.1,JBCPWX01,,10.1186/s12866-026-05688-z,"Supplementary Table S1 (MOESM2), row 30",public PS identity and assembly confirmed,verified
+PSO4,IRHP000253,PRJNA1063226,SAMN39330797,GCA_041645695.1,JBCPWY01,,10.1186/s12866-026-05688-z,"Supplementary Table S1 (MOESM2), row 31",public PS identity and assembly confirmed,verified

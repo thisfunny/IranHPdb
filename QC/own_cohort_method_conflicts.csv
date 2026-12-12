@@ -1,0 +1,27 @@
+BioSample,Assembly,Repository_Platform,Repository_Assembly_Method,Paper_Platform,Paper_Assembly_Method,Resolution,DOI
+SAMN39335244,GCA_041645975.1,PacBio,HGAP v. 3,Illumina NovaSeq,CLC Genomics Workbench,conflicting descriptions retained; no sequencing platform inferred for absent raw runs,10.1186/s12866-026-05688-z
+SAMN39330792,GCA_041645575.1,PacBio,GS De Novo Assembler v. 3,Illumina NovaSeq,CLC Genomics Workbench,conflicting descriptions retained; no sequencing platform inferred for absent raw runs,10.1186/s12866-026-05688-z
+SAMN39323497,GCA_041645585.1,PacBio,HGAP v. 3,Illumina NovaSeq,CLC Genomics Workbench,conflicting descriptions retained; no sequencing platform inferred for absent raw runs,10.1186/s12866-026-05688-z
+SAMN39330795,GCA_041645665.1,PacBio,HGAP v. 3,Illumina NovaSeq,CLC Genomics Workbench,conflicting descriptions retained; no sequencing platform inferred for absent raw runs,10.1186/s12866-026-05688-z
+SAMN39330800,GCA_041645755.1,PacBio,HGAP v. 3,Illumina NovaSeq,CLC Genomics Workbench,conflicting descriptions retained; no sequencing platform inferred for absent raw runs,10.1186/s12866-026-05688-z
+SAMN39330799,GCA_041645745.1,PacBio,HGAP v. 3,Illumina NovaSeq,CLC Genomics Workbench,conflicting descriptions retained; no sequencing platform inferred for absent raw runs,10.1186/s12866-026-05688-z
+SAMN39323499,GCA_041729285.1,PacBio,HGAP v. 3,Illumina NovaSeq,CLC Genomics Workbench,conflicting descriptions retained; no sequencing platform inferred for absent raw runs,10.1186/s12866-026-05688-z
+SAMN39330796,GCA_041645685.1,PacBio,HGAP v. 3,Illumina NovaSeq,CLC Genomics Workbench,conflicting descriptions retained; no sequencing platform inferred for absent raw runs,10.1186/s12866-026-05688-z
+SAMN39330791,GCA_041645625.1,PacBio,HGAP v. 3,Illumina NovaSeq,CLC Genomics Workbench,conflicting descriptions retained; no sequencing platform inferred for absent raw runs,10.1186/s12866-026-05688-z
+SAMN39335242,GCA_041645915.1,PacBio,HGAP v. 3,Illumina NovaSeq,CLC Genomics Workbench,conflicting descriptions retained; no sequencing platform inferred for absent raw runs,10.1186/s12866-026-05688-z
+SAMN39330802,GCA_041645795.1,PacBio,HGAP v. 3,Illumina NovaSeq,CLC Genomics Workbench,conflicting descriptions retained; no sequencing platform inferred for absent raw runs,10.1186/s12866-026-05688-z
+SAMN39330798,GCA_041645725.1,PacBio,HGAP v. 3,Illumina NovaSeq,CLC Genomics Workbench,conflicting descriptions retained; no sequencing platform inferred for absent raw runs,10.1186/s12866-026-05688-z
+SAMN39330801,GCA_041645775.1,PacBio,HGAP v. 3,Illumina NovaSeq,CLC Genomics Workbench,conflicting descriptions retained; no sequencing platform inferred for absent raw runs,10.1186/s12866-026-05688-z
+SAMN39335240,GCA_041645895.1,PacBio,HGAP v. 3,Illumina NovaSeq,CLC Genomics Workbench,conflicting descriptions retained; no sequencing platform inferred for absent raw runs,10.1186/s12866-026-05688-z
+SAMN39335238,GCA_041645865.1,PacBio,HGAP v. 3,Illumina NovaSeq,CLC Genomics Workbench,conflicting descriptions retained; no sequencing platform inferred for absent raw runs,10.1186/s12866-026-05688-z
+SAMN39335239,GCA_041645875.1,PacBio,HGAP v. 3,Illumina NovaSeq,CLC Genomics Workbench,conflicting descriptions retained; no sequencing platform inferred for absent raw runs,10.1186/s12866-026-05688-z
+SAMN39335237,GCA_041645815.1,PacBio,HGAP v. 3,Illumina NovaSeq,CLC Genomics Workbench,conflicting descriptions retained; no sequencing platform inferred for absent raw runs,10.1186/s12866-026-05688-z
+SAMN39335241,GCA_041645855.1,PacBio,HGAP v. 3,Illumina NovaSeq,CLC Genomics Workbench,conflicting descriptions retained; no sequencing platform inferred for absent raw runs,10.1186/s12866-026-05688-z
+SAMN39335250,GCA_041646025.1,PacBio,HGAP v. 3,Illumina NovaSeq,CLC Genomics Workbench,conflicting descriptions retained; no sequencing platform inferred for absent raw runs,10.1186/s12866-026-05688-z
+SAMN39335249,GCA_041646065.1,PacBio,HGAP v. 3,Illumina NovaSeq,CLC Genomics Workbench,conflicting descriptions retained; no sequencing platform inferred for absent raw runs,10.1186/s12866-026-05688-z
+SAMN39335245,GCA_041645995.1,PacBio,HGAP v. 3,Illumina NovaSeq,CLC Genomics Workbench,conflicting descriptions retained; no sequencing platform inferred for absent raw runs,10.1186/s12866-026-05688-z
+SAMN39330797,GCA_041645695.1,PacBio,HGAP v. 3,Illumina NovaSeq,CLC Genomics Workbench,conflicting descriptions retained; no sequencing platform inferred for absent raw runs,10.1186/s12866-026-05688-z
+SAMN39289250,GCA_041645605.1,PacBio,HGAP v. 3,Illumina NovaSeq,CLC Genomics Workbench,conflicting descriptions retained; no sequencing platform inferred for absent raw runs,10.1186/s12866-026-05688-z
+SAMN39335248,GCA_041646005.1,PacBio,HGAP v. 3,Illumina NovaSeq,CLC Genomics Workbench,conflicting descriptions retained; no sequencing platform inferred for absent raw runs,10.1186/s12866-026-05688-z
+SAMN39335243,GCA_041645935.1,PacBio,HGAP v. 3,Illumina NovaSeq,CLC Genomics Workbench,conflicting descriptions retained; no sequencing platform inferred for absent raw runs,10.1186/s12866-026-05688-z
+SAMN39330794,GCA_041645635.1,PacBio,HGAP v. 3,Illumina NovaSeq,CLC Genomics Workbench,conflicting descriptions retained; no sequencing platform inferred for absent raw runs,10.1186/s12866-026-05688-z

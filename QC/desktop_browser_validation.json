@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "frozen": true,
+  "root": "D:\\codex\\IranHPdb",
+  "counts": [
+    320,
+    211,
+    267
+  ],
+  "checks": [
+    "widgets",
+    "filters",
+    "selection",
+    "details",
+    "sequence_preview",
+    "exact_file_path",
+    "no_run_count_on_home",
+    "copy_checksums",
+    "csv_export",
+    "read_only",
+    "reset"
+  ]
+}

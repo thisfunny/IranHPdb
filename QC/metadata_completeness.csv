@@ -1,0 +1,12 @@
+Field,Known,Total,Percent
+Strain_ID,320,320,100.0
+Original_Strain_Name,320,320,100.0
+BioSample_ID,320,320,100.0
+Country,320,320,100.0
+Province,0,320,0.0
+City,0,320,0.0
+Collection_Year,48,320,15.0
+Isolation_Source,316,320,98.75
+Disease,315,320,98.44
+Genome_Availability,320,320,100.0
+Origin_Evidence,320,320,100.0

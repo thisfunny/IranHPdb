@@ -1,0 +1,53 @@
+Table,Column,Meaning,Missing
+Strains,Strain_ID,Permanent IRHP isolate identifier; never a patient identifier,SQL NULL / empty CSV
+Strains,Original_Strain_Name,"Public source strain label, preserved verbatim",SQL NULL / empty CSV
+Strains,BioSample_ID,Primary public BioSample accession,SQL NULL / empty CSV
+Strains,Country,Normalized biological collection country,SQL NULL / empty CSV
+Strains,Province,Collection province; NULL if not authoritatively resolved,SQL NULL / empty CSV
+Strains,City,Collection city; NULL if not authoritatively resolved,SQL NULL / empty CSV
+Strains,Collection_Year,Year parsed from a public collection date; precision not expanded,SQL NULL / empty CSV
+Strains,Isolation_Source,Public sample material/source description,SQL NULL / empty CSV
+Strains,Disease,Explicit public clinical diagnosis; not inferred,SQL NULL / empty CSV
+Strains,Genome_Availability,"complete_assembly, draft_assembly, raw_reads_only, or assembly_unavailable",SQL NULL / empty CSV
+Strains,Origin_Evidence,Key to collection-country provenance,SQL NULL / empty CSV
+Genomes,Genome_ID,"Logical assembly identifier, normally current versioned GenBank accession",SQL NULL / empty CSV
+Genomes,Strain_ID,Permanent IRHP isolate identifier; never a patient identifier,SQL NULL / empty CSV
+Genomes,BioProject_ID,Public BioProject accession,SQL NULL / empty CSV
+Genomes,GenBank_Accession,Versioned GCA accession,SQL NULL / empty CSV
+Genomes,RefSeq_Accession,Versioned paired GCF accession if present,SQL NULL / empty CSV
+Genomes,WGS_Accession,"Repository WGS project identifier, not a genome FASTA",SQL NULL / empty CSV
+Genomes,Assembly_Level,"Complete Genome, Chromosome, Scaffold or Contig",SQL NULL / empty CSV
+Genomes,Genome_Length_bp,"Repository total assembly sequence length, base pairs",SQL NULL / empty CSV
+Genomes,GC_Content,"Repository GC percentage, not recalculated file GC",SQL NULL / empty CSV
+Genomes,Contig_Count,Repository contig count,SQL NULL / empty CSV
+Genomes,N50,"Repository contig N50, base pairs",SQL NULL / empty CSV
+Genomes,Genome_File,"Portable path to verified local FASTA, relative to package root",SQL NULL / empty CSV
+Genomes,Download_URL,Public repository API/package or run URL,SQL NULL / empty CSV
+Genomes,Release_Date,Public assembly release date,SQL NULL / empty CSV
+Genomes,Is_Preferred,1 for the deterministic preferred assembly; otherwise 0,SQL NULL / empty CSV
+Genomes,Download_Status,downloaded only after actual local validation; pending/download_failed otherwise,SQL NULL / empty CSV
+Genomes,SHA256,SHA-256 of exact local FASTA bytes,SQL NULL / empty CSV
+Genomes,Source_Repository,Source of assembly package,SQL NULL / empty CSV
+Sequencing,Sequencing_ID,"Stable sequencing row key, equal to run accession",SQL NULL / empty CSV
+Sequencing,Strain_ID,Permanent IRHP isolate identifier; never a patient identifier,SQL NULL / empty CSV
+Sequencing,BioProject_ID,Public BioProject accession,SQL NULL / empty CSV
+Sequencing,SRA_Accession,"Unique public SRR, ERR or DRR sequencing run accession",SQL NULL / empty CSV
+Sequencing,Experiment_Accession,"Public SRX, ERX or DRX experiment accession",SQL NULL / empty CSV
+Sequencing,Sequencing_Platform,Repository raw-run platform; not inferred from an assembly,SQL NULL / empty CSV
+Sequencing,Library_Layout,SINGLE or PAIRED as reported by repository,SQL NULL / empty CSV
+Sequencing,Library_Strategy,WGS; source GENOMIC verified in evidence,SQL NULL / empty CSV
+Sequencing,Download_URL,Public repository API/package or run URL,SQL NULL / empty CSV
+References,Reference_ID,Stable source/article key,SQL NULL / empty CSV
+References,Title,Public source or article title,SQL NULL / empty CSV
+References,Authors,Bibliographic authors if verified; otherwise NULL,SQL NULL / empty CSV
+References,Publication_Year,Publication year if verified,SQL NULL / empty CSV
+References,Journal,Journal title if verified,SQL NULL / empty CSV
+References,DOI,Article DOI without URL prefix,SQL NULL / empty CSV
+References,PMID,PubMed identifier if verified,SQL NULL / empty CSV
+References,BioProject_ID,Public BioProject accession,SQL NULL / empty CSV
+References,URL,Public source URL,SQL NULL / empty CSV
+References,Source_Type,repository or article,SQL NULL / empty CSV
+Strain_References,Strain_ID,Permanent IRHP isolate identifier; never a patient identifier,SQL NULL / empty CSV
+Strain_References,Reference_ID,Stable source/article key,SQL NULL / empty CSV
+Strain_References,Evidence_Locator,"Record accession or supplement table, sheet and row",SQL NULL / empty CSV
+Strain_References,Evidence_Note,Brief explanation of the evidence linkage,SQL NULL / empty CSV

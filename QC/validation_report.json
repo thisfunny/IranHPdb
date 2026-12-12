@@ -1,0 +1,45 @@
+{
+  "retrieved_utc": "2026-11-25T21:40:30.078632+00:00",
+  "release_status": "provisional",
+  "counts": {
+    "Strains": 320,
+    "Genomes": 211,
+    "Sequencing": 267,
+    "References": 801,
+    "Strain_References": 1099
+  },
+  "verified_FASTAs": 211,
+  "eligible_assemblies": 211,
+  "genome_bytes": 350545636,
+  "isolates_with_FASTA": 211,
+  "sqlite_integrity": [
+    [
+      "ok"
+    ]
+  ],
+  "foreign_key_errors": [],
+  "errors": [],
+  "live_mysql_tested": true,
+  "own_30_status": {
+    "published_identities": 30,
+    "verified_FASTAs": 26,
+    "public_names_only": true,
+    "unavailable_assemblies_followup": "closed_by_owner",
+    "legacy_aliases_scope": "excluded_by_owner"
+  },
+  "source_coverage_complete": false,
+  "unit_tests": {
+    "tests": 34,
+    "failures": 0,
+    "errors": 0
+  },
+  "repository_md5_files_verified": 211,
+  "raw_read_only": 109,
+  "assembly_levels": {
+    "Contig": 183,
+    "Scaffold": 24,
+    "Complete Genome": 4
+  },
+  "needs_review": 9,
+  "bioprojects": 31
+}

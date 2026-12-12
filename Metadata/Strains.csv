@@ -1,0 +1,321 @@
+Strain_ID,Original_Strain_Name,BioSample_ID,Country,Province,City,Collection_Year,Isolation_Source,Disease,Genome_Availability,Origin_Evidence
+IRHP000001,IRANL104,SAMN17865067,Iran,,,2008,stomach,Antral (non-atrophic) gastritis + DU,draft_assembly,BioSample:SAMN17865067
+IRHP000002,IRANL110,SAMN17865068,Iran,,,2008,stomach,Antral (non-atrophic) gastritis,draft_assembly,BioSample:SAMN17865068
+IRHP000003,IRANL112-91,SAMN17865069,Iran,,,2008,stomach,Antral (non-atrophic) gastritis,draft_assembly,BioSample:SAMN17865069
+IRHP000004,IRANL124-91,SAMN17865070,Iran,,,2008,stomach,(Non-atrophic) Gastritis + duodenitis,draft_assembly,BioSample:SAMN17865070
+IRHP000005,IRANL125,SAMN17865071,Iran,,,2008,stomach,Atrophic gastritis (type B),draft_assembly,BioSample:SAMN17865071
+IRHP000006,IRANL133-91,SAMN17865072,Iran,,,2008,stomach,GERD A,draft_assembly,BioSample:SAMN17865072
+IRHP000007,IRANL97,SAMN17865073,Iran,,,2008,stomach,Antral (non-atrophic) gastritis (bulb deformity in duodenum + nodularity in antrum),draft_assembly,BioSample:SAMN17865073
+IRHP000008,HpGP-IRN-001,SAMN19960102,Iran,,,,,,complete_assembly,BioSample:SAMN19960102
+IRHP000009,HpGP-IRN-002,SAMN19960103,Iran,,,,,,complete_assembly,BioSample:SAMN19960103
+IRHP000010,HpGP-IRN-003,SAMN19960104,Iran,,,,,,complete_assembly,BioSample:SAMN19960104
+IRHP000011,HpGP-IRN-009,SAMN19960105,Iran,,,,,,complete_assembly,BioSample:SAMN19960105
+IRHP000012,OC-1005,SAMN38511262,Iran,,,,"Gastric biopsy, antrum",Peptic ulcer disease (PUD),draft_assembly,BioSample:SAMN38511262
+IRHP000013,S-65,SAMN38511263,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511263
+IRHP000014,OC-543,SAMN38511264,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511264
+IRHP000015,OC-840,SAMN38511265,Iran,,,,"Gastric biopsy, antrum",Peptic ulcer disease (PUD),draft_assembly,BioSample:SAMN38511265
+IRHP000016,HC-206,SAMN38511266,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511266
+IRHP000017,1038,SAMN38511267,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511267
+IRHP000018,1036,SAMN38511268,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511268
+IRHP000019,42-C,SAMN38511269,Iran,,,,"Gastric biopsy, cardia",Gastritis,raw_reads_only,BioSample:SAMN38511269
+IRHP000020,S-20,SAMN38511270,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511270
+IRHP000021,OC-1116,SAMN38511271,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511271
+IRHP000022,OC-375,SAMN38511272,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511272
+IRHP000023,OC-239,SAMN38511273,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511273
+IRHP000024,S-2,SAMN38511274,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511274
+IRHP000025,OC-473,SAMN38511275,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511275
+IRHP000026,HC-164,SAMN38511276,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511276
+IRHP000027,OC-248,SAMN38511277,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511277
+IRHP000028,OC-722,SAMN38511278,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511278
+IRHP000029,OC-80,SAMN38511279,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511279
+IRHP000030,OC-245,SAMN38511280,Iran,,,,"Gastric biopsy, antrum",Intestinal metaplasia,draft_assembly,BioSample:SAMN38511280
+IRHP000031,OC-353,SAMN38511281,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511281
+IRHP000032,OC-854,SAMN38511282,Iran,,,,"Gastric biopsy, antrum",Peptic ulcer disease (PUD),draft_assembly,BioSample:SAMN38511282
+IRHP000033,OC-814,SAMN38511283,Iran,,,,"Gastric biopsy, antrum",Peptic ulcer disease (PUD),draft_assembly,BioSample:SAMN38511283
+IRHP000034,1027,SAMN38511284,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511284
+IRHP000035,HC-447,SAMN38511285,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511285
+IRHP000036,OC-681,SAMN38511286,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511286
+IRHP000037,S-66,SAMN38511287,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511287
+IRHP000038,OC-468,SAMN38511288,Iran,,,,"Gastric biopsy, antrum",Peptic ulcer disease (PUD),draft_assembly,BioSample:SAMN38511288
+IRHP000039,46-B,SAMN38511289,Iran,,,,"Gastric biopsy, corpus",Gastritis,raw_reads_only,BioSample:SAMN38511289
+IRHP000040,HC-174,SAMN38511290,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511290
+IRHP000041,OC-1046,SAMN38511291,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511291
+IRHP000042,46-C,SAMN38511292,Iran,,,,"Gastric biopsy, cardia",Gastritis,raw_reads_only,BioSample:SAMN38511292
+IRHP000043,HC-446,SAMN38511293,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511293
+IRHP000044,OC-364,SAMN38511294,Iran,,,,"Gastric biopsy, antrum",Peptic ulcer disease (PUD),draft_assembly,BioSample:SAMN38511294
+IRHP000045,S-31,SAMN38511295,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511295
+IRHP000046,46-A,SAMN38511296,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511296
+IRHP000047,153,SAMN38511297,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511297
+IRHP000048,OC-776,SAMN38511298,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511298
+IRHP000049,OC-975,SAMN38511299,Iran,,,,"Gastric biopsy, antrum",Intestinal metaplasia,draft_assembly,BioSample:SAMN38511299
+IRHP000050,HC-176,SAMN38511300,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511300
+IRHP000051,OC-427,SAMN38511301,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511301
+IRHP000052,OC-963,SAMN38511302,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511302
+IRHP000053,HC-70,SAMN38511303,Iran,,,,"Gastric biopsy, antrum",Peptic ulcer disease (PUD),draft_assembly,BioSample:SAMN38511303
+IRHP000054,OC-953,SAMN38511304,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511304
+IRHP000055,OC-689,SAMN38511305,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511305
+IRHP000056,OC-639,SAMN38511306,Iran,,,,"Gastric biopsy, antrum",Peptic ulcer disease (PUD),raw_reads_only,BioSample:SAMN38511306
+IRHP000057,OC-232,SAMN38511307,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511307
+IRHP000058,S-91,SAMN38511308,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511308
+IRHP000059,139,SAMN38511309,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511309
+IRHP000060,S-15,SAMN38511310,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511310
+IRHP000061,HC-738,SAMN38511311,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511311
+IRHP000062,OC-546,SAMN38511312,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511312
+IRHP000063,HC-119,SAMN38511313,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511313
+IRHP000064,OC-813,SAMN38511314,Iran,,,,"Gastric biopsy, antrum",Gastroesophageal eflux disease (GERD),draft_assembly,BioSample:SAMN38511314
+IRHP000065,S-57,SAMN38511315,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511315
+IRHP000066,S-16,SAMN38511316,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511316
+IRHP000067,OC-1094,SAMN38511317,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511317
+IRHP000068,OC-971,SAMN38511318,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511318
+IRHP000069,OC-561,SAMN38511319,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511319
+IRHP000070,OC-585,SAMN38511320,Iran,,,,"Gastric biopsy, antrum",Gastric cancer,draft_assembly,BioSample:SAMN38511320
+IRHP000071,OC-947,SAMN38511321,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511321
+IRHP000072,HC-196,SAMN38511322,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511322
+IRHP000073,S-75,SAMN38511323,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511323
+IRHP000074,S-49,SAMN38511324,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511324
+IRHP000075,OC-1065,SAMN38511325,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511325
+IRHP000076,S-54,SAMN38511326,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511326
+IRHP000077,OC-937,SAMN38511327,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511327
+IRHP000078,58-C,SAMN38511328,Iran,,,,"Gastric biopsy, cardia",Gastritis,raw_reads_only,BioSample:SAMN38511328
+IRHP000079,HC-506,SAMN38511329,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511329
+IRHP000080,HC-147,SAMN38511330,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511330
+IRHP000081,OC-816,SAMN38511331,Iran,,,,"Gastric biopsy, antrum",Peptic ulcer disease (PUD),draft_assembly,BioSample:SAMN38511331
+IRHP000082,58-A,SAMN38511332,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511332
+IRHP000083,OC-159,SAMN38511333,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511333
+IRHP000084,S-12,SAMN38511334,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511334
+IRHP000085,OC-112,SAMN38511335,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511335
+IRHP000086,OC-359,SAMN38511336,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511336
+IRHP000087,OC-808,SAMN38511337,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511337
+IRHP000088,HC-725,SAMN38511338,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511338
+IRHP000089,OC-1021,SAMN38511339,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511339
+IRHP000090,OC-467,SAMN38511340,Iran,,,,"Gastric biopsy, antrum",Peptic ulcer disease (PUD),draft_assembly,BioSample:SAMN38511340
+IRHP000091,OC-815,SAMN38511341,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511341
+IRHP000092,HC-312,SAMN38511342,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511342
+IRHP000093,1032,SAMN38511343,Iran,,,,"Gastric biopsy, antrum",Gastroesophageal eflux disease (GERD),raw_reads_only,BioSample:SAMN38511343
+IRHP000094,OC-652,SAMN38511344,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511344
+IRHP000095,OC-751,SAMN38511345,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511345
+IRHP000096,HC-143,SAMN38511346,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511346
+IRHP000097,S-45,SAMN38511347,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511347
+IRHP000098,15-C,SAMN38511348,Iran,,,,"Gastric biopsy, cardia",Gastritis,raw_reads_only,BioSample:SAMN38511348
+IRHP000099,OC-611,SAMN38511349,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511349
+IRHP000100,OC-15,SAMN38511350,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511350
+IRHP000101,HC-113,SAMN38511351,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511351
+IRHP000102,52-A,SAMN38511352,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511352
+IRHP000103,OC-485,SAMN38511353,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511353
+IRHP000104,OC-256,SAMN38511354,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511354
+IRHP000105,S-6,SAMN38511355,Iran,,,,"Gastric biopsy, antrum",Healthy,raw_reads_only,BioSample:SAMN38511355
+IRHP000106,OC-803,SAMN38511356,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511356
+IRHP000107,OC-287,SAMN38511357,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511357
+IRHP000108,23-B,SAMN38511358,Iran,,,,"Gastric biopsy, corpus",Gastritis,raw_reads_only,BioSample:SAMN38511358
+IRHP000109,OC-494,SAMN38511359,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511359
+IRHP000110,OC-23,SAMN38511360,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511360
+IRHP000111,22-C,SAMN38511361,Iran,,,,"Gastric biopsy, cardia",Gastritis,draft_assembly,BioSample:SAMN38511361
+IRHP000112,OC-457,SAMN38511362,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511362
+IRHP000113,OC-236,SAMN38511363,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511363
+IRHP000114,HC-172,SAMN38511364,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511364
+IRHP000115,OC-944,SAMN38511365,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511365
+IRHP000116,S-99,SAMN38511366,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511366
+IRHP000117,OC-263,SAMN38511367,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511367
+IRHP000118,HC-179,SAMN38511368,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511368
+IRHP000119,OC-1110,SAMN38511369,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511369
+IRHP000120,HC-132,SAMN38511370,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511370
+IRHP000121,HC-236,SAMN38511371,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511371
+IRHP000122,S-43,SAMN38511372,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511372
+IRHP000123,19-A,SAMN38511373,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511373
+IRHP000124,OC-1107,SAMN38511374,Iran,,,,"Gastric biopsy, antrum",Gastric cancer,draft_assembly,BioSample:SAMN38511374
+IRHP000125,HC-168,SAMN38511375,Iran,,,,"Gastric biopsy, antrum",Peptic ulcer disease (PUD),draft_assembly,BioSample:SAMN38511375
+IRHP000126,OC-806,SAMN38511376,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511376
+IRHP000127,OC-630,SAMN38511377,Iran,,,,"Gastric biopsy, antrum",Peptic ulcer disease (PUD),raw_reads_only,BioSample:SAMN38511377
+IRHP000128,OC-664,SAMN38511378,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511378
+IRHP000129,OC-283,SAMN38511379,Iran,,,,"Gastric biopsy, antrum",Gastric cancer,draft_assembly,BioSample:SAMN38511379
+IRHP000130,168,SAMN38511380,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511380
+IRHP000131,19-B,SAMN38511381,Iran,,,,"Gastric biopsy, corpus",Gastritis,raw_reads_only,BioSample:SAMN38511381
+IRHP000132,S-47,SAMN38511382,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511382
+IRHP000133,HC-514,SAMN38511383,Iran,,,,"Gastric biopsy, antrum",Peptic ulcer disease (PUD),draft_assembly,BioSample:SAMN38511383
+IRHP000134,22-A,SAMN38511384,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511384
+IRHP000135,OC-910,SAMN38511385,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511385
+IRHP000136,192,SAMN38511386,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511386
+IRHP000137,73-B,SAMN38511387,Iran,,,,"Gastric biopsy, corpus",Gastritis,draft_assembly,BioSample:SAMN38511387
+IRHP000138,OC-192,SAMN38511388,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511388
+IRHP000139,1025,SAMN38511389,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511389
+IRHP000140,72-B,SAMN38511390,Iran,,,,"Gastric biopsy, corpus",Gastritis,draft_assembly,BioSample:SAMN38511390
+IRHP000141,OC-217,SAMN38511391,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511391
+IRHP000142,OC-805,SAMN38511392,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511392
+IRHP000143,HC-138,SAMN38511393,Iran,,,,"Gastric biopsy, antrum",Peptic ulcer disease (PUD),draft_assembly,BioSample:SAMN38511393
+IRHP000144,OC-913,SAMN38511394,Iran,,,,"Gastric biopsy, antrum",Peptic ulcer disease (PUD),draft_assembly,BioSample:SAMN38511394
+IRHP000145,OC-562,SAMN38511395,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511395
+IRHP000146,S-5,SAMN38511396,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511396
+IRHP000147,OC-505,SAMN38511397,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511397
+IRHP000148,OC-151,SAMN38511398,Iran,,,,"Gastric biopsy, antrum",Peptic ulcer disease (PUD),draft_assembly,BioSample:SAMN38511398
+IRHP000149,OC-180,SAMN38511399,Iran,,,,"Gastric biopsy, antrum",Intestinal metaplasia,draft_assembly,BioSample:SAMN38511399
+IRHP000150,HC-175,SAMN38511400,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511400
+IRHP000151,HC-163,SAMN38511401,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511401
+IRHP000152,HC-627,SAMN38511402,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511402
+IRHP000153,OC-309,SAMN38511403,Iran,,,,"Gastric biopsy, antrum",Duodenitis,draft_assembly,BioSample:SAMN38511403
+IRHP000154,OC-571,SAMN38511404,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511404
+IRHP000155,HC-207,SAMN38511405,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511405
+IRHP000156,52-B,SAMN38511406,Iran,,,,"Gastric biopsy, corpus",Gastritis,raw_reads_only,BioSample:SAMN38511406
+IRHP000157,OC-795,SAMN38511407,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511407
+IRHP000158,OC-691,SAMN38511408,Iran,,,,"Gastric biopsy, antrum",Peptic ulcer disease (PUD),draft_assembly,BioSample:SAMN38511408
+IRHP000159,173,SAMN38511409,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511409
+IRHP000160,OC-731,SAMN38511410,Iran,,,,"Gastric biopsy, antrum",Healthy,draft_assembly,BioSample:SAMN38511410
+IRHP000161,S-35,SAMN38511411,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511411
+IRHP000162,OC-443,SAMN38511412,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511412
+IRHP000163,OC-542,SAMN38511413,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511413
+IRHP000164,OC-739,SAMN38511414,Iran,,,,"Gastric biopsy, antrum",Duodenitis,draft_assembly,BioSample:SAMN38511414
+IRHP000165,HC-188,SAMN38511415,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511415
+IRHP000166,OC-81,SAMN38511416,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511416
+IRHP000167,OC-1062,SAMN38511417,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511417
+IRHP000168,S-85,SAMN38511418,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511418
+IRHP000169,HC-78,SAMN38511419,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511419
+IRHP000170,HC-87,SAMN38511420,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511420
+IRHP000171,OC-819,SAMN38511421,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511421
+IRHP000172,1034,SAMN38511422,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511422
+IRHP000173,OC-231,SAMN38511423,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511423
+IRHP000174,OC-702,SAMN38511424,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511424
+IRHP000175,OC-1019,SAMN38511425,Iran,,,,"Gastric biopsy, antrum",Barrett's esophagus,draft_assembly,BioSample:SAMN38511425
+IRHP000176,S-18,SAMN38511426,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511426
+IRHP000177,S-38,SAMN38511427,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511427
+IRHP000178,OC-241,SAMN38511428,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511428
+IRHP000179,S-1,SAMN38511429,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511429
+IRHP000180,OC-576,SAMN38511430,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511430
+IRHP000181,OC-237,SAMN38511431,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511431
+IRHP000182,OC-442,SAMN38511432,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511432
+IRHP000183,OC-939,SAMN38511433,Iran,,,,"Gastric biopsy, antrum",Peptic ulcer disease (PUD),raw_reads_only,BioSample:SAMN38511433
+IRHP000184,S-61,SAMN38511434,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511434
+IRHP000185,OC-528,SAMN38511435,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511435
+IRHP000186,1043,SAMN38511436,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511436
+IRHP000187,HC-487,SAMN38511437,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511437
+IRHP000188,S-84,SAMN38511438,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511438
+IRHP000189,HC-208,SAMN38511439,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511439
+IRHP000190,OC-601,SAMN38511440,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511440
+IRHP000191,OC-247,SAMN38511441,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511441
+IRHP000192,S-80,SAMN38511442,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511442
+IRHP000193,OC-474,SAMN38511443,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511443
+IRHP000194,HC-231,SAMN38511444,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511444
+IRHP000195,OC-912,SAMN38511445,Iran,,,,"Gastric biopsy, antrum",Peptic ulcer disease (PUD),draft_assembly,BioSample:SAMN38511445
+IRHP000196,HC-194,SAMN38511446,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511446
+IRHP000197,OC-945,SAMN38511447,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511447
+IRHP000198,S-22,SAMN38511448,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511448
+IRHP000199,OC-1127,SAMN38511449,Iran,,,,"Gastric biopsy, antrum",Peptic ulcer disease (PUD),draft_assembly,BioSample:SAMN38511449
+IRHP000200,HC-187,SAMN38511450,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511450
+IRHP000201,S-7,SAMN38511451,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511451
+IRHP000202,S-79,SAMN38511452,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511452
+IRHP000203,518,SAMN38511453,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511453
+IRHP000204,S-21,SAMN38511454,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511454
+IRHP000205,OC-261,SAMN38511455,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511455
+IRHP000206,OC-1051,SAMN38511456,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511456
+IRHP000207,OC-175,SAMN38511457,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511457
+IRHP000208,HC-383,SAMN38511458,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511458
+IRHP000209,OC-179,SAMN38511459,Iran,,,,"Gastric biopsy, antrum",Gastric cancer,draft_assembly,BioSample:SAMN38511459
+IRHP000210,OC-258,SAMN38511460,Iran,,,,"Gastric biopsy, antrum",Peptic ulcer disease (PUD),draft_assembly,BioSample:SAMN38511460
+IRHP000211,OC-661,SAMN38511461,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511461
+IRHP000212,S-104,SAMN38511462,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511462
+IRHP000213,OC-3,SAMN38511463,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511463
+IRHP000214,OC-273,SAMN38511464,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511464
+IRHP000215,HC-727,SAMN38511465,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511465
+IRHP000216,S-3,SAMN38511466,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511466
+IRHP000217,OC-897,SAMN38511467,Iran,,,,"Gastric biopsy, antrum",Peptic ulcer disease (PUD),draft_assembly,BioSample:SAMN38511467
+IRHP000218,OC-1112,SAMN38511468,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511468
+IRHP000219,S-73,SAMN38511469,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511469
+IRHP000220,OC-373,SAMN38511470,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511470
+IRHP000221,OC-454,SAMN38511471,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511471
+IRHP000222,HC-491,SAMN38511472,Iran,,,,"Gastric biopsy, antrum",Peptic ulcer disease (PUD),draft_assembly,BioSample:SAMN38511472
+IRHP000223,OC-348,SAMN38511473,Iran,,,,"Gastric biopsy, antrum",Peptic ulcer disease (PUD),draft_assembly,BioSample:SAMN38511473
+IRHP000224,HC-100,SAMN38511474,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511474
+IRHP000225,HC-133,SAMN38511475,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511475
+IRHP000226,OC-793,SAMN38511476,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511476
+IRHP000227,OC-796,SAMN38511477,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511477
+IRHP000228,732,SAMN38511478,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511478
+IRHP000229,59-B,SAMN38511479,Iran,,,,"Gastric biopsy, corpus",Gastritis,raw_reads_only,BioSample:SAMN38511479
+IRHP000230,OC-748,SAMN38511480,Iran,,,,"Gastric biopsy, antrum",Peptic ulcer disease (PUD),draft_assembly,BioSample:SAMN38511480
+IRHP000231,S-97,SAMN38511481,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511481
+IRHP000232,HC-452,SAMN38511482,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511482
+IRHP000233,OC-190,SAMN38511483,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511483
+IRHP000234,OC-4,SAMN38511484,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511484
+IRHP000235,OC-30,SAMN38511485,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511485
+IRHP000236,S-78,SAMN38511486,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511486
+IRHP000237,S-50,SAMN38511487,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511487
+IRHP000238,HC-255,SAMN38511488,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511488
+IRHP000239,HC-256,SAMN38511489,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511489
+IRHP000240,S-67,SAMN38511490,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN38511490
+IRHP000241,HC-149,SAMN38511491,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511491
+IRHP000242,HC-320,SAMN38511492,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511492
+IRHP000243,OC-1047,SAMN38511493,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511493
+IRHP000244,OC-737,SAMN38511494,Iran,,,,"Gastric biopsy, antrum",Gastritis,draft_assembly,BioSample:SAMN38511494
+IRHP000245,PSE3,SAMN39289250,Iran,,,2021,Gastric biopsy,gastritis,draft_assembly,BioSample:SAMN39289250
+IRHP000246,PSE4,SAMN39323497,Iran,,,2021,gastric biopsy,gastritis,draft_assembly,BioSample:SAMN39323497
+IRHP000247,PSE2,SAMN39323499,Iran,,,2021,gastric biopsy,gastritis,draft_assembly,BioSample:SAMN39323499
+IRHP000248,PSO1,SAMN39330791,Iran,,,2021,gastric biopsy,gastritis,draft_assembly,BioSample:SAMN39330791
+IRHP000249,PSO2,SAMN39330792,Iran,,,2021,gastric biopsy,gastritis,draft_assembly,BioSample:SAMN39330792
+IRHP000250,PSG3,SAMN39330794,Iran,,,2021,gastric biopsy,gastritis,draft_assembly,BioSample:SAMN39330794
+IRHP000251,PSG4,SAMN39330795,Iran,,,2021,gastric biopsy,gastritis,draft_assembly,BioSample:SAMN39330795
+IRHP000252,PSO3,SAMN39330796,Iran,,,2021,gastric biopsy,gastritis,draft_assembly,BioSample:SAMN39330796
+IRHP000253,PSO4,SAMN39330797,Iran,,,2021,gastric biopsy,gastritis,draft_assembly,BioSample:SAMN39330797
+IRHP000254,PSA2,SAMN39330798,Iran,,,2021,gastric biopsy,gastritis,draft_assembly,BioSample:SAMN39330798
+IRHP000255,PSA3,SAMN39330799,Iran,,,2021,gastric biopsy,gastritis,draft_assembly,BioSample:SAMN39330799
+IRHP000256,PSA4,SAMN39330800,Iran,,,2021,gastric biopsy,gastritis,draft_assembly,BioSample:SAMN39330800
+IRHP000257,PSB3,SAMN39330801,Iran,,,2021,gastric biopsy,gastritis,draft_assembly,BioSample:SAMN39330801
+IRHP000258,PSB4,SAMN39330802,Iran,,,2021,gastric biopsy,gastritis,draft_assembly,BioSample:SAMN39330802
+IRHP000259,PSK2,SAMN39335237,Iran,,,2021,gastric biopsy,gastritis,draft_assembly,BioSample:SAMN39335237
+IRHP000260,PSK3,SAMN39335238,Iran,,,2021,gastric biopsy,gastritis,draft_assembly,BioSample:SAMN39335238
+IRHP000261,PSK4,SAMN39335239,Iran,,,2021,gastric biopsy,gastritis,draft_assembly,BioSample:SAMN39335239
+IRHP000262,PSC2,SAMN39335240,Iran,,,2021,gastric biopsy,gastritis,draft_assembly,BioSample:SAMN39335240
+IRHP000263,PSC4,SAMN39335241,Iran,,,2021,gastric biopsy,gastritis,draft_assembly,BioSample:SAMN39335241
+IRHP000264,PSH1,SAMN39335242,Iran,,,2021,gastric biopsy,gastritis,draft_assembly,BioSample:SAMN39335242
+IRHP000265,PSH3,SAMN39335243,Iran,,,2021,gastric biopsy,gastritis,draft_assembly,BioSample:SAMN39335243
+IRHP000266,PSM1,SAMN39335244,Iran,,,2021,gastric biopsy,gastritis,draft_assembly,BioSample:SAMN39335244
+IRHP000267,PSM4,SAMN39335245,Iran,,,2021,gastric biopsy,gastritis,draft_assembly,BioSample:SAMN39335245
+IRHP000268,PSD2,SAMN39335248,Iran,,,2021,gastric biopsy,gastritis,draft_assembly,BioSample:SAMN39335248
+IRHP000269,PSD3,SAMN39335249,Iran,,,2021,gastric biopsy,gastritis,draft_assembly,BioSample:SAMN39335249
+IRHP000270,PSD4,SAMN39335250,Iran,,,2021,gastric biopsy,gastritis,draft_assembly,BioSample:SAMN39335250
+IRHP000271,IRAN1KH,SAMN39832423,Iran,,,2018,stomach,0,draft_assembly,BioSample:SAMN39832423
+IRHP000272,IRAN5KH,SAMN39832424,Iran,,,2018,stomach,0,draft_assembly,BioSample:SAMN39832424
+IRHP000273,IRAN65-B,SAMN39832425,Iran,,,2018,stomach,0,draft_assembly,BioSample:SAMN39832425
+IRHP000274,IRANL114-91,SAMN39832426,Iran,,,2018,stomach,0,draft_assembly,BioSample:SAMN39832426
+IRHP000275,IRANL118-91,SAMN39832427,Iran,,,2018,stomach,0,draft_assembly,BioSample:SAMN39832427
+IRHP000276,IRANL18,SAMN39832428,Iran,,,2018,stomach,0,draft_assembly,BioSample:SAMN39832428
+IRHP000277,IRANL59-11,SAMN39832429,Iran,,,2018,stomach,0,draft_assembly,BioSample:SAMN39832429
+IRHP000278,IRANL60-11,SAMN39832430,Iran,,,2018,stomach,0,draft_assembly,BioSample:SAMN39832430
+IRHP000279,IRANL63-11,SAMN39832431,Iran,,,2018,stomach,0,draft_assembly,BioSample:SAMN39832431
+IRHP000280,IRANL63-31,SAMN39832432,Iran,,,2018,stomach,0,draft_assembly,BioSample:SAMN39832432
+IRHP000281,IRANL65-31,SAMN39832433,Iran,,,2018,stomach,0,draft_assembly,BioSample:SAMN39832433
+IRHP000282,IRANL66-31,SAMN39832434,Iran,,,2018,stomach,0,draft_assembly,BioSample:SAMN39832434
+IRHP000283,IRANL72-31,SAMN39832435,Iran,,,2018,stomach,0,draft_assembly,BioSample:SAMN39832435
+IRHP000284,IRANL80,SAMN39832436,Iran,,,2018,stomach,0,draft_assembly,BioSample:SAMN39832436
+IRHP000285,IRANL81,SAMN39832437,Iran,,,2018,stomach,0,draft_assembly,BioSample:SAMN39832437
+IRHP000286,Iran23,SAMN39950132,Iran,,,,Gastric biopsy,,draft_assembly,BioSample:SAMN39950132
+IRHP000287,SAMN41503786,SAMN41503786,Iran,,,,"Gastric biopsy, antrum",Peptic ulcer disease (PUD),raw_reads_only,BioSample:SAMN41503786
+IRHP000288,SAMN41503787,SAMN41503787,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN41503787
+IRHP000289,IR-OC254,SAMN41503788,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN41503788
+IRHP000290,SAMN41503789,SAMN41503789,Iran,,,,"Gastric biopsy, antrum",Peptic ulcer disease (PUD),raw_reads_only,BioSample:SAMN41503789
+IRHP000291,SAMN41503790,SAMN41503790,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN41503790
+IRHP000292,SAMN41503791,SAMN41503791,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN41503791
+IRHP000293,IR-OC149,SAMN41503792,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN41503792
+IRHP000294,IR-HC180,SAMN41503793,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN41503793
+IRHP000295,SAMN41503794,SAMN41503794,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN41503794
+IRHP000296,SAMN41503795,SAMN41503795,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN41503795
+IRHP000297,SAMN41503796,SAMN41503796,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN41503796
+IRHP000298,SAMN41503797,SAMN41503797,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN41503797
+IRHP000299,SAMN41503798,SAMN41503798,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN41503798
+IRHP000300,SAMN41503799,SAMN41503799,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN41503799
+IRHP000301,SAMN41503800,SAMN41503800,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN41503800
+IRHP000302,SAMN41503801,SAMN41503801,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN41503801
+IRHP000303,SAMN41503802,SAMN41503802,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN41503802
+IRHP000304,IR-HC114,SAMN41503803,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN41503803
+IRHP000305,IR-OC557,SAMN41503804,Iran,,,,"Gastric biopsy, antrum",Intestinal metaplasia,raw_reads_only,BioSample:SAMN41503804
+IRHP000306,IR-OC314,SAMN41503805,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN41503805
+IRHP000307,SAMN41503806,SAMN41503806,Iran,,,,"Gastric biopsy, antrum",Peptic ulcer disease (PUD),raw_reads_only,BioSample:SAMN41503806
+IRHP000308,SAMN41503807,SAMN41503807,Iran,,,,"Gastric biopsy, antrum",Peptic ulcer disease (PUD),raw_reads_only,BioSample:SAMN41503807
+IRHP000309,SAMN41503808,SAMN41503808,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN41503808
+IRHP000310,SAMN41503809,SAMN41503809,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN41503809
+IRHP000311,SAMN41503810,SAMN41503810,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN41503810
+IRHP000312,IR-OC250,SAMN41503811,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN41503811
+IRHP000313,IR-OC743,SAMN41503812,Iran,,,,"Gastric biopsy, antrum",Peptic ulcer disease (PUD),raw_reads_only,BioSample:SAMN41503812
+IRHP000314,SAMN41503813,SAMN41503813,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN41503813
+IRHP000315,SAMN41503814,SAMN41503814,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN41503814
+IRHP000316,IR-HC173,SAMN41503815,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN41503815
+IRHP000317,SAMN41503816,SAMN41503816,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN41503816
+IRHP000318,IR-OC846,SAMN41503817,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN41503817
+IRHP000319,IR-OC220,SAMN41503818,Iran,,,,"Gastric biopsy, antrum",Peptic ulcer disease (PUD),raw_reads_only,BioSample:SAMN41503818
+IRHP000320,IR-OC1031,SAMN41503819,Iran,,,,"Gastric biopsy, antrum",Gastritis,raw_reads_only,BioSample:SAMN41503819

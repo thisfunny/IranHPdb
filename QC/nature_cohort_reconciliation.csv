@@ -1,0 +1,275 @@
+Study_ID,Strain_Name,BioSample,Assembly_Accession,Enterobase_Barcode,BioProject,Paper_Availability,Paper_Inclusion,IranHpDB_ID,Verified_FASTAs,Status,Evidence
+HEL_BA4174AA_AS,HP13064,SAMN06329531,GCA_003636995.1,HEL_BA4174AA_AS,PRJNA374603,Public,Included in final dataset,,0,needs accession resolution,Table 1 Public row 1223; Table 2 TS2 row 1373
+HEL_BA4228AA_AS,HP15035,SAMN06329567,GCA_003635905.1,HEL_BA4228AA_AS,PRJNA374603,Public,Included in final dataset,,0,needs accession resolution,Table 1 Public row 1168; Table 2 TS2 row 1388
+HEL_BA4231AA_AS,HP15050,SAMN06329572,GCA_003635845.1,HEL_BA4231AA_AS,PRJNA374603,Public,Included in final dataset,,0,needs accession resolution,Table 1 Public row 1165; Table 2 TS2 row 1389
+HpGP-IRN-001,HpGP-IRN-001,SAMN19960102,GCA_035181505.1,,PRJNA529500,Public,Included in final dataset,IRHP000008,1,confirmed public WGS,Table 1 Public row 3691; Table 2 TS2 row 2567
+HpGP-IRN-002,HpGP-IRN-002,SAMN19960103,GCA_035181485.1,,PRJNA529500,Public,Included in final dataset,IRHP000009,1,confirmed public WGS,Table 1 Public row 3690; Table 2 TS2 row 2568
+HpGP-IRN-003,HpGP-IRN-003,SAMN19960104,GCA_035181465.1,,PRJNA529500,Public,Included in final dataset,IRHP000010,1,confirmed public WGS,Table 1 Public row 3689; Table 2 TS2 row 2569
+HpGP-IRN-009,HpGP-IRN-009,SAMN19960105,GCA_035181345.1,,PRJNA529500,Public,Included in final dataset,IRHP000011,1,confirmed public WGS,Table 1 Public row 3688; Table 2 TS2 row 2570
+HEL_AA5985AA_AS,Iran23,SAMN39950132,,HEL_AA5985AA_AS,PRJNA1034283,First reported in this study,Included in final dataset,IRHP000286,1,confirmed public WGS,Table 1 New row 1237; Table 2 TS2 row 4900
+IR-1025-Hp,IR-1025,SAMN38511389,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000139,0,confirmed public WGS,Table 1 New row 131; Table 2 TS2 row 5203
+IR-1027,IR-1027,SAMN38511284,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000034,1,confirmed public WGS,Table 1 New row 26; Table 2 TS2 row 5204
+IR-1032-Hp,IR-1032,SAMN38511343,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000093,0,confirmed public WGS,Table 1 New row 85; Table 2 TS2 row 5205
+IR-1034-Hp,IR-1034,SAMN38511422,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000172,0,confirmed public WGS,Table 1 New row 164; Table 2 TS2 row 5206
+IR-1036,IR-1036,SAMN38511268,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000018,1,confirmed public WGS,Table 1 New row 10; Table 2 TS2 row 5207
+IR-1038-Hp,IR-1038,SAMN38511267,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000017,0,confirmed public WGS,Table 1 New row 9; Table 2 TS2 row 5208
+IR-1043-Hp,IR-1043,SAMN38511436,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000186,0,confirmed public WGS,Table 1 New row 178; Table 2 TS2 row 5209
+IR-139,IR-139,SAMN38511309,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000059,1,confirmed public WGS,Table 1 New row 51; Table 2 TS2 row 5210
+IR-153,IR-153,SAMN38511297,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000047,1,confirmed public WGS,Table 1 New row 39; Table 2 TS2 row 5211
+IR-15-C-Hp,IR-15C,SAMN38511348,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000098,0,confirmed public WGS,Table 1 New row 90; Table 2 TS2 row 5212
+IR-168,IR-168,SAMN38511380,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000130,1,confirmed public WGS,Table 1 New row 122; Table 2 TS2 row 5213
+IR-HC-138,IR-HC138,SAMN38511393,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000143,1,confirmed public WGS,Table 1 New row 135; Table 2 TS2 row 5214
+IR-192,IR-192,SAMN38511386,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000136,1,confirmed public WGS,Table 1 New row 128; Table 2 TS2 row 5215
+IR-19-B-Hp,IR-19B,SAMN38511381,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000131,0,confirmed public WGS,Table 1 New row 123; Table 2 TS2 row 5216
+IR-22-C,IR-22C,SAMN38511361,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000111,1,confirmed public WGS,Table 1 New row 103; Table 2 TS2 row 5217
+IR-23-B-Hp,IR-23B,SAMN38511358,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000108,0,confirmed public WGS,Table 1 New row 100; Table 2 TS2 row 5218
+IR-42-C-Hp,IR-42C,SAMN38511269,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000019,0,confirmed public WGS,Table 1 New row 11; Table 2 TS2 row 5219
+IR-46-B-Hp,IR-46B,SAMN38511289,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000039,0,confirmed public WGS,Table 1 New row 31; Table 2 TS2 row 5220
+IR-518-Hp,IR-518,SAMN38511453,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000203,0,confirmed public WGS,Table 1 New row 195; Table 2 TS2 row 5221
+IR-52-A-Hp,IR-52A,SAMN38511352,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000102,0,confirmed public WGS,Table 1 New row 94; Table 2 TS2 row 5222
+IR-58-A-Hp,IR-58A,SAMN38511332,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000082,0,confirmed public WGS,Table 1 New row 74; Table 2 TS2 row 5223
+IR-59-B-Hp,IR-59B,SAMN38511479,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000229,0,confirmed public WGS,Table 1 New row 221; Table 2 TS2 row 5224
+IR-73-B,IR-73B,SAMN38511387,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000137,1,confirmed public WGS,Table 1 New row 129; Table 2 TS2 row 5225
+IR-732-Hp,IR-732,SAMN38511478,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000228,0,confirmed public WGS,Table 1 New row 220; Table 2 TS2 row 5226
+IRAN1KH,IRAN1KH,SAMN39832423,,,PRJNA479414,First reported in this study,Included in final dataset,IRHP000271,1,confirmed public WGS,Table 1 New row 1462; Table 2 TS2 row 5227
+IRAN5KH,IRAN5KH,SAMN39832424,,,PRJNA479414,First reported in this study,Included in final dataset,IRHP000272,1,confirmed public WGS,Table 1 New row 1463; Table 2 TS2 row 5228
+IRAN65-B,IRAN65-B,SAMN39832425,,,PRJNA479414,First reported in this study,Included in final dataset,IRHP000273,1,confirmed public WGS,Table 1 New row 1464; Table 2 TS2 row 5229
+IRANL114-91,IRANL114-91,SAMN39832426,,,PRJNA479414,First reported in this study,Included in final dataset,IRHP000274,1,confirmed public WGS,Table 1 New row 1465; Table 2 TS2 row 5230
+IRANL118-91,IRANL118-91,SAMN39832427,,,PRJNA479414,First reported in this study,Included in final dataset,IRHP000275,1,confirmed public WGS,Table 1 New row 1466; Table 2 TS2 row 5231
+IRANL18,IRANL18,SAMN39832428,,,PRJNA479414,First reported in this study,Included in final dataset,IRHP000276,1,confirmed public WGS,Table 1 New row 1467; Table 2 TS2 row 5232
+IRANL59-11,IRANL59-11,SAMN39832429,,,PRJNA479414,First reported in this study,Included in final dataset,IRHP000277,1,confirmed public WGS,Table 1 New row 1468; Table 2 TS2 row 5233
+IRANL60-11,IRANL60-11,SAMN39832430,,,PRJNA479414,First reported in this study,Included in final dataset,IRHP000278,1,confirmed public WGS,Table 1 New row 1469; Table 2 TS2 row 5234
+IRANL63-11,IRANL63-11,SAMN39832431,,,PRJNA479414,First reported in this study,Included in final dataset,IRHP000279,1,confirmed public WGS,Table 1 New row 1470; Table 2 TS2 row 5235
+IRANL63-31,IRANL63-31,SAMN39832432,,,PRJNA479414,First reported in this study,Included in final dataset,IRHP000280,1,confirmed public WGS,Table 1 New row 1471; Table 2 TS2 row 5236
+IRANL65-31,IRANL65-31,SAMN39832433,,,PRJNA479414,First reported in this study,Included in final dataset,IRHP000281,1,confirmed public WGS,Table 1 New row 1472; Table 2 TS2 row 5237
+IRANL66-31,IRANL66-31,SAMN39832434,,,PRJNA479414,First reported in this study,Included in final dataset,IRHP000282,1,confirmed public WGS,Table 1 New row 1473; Table 2 TS2 row 5238
+IRANL72-31,IRANL72-31,SAMN39832435,,,PRJNA479414,First reported in this study,Included in final dataset,IRHP000283,1,confirmed public WGS,Table 1 New row 1474; Table 2 TS2 row 5239
+IRANL80,IRANL80,SAMN39832436,,,PRJNA479414,First reported in this study,Included in final dataset,IRHP000284,1,confirmed public WGS,Table 1 New row 1475; Table 2 TS2 row 5240
+IRANL81,IRANL81,SAMN39832437,,,PRJNA479414,First reported in this study,Included in final dataset,IRHP000285,1,confirmed public WGS,Table 1 New row 1476; Table 2 TS2 row 5241
+IR-HC-100,IR-HC100,SAMN38511474,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000224,1,confirmed public WGS,Table 1 New row 216; Table 2 TS2 row 5242
+IR-HC-113-Hp,IR-HC113,SAMN38511351,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000101,0,confirmed public WGS,Table 1 New row 93; Table 2 TS2 row 5243
+IR-HC-119,IR-HC119,SAMN38511313,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000063,1,confirmed public WGS,Table 1 New row 55; Table 2 TS2 row 5244
+IR-HC-132,IR-HC132,SAMN38511370,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000120,1,confirmed public WGS,Table 1 New row 112; Table 2 TS2 row 5245
+IR-HC-133,IR-HC133,SAMN38511475,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000225,1,confirmed public WGS,Table 1 New row 217; Table 2 TS2 row 5246
+IR-HC-143,IR-HC143,SAMN38511346,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000096,1,confirmed public WGS,Table 1 New row 88; Table 2 TS2 row 5247
+IR-HC-147-Hp,IR-HC147,SAMN38511330,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000080,0,confirmed public WGS,Table 1 New row 72; Table 2 TS2 row 5248
+IR-HC-149,IR-HC149,SAMN38511491,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000241,1,confirmed public WGS,Table 1 New row 233; Table 2 TS2 row 5249
+IR-HC-163,IR-HC163,SAMN38511401,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000151,1,confirmed public WGS,Table 1 New row 143; Table 2 TS2 row 5250
+IR-OC-245,IR-OC245,SAMN38511280,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000030,1,confirmed public WGS,Table 1 New row 22; Table 2 TS2 row 5251
+IR-HC-179,IR-HC179,SAMN38511368,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000118,1,confirmed public WGS,Table 1 New row 110; Table 2 TS2 row 5252
+IR-HC-174,IR-HC174,SAMN38511290,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000040,1,confirmed public WGS,Table 1 New row 32; Table 2 TS2 row 5253
+IR-HC-175,IR-HC175,SAMN38511400,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000150,1,confirmed public WGS,Table 1 New row 142; Table 2 TS2 row 5254
+IR-HC-176,IR-HC176,SAMN38511300,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000050,1,confirmed public WGS,Table 1 New row 42; Table 2 TS2 row 5255
+IR-HC-187,IR-HC187,SAMN38511450,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000200,1,confirmed public WGS,Table 1 New row 192; Table 2 TS2 row 5256
+IR-HC-188,IR-HC188,SAMN38511415,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000165,1,confirmed public WGS,Table 1 New row 157; Table 2 TS2 row 5257
+IR-HC-194,IR-HC194,SAMN38511446,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000196,1,confirmed public WGS,Table 1 New row 188; Table 2 TS2 row 5258
+IR-HC-196,IR-HC196,SAMN38511322,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000072,1,confirmed public WGS,Table 1 New row 64; Table 2 TS2 row 5259
+IR-HC-206,IR-HC206,SAMN38511266,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000016,1,confirmed public WGS,Table 1 New row 8; Table 2 TS2 row 5260
+IR-HC-207,IR-HC207,SAMN38511405,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000155,1,confirmed public WGS,Table 1 New row 147; Table 2 TS2 row 5261
+IR-HC-208,IR-HC208,SAMN38511439,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000189,1,confirmed public WGS,Table 1 New row 181; Table 2 TS2 row 5262
+IR-HC-231,IR-HC231,SAMN38511444,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000194,1,confirmed public WGS,Table 1 New row 186; Table 2 TS2 row 5263
+IR-OC-236,IR-OC236,SAMN38511363,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000113,1,confirmed public WGS,Table 1 New row 105; Table 2 TS2 row 5264
+IR-HC-255,IR-HC255,SAMN38511488,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000238,1,confirmed public WGS,Table 1 New row 230; Table 2 TS2 row 5265
+IR-HC-256,IR-HC256,SAMN38511489,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000239,1,confirmed public WGS,Table 1 New row 231; Table 2 TS2 row 5266
+IR-HC-312,IR-HC312,SAMN38511342,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000092,1,confirmed public WGS,Table 1 New row 84; Table 2 TS2 row 5267
+IR-HC-320,IR-HC320,SAMN38511492,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000242,1,confirmed public WGS,Table 1 New row 234; Table 2 TS2 row 5268
+IR-HC-383,IR-HC383,SAMN38511458,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000208,1,confirmed public WGS,Table 1 New row 200; Table 2 TS2 row 5269
+IR-HC-446-Hp,IR-HC446,SAMN38511293,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000043,0,confirmed public WGS,Table 1 New row 35; Table 2 TS2 row 5270
+IR-HC-447,IR-HC447,SAMN38511285,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000035,1,confirmed public WGS,Table 1 New row 27; Table 2 TS2 row 5271
+IR-HC-452,IR-HC452,SAMN38511482,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000232,1,confirmed public WGS,Table 1 New row 224; Table 2 TS2 row 5272
+IR-HC-487-Hp,IR-HC487,SAMN38511437,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000187,0,confirmed public WGS,Table 1 New row 179; Table 2 TS2 row 5273
+IR-HC-491,IR-HC491,SAMN38511472,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000222,1,confirmed public WGS,Table 1 New row 214; Table 2 TS2 row 5274
+IR-HC-506,IR-HC506,SAMN38511329,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000079,1,confirmed public WGS,Table 1 New row 71; Table 2 TS2 row 5275
+IR-HC-514,IR-HC514,SAMN38511383,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000133,1,confirmed public WGS,Table 1 New row 125; Table 2 TS2 row 5276
+IR-HC-627,IR-HC627,SAMN38511402,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000152,1,confirmed public WGS,Table 1 New row 144; Table 2 TS2 row 5277
+IR-HC-70,IR-HC70,SAMN38511303,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000053,1,confirmed public WGS,Table 1 New row 45; Table 2 TS2 row 5278
+IR-HC-725-Hp,IR-HC725,SAMN38511338,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000088,0,confirmed public WGS,Table 1 New row 80; Table 2 TS2 row 5279
+IR-HC-727,IR-HC727,SAMN38511465,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000215,1,confirmed public WGS,Table 1 New row 207; Table 2 TS2 row 5280
+IR-HC-738-Hp,IR-HC738,SAMN38511311,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000061,0,confirmed public WGS,Table 1 New row 53; Table 2 TS2 row 5281
+IR-HC-78-Hp,IR-HC78,SAMN38511419,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000169,0,confirmed public WGS,Table 1 New row 161; Table 2 TS2 row 5282
+IR-HC-87,IR-HC87,SAMN38511420,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000170,1,confirmed public WGS,Table 1 New row 162; Table 2 TS2 row 5283
+IR-OC-1005,IR-OC1005,SAMN38511262,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000012,1,confirmed public WGS,Table 1 New row 4; Table 2 TS2 row 5284
+IR-OC-1019,IR-OC1019,SAMN38511425,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000175,1,confirmed public WGS,Table 1 New row 167; Table 2 TS2 row 5285
+IR-OC-1021,IR-OC1021,SAMN38511339,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000089,1,confirmed public WGS,Table 1 New row 81; Table 2 TS2 row 5286
+IR-OC-1047,IR-OC1047,SAMN38511493,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000243,1,confirmed public WGS,Table 1 New row 235; Table 2 TS2 row 5287
+IR-OC-1062,IR-OC1062,SAMN38511417,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000167,1,confirmed public WGS,Table 1 New row 159; Table 2 TS2 row 5288
+IR-OC-1065,IR-OC1065,SAMN38511325,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000075,1,confirmed public WGS,Table 1 New row 67; Table 2 TS2 row 5289
+IR-OC-1094,IR-OC1094,SAMN38511317,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000067,1,confirmed public WGS,Table 1 New row 59; Table 2 TS2 row 5290
+IR-OC-1107,IR-OC1107,SAMN38511374,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000124,1,confirmed public WGS,Table 1 New row 116; Table 2 TS2 row 5291
+IR-OC-1110-Hp,IR-OC1110,SAMN38511369,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000119,0,confirmed public WGS,Table 1 New row 111; Table 2 TS2 row 5292
+IR-OC-1112,IR-OC1112,SAMN38511468,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000218,1,confirmed public WGS,Table 1 New row 210; Table 2 TS2 row 5293
+IR-OC-1116,IR-OC1116,SAMN38511271,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000021,1,confirmed public WGS,Table 1 New row 13; Table 2 TS2 row 5294
+IR-OC-1127,IR-OC1127,SAMN38511449,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000199,1,confirmed public WGS,Table 1 New row 191; Table 2 TS2 row 5295
+IR-OC-112,IR-OC112,SAMN38511335,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000085,1,confirmed public WGS,Table 1 New row 77; Table 2 TS2 row 5296
+IR-OC-149,IR-OC149,SAMN41503792,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000293,0,confirmed public WGS,Table 1 New row 237; Table 2 TS2 row 5297
+IR-OC-151,IR-OC151,SAMN38511398,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000148,1,confirmed public WGS,Table 1 New row 140; Table 2 TS2 row 5298
+IR-OC-159,IR-OC159,SAMN38511333,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000083,1,confirmed public WGS,Table 1 New row 75; Table 2 TS2 row 5299
+IR-OC-15,IR-OC15,SAMN38511350,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000100,1,confirmed public WGS,Table 1 New row 92; Table 2 TS2 row 5300
+IR-OC-175,IR-OC175,SAMN38511457,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000207,1,confirmed public WGS,Table 1 New row 199; Table 2 TS2 row 5301
+IR-OC-179,IR-OC179,SAMN38511459,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000209,1,confirmed public WGS,Table 1 New row 201; Table 2 TS2 row 5302
+IR-OC-180,IR-OC180,SAMN38511399,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000149,1,confirmed public WGS,Table 1 New row 141; Table 2 TS2 row 5303
+IR-OC-190,IR-OC190,SAMN38511483,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000233,1,confirmed public WGS,Table 1 New row 225; Table 2 TS2 row 5304
+IR-OC-217,IR-OC217,SAMN38511391,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000141,1,confirmed public WGS,Table 1 New row 133; Table 2 TS2 row 5305
+IR-OC-220,IR-OC220,SAMN41503818,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000319,0,confirmed public WGS,Table 1 New row 246; Table 2 TS2 row 5306
+IR-OC-231,IR-OC231,SAMN38511423,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000173,1,confirmed public WGS,Table 1 New row 165; Table 2 TS2 row 5307
+IR-OC-239,IR-OC239,SAMN38511273,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000023,1,confirmed public WGS,Table 1 New row 15; Table 2 TS2 row 5308
+IR-OC-23-Hp,IR-OC23,SAMN38511360,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000110,0,confirmed public WGS,Table 1 New row 102; Table 2 TS2 row 5309
+IR-OC-241,IR-OC241,SAMN38511428,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000178,1,confirmed public WGS,Table 1 New row 170; Table 2 TS2 row 5310
+IR-OC-247,IR-OC247,SAMN38511441,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000191,1,confirmed public WGS,Table 1 New row 183; Table 2 TS2 row 5311
+IR-OC-248,IR-OC248,SAMN38511277,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000027,1,confirmed public WGS,Table 1 New row 19; Table 2 TS2 row 5312
+IR-OC-250,IR-OC250,SAMN41503811,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000312,0,confirmed public WGS,Table 1 New row 242; Table 2 TS2 row 5313
+IR-OC-254,IR-OC254,SAMN41503788,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000289,0,confirmed public WGS,Table 1 New row 236; Table 2 TS2 row 5314
+IR-OC-256,IR-OC256,SAMN38511354,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000104,1,confirmed public WGS,Table 1 New row 96; Table 2 TS2 row 5315
+IR-OC-258,IR-OC258,SAMN38511460,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000210,1,confirmed public WGS,Table 1 New row 202; Table 2 TS2 row 5316
+IR-OC-261,IR-OC261,SAMN38511455,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000205,1,confirmed public WGS,Table 1 New row 197; Table 2 TS2 row 5317
+IR-OC-263-Hp,IR-OC263,SAMN38511367,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000117,0,confirmed public WGS,Table 1 New row 109; Table 2 TS2 row 5318
+IR-OC-359,IR-OC359,SAMN38511336,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000086,1,confirmed public WGS,Table 1 New row 78; Table 2 TS2 row 5319
+IR-OC-283,IR-OC283,SAMN38511379,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000129,1,confirmed public WGS,Table 1 New row 121; Table 2 TS2 row 5320
+IR-OC-287,IR-OC287,SAMN38511357,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000107,1,confirmed public WGS,Table 1 New row 99; Table 2 TS2 row 5321
+IR-OC-309,IR-OC309,SAMN38511403,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000153,1,confirmed public WGS,Table 1 New row 145; Table 2 TS2 row 5322
+IR-OC-30,IR-OC30,SAMN38511485,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000235,1,confirmed public WGS,Table 1 New row 227; Table 2 TS2 row 5323
+IR-OC-348,IR-OC348,SAMN38511473,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000223,1,confirmed public WGS,Table 1 New row 215; Table 2 TS2 row 5324
+IR-OC-353,IR-OC353,SAMN38511281,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000031,1,confirmed public WGS,Table 1 New row 23; Table 2 TS2 row 5325
+IR-OC-364,IR-OC364,SAMN38511294,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000044,1,confirmed public WGS,Table 1 New row 36; Table 2 TS2 row 5326
+IR-OC-373-Hp,IR-OC373,SAMN38511470,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000220,0,confirmed public WGS,Table 1 New row 212; Table 2 TS2 row 5327
+IR-OC-375,IR-OC375,SAMN38511272,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000022,1,confirmed public WGS,Table 1 New row 14; Table 2 TS2 row 5328
+IR-OC-3-Hp,IR-OC3,SAMN38511463,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000213,0,confirmed public WGS,Table 1 New row 205; Table 2 TS2 row 5329
+IR-OC-427-Hp,IR-OC427,SAMN38511301,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000051,0,confirmed public WGS,Table 1 New row 43; Table 2 TS2 row 5330
+IR-OC-442-Hp,IR-OC442,SAMN38511432,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000182,0,confirmed public WGS,Table 1 New row 174; Table 2 TS2 row 5331
+IR-OC-443,IR-OC443,SAMN38511412,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000162,1,confirmed public WGS,Table 1 New row 154; Table 2 TS2 row 5332
+IR-OC-454-Hp,IR-OC454,SAMN38511471,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000221,0,confirmed public WGS,Table 1 New row 213; Table 2 TS2 row 5333
+IR-OC-457,IR-OC457,SAMN38511362,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000112,1,confirmed public WGS,Table 1 New row 104; Table 2 TS2 row 5334
+IR-OC-467,IR-OC467,SAMN38511340,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000090,1,confirmed public WGS,Table 1 New row 82; Table 2 TS2 row 5335
+IR-OC-468,IR-OC468,SAMN38511288,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000038,1,confirmed public WGS,Table 1 New row 30; Table 2 TS2 row 5336
+IR-OC-473,IR-OC473,SAMN38511275,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000025,1,confirmed public WGS,Table 1 New row 17; Table 2 TS2 row 5337
+IR-OC-474,IR-OC474,SAMN38511443,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000193,1,confirmed public WGS,Table 1 New row 185; Table 2 TS2 row 5338
+IR-OC-485,IR-OC485,SAMN38511353,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000103,1,confirmed public WGS,Table 1 New row 95; Table 2 TS2 row 5339
+IR-OC-494-Hp,IR-OC494,SAMN38511359,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000109,0,confirmed public WGS,Table 1 New row 101; Table 2 TS2 row 5340
+IR-OC-4-Hp,IR-OC4,SAMN38511484,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000234,0,confirmed public WGS,Table 1 New row 226; Table 2 TS2 row 5341
+IR-OC-505-Hp,IR-OC505,SAMN38511397,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000147,0,confirmed public WGS,Table 1 New row 139; Table 2 TS2 row 5342
+IR-OC-528,IR-OC528,SAMN38511435,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000185,1,confirmed public WGS,Table 1 New row 177; Table 2 TS2 row 5343
+IR-OC-542,IR-OC542,SAMN38511413,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000163,1,confirmed public WGS,Table 1 New row 155; Table 2 TS2 row 5344
+IR-OC-543,IR-OC543,SAMN38511264,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000014,1,confirmed public WGS,Table 1 New row 6; Table 2 TS2 row 5345
+IR-OC-546-Hp,IR-OC546,SAMN38511312,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000062,0,confirmed public WGS,Table 1 New row 54; Table 2 TS2 row 5346
+IR-OC-561,IR-OC561,SAMN38511319,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000069,1,confirmed public WGS,Table 1 New row 61; Table 2 TS2 row 5347
+IR-OC-562,IR-OC562,SAMN38511395,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000145,1,confirmed public WGS,Table 1 New row 137; Table 2 TS2 row 5348
+IR-OC-571,IR-OC571,SAMN38511404,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000154,1,confirmed public WGS,Table 1 New row 146; Table 2 TS2 row 5349
+IR-OC-576,IR-OC576,SAMN38511430,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000180,1,confirmed public WGS,Table 1 New row 172; Table 2 TS2 row 5350
+IR-OC-585,IR-OC585,SAMN38511320,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000070,1,confirmed public WGS,Table 1 New row 62; Table 2 TS2 row 5351
+IR-OC-601,IR-OC601,SAMN38511440,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000190,1,confirmed public WGS,Table 1 New row 182; Table 2 TS2 row 5352
+IR-OC-611,IR-OC611,SAMN38511349,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000099,1,confirmed public WGS,Table 1 New row 91; Table 2 TS2 row 5353
+IR-OC-630-Hp,IR-OC630,SAMN38511377,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000127,0,confirmed public WGS,Table 1 New row 119; Table 2 TS2 row 5354
+IR-OC-639-Hp,IR-OC639,SAMN38511306,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000056,0,confirmed public WGS,Table 1 New row 48; Table 2 TS2 row 5355
+IR-OC-652,IR-OC652,SAMN38511344,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000094,1,confirmed public WGS,Table 1 New row 86; Table 2 TS2 row 5356
+IR-OC-661-Hp,IR-OC661,SAMN38511461,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000211,0,confirmed public WGS,Table 1 New row 203; Table 2 TS2 row 5357
+IR-OC-806,IR-OC806,SAMN38511376,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000126,1,confirmed public WGS,Table 1 New row 118; Table 2 TS2 row 5358
+IR-OC-681,IR-OC681,SAMN38511286,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000036,1,confirmed public WGS,Table 1 New row 28; Table 2 TS2 row 5359
+IR-OC-689,IR-OC689,SAMN38511305,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000055,1,confirmed public WGS,Table 1 New row 47; Table 2 TS2 row 5360
+IR-OC-691,IR-OC691,SAMN38511408,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000158,1,confirmed public WGS,Table 1 New row 150; Table 2 TS2 row 5361
+IR-OC-702,IR-OC702,SAMN38511424,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000174,1,confirmed public WGS,Table 1 New row 166; Table 2 TS2 row 5362
+IR-OC-722,IR-OC722,SAMN38511278,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000028,1,confirmed public WGS,Table 1 New row 20; Table 2 TS2 row 5363
+IR-OC-731,IR-OC731,SAMN38511410,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000160,1,confirmed public WGS,Table 1 New row 152; Table 2 TS2 row 5364
+IR-OC-739,IR-OC739,SAMN38511414,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000164,1,confirmed public WGS,Table 1 New row 156; Table 2 TS2 row 5365
+IR-OC-743,IR-OC743,SAMN41503812,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000313,0,confirmed public WGS,Table 1 New row 243; Table 2 TS2 row 5366
+IR-OC-748,IR-OC748,SAMN38511480,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000230,1,confirmed public WGS,Table 1 New row 222; Table 2 TS2 row 5367
+IR-OC-751-Hp,IR-OC751,SAMN38511345,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000095,0,confirmed public WGS,Table 1 New row 87; Table 2 TS2 row 5368
+IR-OC-776,IR-OC776,SAMN38511298,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000048,1,confirmed public WGS,Table 1 New row 40; Table 2 TS2 row 5369
+IR-OC-796,IR-OC796,SAMN38511477,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000227,1,confirmed public WGS,Table 1 New row 219; Table 2 TS2 row 5370
+IR-OC-795,IR-OC795,SAMN38511407,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000157,1,confirmed public WGS,Table 1 New row 149; Table 2 TS2 row 5371
+IR-OC-803-Hp,IR-OC803,SAMN38511356,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000106,0,confirmed public WGS,Table 1 New row 98; Table 2 TS2 row 5372
+IR-OC-805,IR-OC805,SAMN38511392,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000142,1,confirmed public WGS,Table 1 New row 134; Table 2 TS2 row 5373
+IR-OC-808,IR-OC808,SAMN38511337,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000087,1,confirmed public WGS,Table 1 New row 79; Table 2 TS2 row 5374
+IR-OC-80,IR-OC80,SAMN38511279,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000029,1,confirmed public WGS,Table 1 New row 21; Table 2 TS2 row 5375
+IR-OC-813,IR-OC813,SAMN38511314,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000064,1,confirmed public WGS,Table 1 New row 56; Table 2 TS2 row 5376
+IR-OC-814,IR-OC814,SAMN38511283,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000033,1,confirmed public WGS,Table 1 New row 25; Table 2 TS2 row 5377
+IR-OC-815,IR-OC815,SAMN38511341,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000091,1,confirmed public WGS,Table 1 New row 83; Table 2 TS2 row 5378
+IR-OC-816,IR-OC816,SAMN38511331,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000081,1,confirmed public WGS,Table 1 New row 73; Table 2 TS2 row 5379
+IR-OC-819,IR-OC819,SAMN38511421,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000171,1,confirmed public WGS,Table 1 New row 163; Table 2 TS2 row 5380
+IR-OC-81,IR-OC81,SAMN38511416,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000166,1,confirmed public WGS,Table 1 New row 158; Table 2 TS2 row 5381
+IR-OC-840,IR-OC840,SAMN38511265,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000015,1,confirmed public WGS,Table 1 New row 7; Table 2 TS2 row 5382
+IR-OC-846,IR-OC846,SAMN41503817,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000318,0,confirmed public WGS,Table 1 New row 245; Table 2 TS2 row 5383
+IR-OC-854,IR-OC854,SAMN38511282,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000032,1,confirmed public WGS,Table 1 New row 24; Table 2 TS2 row 5384
+IR-OC-897,IR-OC897,SAMN38511467,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000217,1,confirmed public WGS,Table 1 New row 209; Table 2 TS2 row 5385
+IR-OC-910,IR-OC910,SAMN38511385,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000135,1,confirmed public WGS,Table 1 New row 127; Table 2 TS2 row 5386
+IR-OC-912,IR-OC912,SAMN38511445,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000195,1,confirmed public WGS,Table 1 New row 187; Table 2 TS2 row 5387
+IR-OC-913,IR-OC913,SAMN38511394,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000144,1,confirmed public WGS,Table 1 New row 136; Table 2 TS2 row 5388
+IR-OC-937-Hp,IR-OC937,SAMN38511327,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000077,0,confirmed public WGS,Table 1 New row 69; Table 2 TS2 row 5389
+IR-OC-939-Hp,IR-OC939,SAMN38511433,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000183,0,confirmed public WGS,Table 1 New row 175; Table 2 TS2 row 5390
+IR-OC-944,IR-OC944,SAMN38511365,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000115,1,confirmed public WGS,Table 1 New row 107; Table 2 TS2 row 5391
+IR-OC-945,IR-OC945,SAMN38511447,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000197,1,confirmed public WGS,Table 1 New row 189; Table 2 TS2 row 5392
+IR-OC-947,IR-OC947,SAMN38511321,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000071,1,confirmed public WGS,Table 1 New row 63; Table 2 TS2 row 5393
+IR-OC-953,IR-OC953,SAMN38511304,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000054,1,confirmed public WGS,Table 1 New row 46; Table 2 TS2 row 5394
+IR-OC-963,IR-OC963,SAMN38511302,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000052,1,confirmed public WGS,Table 1 New row 44; Table 2 TS2 row 5395
+IR-OC-971,IR-OC971,SAMN38511318,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000068,1,confirmed public WGS,Table 1 New row 60; Table 2 TS2 row 5396
+IR-OC-975,IR-OC975,SAMN38511299,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000049,1,confirmed public WGS,Table 1 New row 41; Table 2 TS2 row 5397
+IR-S-104-Hp,IR-S104,SAMN38511462,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000212,0,confirmed public WGS,Table 1 New row 204; Table 2 TS2 row 5398
+IR-S-12,IR-S12,SAMN38511334,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000084,1,confirmed public WGS,Table 1 New row 76; Table 2 TS2 row 5399
+IR-S-15,IR-S15,SAMN38511310,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000060,1,confirmed public WGS,Table 1 New row 52; Table 2 TS2 row 5400
+IR-S-16-Hp,IR-S16,SAMN38511316,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000066,0,confirmed public WGS,Table 1 New row 58; Table 2 TS2 row 5401
+IR-S-18-Hp,IR-S18,SAMN38511426,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000176,0,confirmed public WGS,Table 1 New row 168; Table 2 TS2 row 5402
+IR-S-1-Hp,IR-S1,SAMN38511429,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000179,0,confirmed public WGS,Table 1 New row 171; Table 2 TS2 row 5403
+IR-S-20,IR-S20,SAMN38511270,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000020,1,confirmed public WGS,Table 1 New row 12; Table 2 TS2 row 5404
+IR-S-21-Hp,IR-S21,SAMN38511454,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000204,0,confirmed public WGS,Table 1 New row 196; Table 2 TS2 row 5405
+IR-S-22-Hp,IR-S22,SAMN38511448,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000198,0,confirmed public WGS,Table 1 New row 190; Table 2 TS2 row 5406
+IR-S-2,IR-S2,SAMN38511274,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000024,1,confirmed public WGS,Table 1 New row 16; Table 2 TS2 row 5407
+IR-S-31-Hp,IR-S31,SAMN38511295,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000045,0,confirmed public WGS,Table 1 New row 37; Table 2 TS2 row 5408
+IR-S-35,IR-S35,SAMN38511411,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000161,1,confirmed public WGS,Table 1 New row 153; Table 2 TS2 row 5409
+IR-S-38-Hp,IR-S38,SAMN38511427,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000177,0,confirmed public WGS,Table 1 New row 169; Table 2 TS2 row 5410
+IR-S-3-Hp,IR-S3,SAMN38511466,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000216,0,confirmed public WGS,Table 1 New row 208; Table 2 TS2 row 5411
+IR-S-43-Hp,IR-S43,SAMN38511372,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000122,0,confirmed public WGS,Table 1 New row 114; Table 2 TS2 row 5412
+IR-S-45,IR-S45,SAMN38511347,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000097,1,confirmed public WGS,Table 1 New row 89; Table 2 TS2 row 5413
+IR-S-47-Hp,IR-S47,SAMN38511382,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000132,0,confirmed public WGS,Table 1 New row 124; Table 2 TS2 row 5414
+IR-S-49-Hp,IR-S49,SAMN38511324,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000074,0,confirmed public WGS,Table 1 New row 66; Table 2 TS2 row 5415
+IR-S-50-Hp,IR-S50,SAMN38511487,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000237,0,confirmed public WGS,Table 1 New row 229; Table 2 TS2 row 5416
+IR-S-54-Hp,IR-S54,SAMN38511326,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000076,0,confirmed public WGS,Table 1 New row 68; Table 2 TS2 row 5417
+IR-S-57-Hp,IR-S57,SAMN38511315,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000065,0,confirmed public WGS,Table 1 New row 57; Table 2 TS2 row 5418
+IR-S-5-Hp,IR-S5,SAMN38511396,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000146,0,confirmed public WGS,Table 1 New row 138; Table 2 TS2 row 5419
+IR-S-61,IR-S61,SAMN38511434,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000184,1,confirmed public WGS,Table 1 New row 176; Table 2 TS2 row 5420
+IR-S-65-Hp,IR-S65,SAMN38511263,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000013,0,confirmed public WGS,Table 1 New row 5; Table 2 TS2 row 5421
+IR-S-66-Hp,IR-S66,SAMN38511287,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000037,0,confirmed public WGS,Table 1 New row 29; Table 2 TS2 row 5422
+IR-S-67-Hp,IR-S67,SAMN38511490,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000240,0,confirmed public WGS,Table 1 New row 232; Table 2 TS2 row 5423
+IR-S-6-Hp,IR-S6,SAMN38511355,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000105,0,confirmed public WGS,Table 1 New row 97; Table 2 TS2 row 5424
+IR-S-73-Hp,IR-S73,SAMN38511469,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000219,0,confirmed public WGS,Table 1 New row 211; Table 2 TS2 row 5425
+IR-S-75-Hp,IR-S75,SAMN38511323,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000073,0,confirmed public WGS,Table 1 New row 65; Table 2 TS2 row 5426
+IR-S-78-Hp,IR-S78,SAMN38511486,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000236,0,confirmed public WGS,Table 1 New row 228; Table 2 TS2 row 5427
+IR-S-79,IR-S79,SAMN38511452,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000202,1,confirmed public WGS,Table 1 New row 194; Table 2 TS2 row 5428
+IR-S-7-Hp,IR-S7,SAMN38511451,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000201,0,confirmed public WGS,Table 1 New row 193; Table 2 TS2 row 5429
+IR-S-80,IR-S80,SAMN38511442,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000192,1,confirmed public WGS,Table 1 New row 184; Table 2 TS2 row 5430
+IR-S-84,IR-S84,SAMN38511438,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000188,1,confirmed public WGS,Table 1 New row 180; Table 2 TS2 row 5431
+IR-S-85-Hp,IR-S85,SAMN38511418,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000168,0,confirmed public WGS,Table 1 New row 160; Table 2 TS2 row 5432
+IR-S-91-Hp,IR-S91,SAMN38511308,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000058,0,confirmed public WGS,Table 1 New row 50; Table 2 TS2 row 5433
+IR-S-97-Hp,IR-S97,SAMN38511481,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000231,0,confirmed public WGS,Table 1 New row 223; Table 2 TS2 row 5434
+IR-S-99-Hp,IR-S99,SAMN38511366,,,PRJNA1034282,First reported in this study,Included in final dataset,IRHP000116,0,confirmed public WGS,Table 1 New row 108; Table 2 TS2 row 5435
+IRANL104,IRANL104,SAMN17865067,GCA_024411935.1,,PRJNA479414,Public,Included in final dataset and used as donor,IRHP000001,1,confirmed public WGS,Table 1 Public row 1833; Table 2 TS2 row 6205
+IRANL110,IRANL110,SAMN17865068,GCA_024411915.1,,PRJNA479414,Public,Included in final dataset and used as donor,IRHP000002,1,confirmed public WGS,Table 1 Public row 1834; Table 2 TS2 row 6206
+IRANL112_91,IRANL112-91,SAMN17865069,GCA_024411895.1,,PRJNA479414,Public,Included in final dataset and used as donor,IRHP000003,1,confirmed public WGS,Table 1 Public row 1785; Table 2 TS2 row 6207
+IRANL124_91,IRANL124-91,SAMN17865070,GCA_024411855.1,,PRJNA479414,Public,Included in final dataset and used as donor,IRHP000004,1,confirmed public WGS,Table 1 Public row 1784; Table 2 TS2 row 6208
+IRANL125,IRANL125,SAMN17865071,GCA_024411875.1,,PRJNA479414,Public,Included in final dataset and used as donor,IRHP000005,1,confirmed public WGS,Table 1 Public row 1835; Table 2 TS2 row 6209
+IRANL133_91,IRANL133-91,SAMN17865072,GCA_024411835.1,,PRJNA479414,Public,Included in final dataset and used as donor,IRHP000006,1,confirmed public WGS,Table 1 Public row 1783; Table 2 TS2 row 6210
+IRANL97,IRANL97,SAMN17865073,GCA_024411815.1,,PRJNA479414,Public,Included in final dataset and used as donor,IRHP000007,1,confirmed public WGS,Table 1 Public row 1836; Table 2 TS2 row 6211
+IR-HC-168,IR-HC168,SAMN38511375,,,PRJNA1034282,First reported in this study,Discarded as redundant,IRHP000125,1,confirmed public WGS,Table 1 New row 117; Table 2 TS2 row 8894
+IR-173,IR-173,SAMN38511409,,,PRJNA1034282,First reported in this study,Discarded as redundant,IRHP000159,1,confirmed public WGS,Table 1 New row 151; Table 2 TS2 row 8895
+IR-OC-192,IR-OC192,SAMN38511388,,,PRJNA1034282,First reported in this study,Discarded as redundant,IRHP000138,1,confirmed public WGS,Table 1 New row 130; Table 2 TS2 row 8896
+IR-19-A-Hp,IR-19A-Hp,SAMN38511373,,,PRJNA1034282,First reported in this study,Discarded as redundant,IRHP000123,0,confirmed public WGS,Table 1 New row 115; Table 2 TS2 row 8897
+IR-22-A-Hp,IR-22A-Hp,SAMN38511384,,,PRJNA1034282,First reported in this study,Discarded as redundant,IRHP000134,0,confirmed public WGS,Table 1 New row 126; Table 2 TS2 row 8898
+IR-46-C-Hp,IR-46C-Hp,SAMN38511292,,,PRJNA1034282,First reported in this study,Discarded as redundant,IRHP000042,0,confirmed public WGS,Table 1 New row 34; Table 2 TS2 row 8899
+IR-46-A,IR-46A,SAMN38511296,,,PRJNA1034282,First reported in this study,Discarded as redundant,IRHP000046,1,confirmed public WGS,Table 1 New row 38; Table 2 TS2 row 8900
+IR-52-B-Hp,IR-52B-Hp,SAMN38511406,,,PRJNA1034282,First reported in this study,Discarded as redundant,IRHP000156,0,confirmed public WGS,Table 1 New row 148; Table 2 TS2 row 8901
+IR-58-C-Hp,IR-58C-Hp,SAMN38511328,,,PRJNA1034282,First reported in this study,Discarded as redundant,IRHP000078,0,confirmed public WGS,Table 1 New row 70; Table 2 TS2 row 8902
+IR-72-B,IR-72B,SAMN38511390,,,PRJNA1034282,First reported in this study,Discarded as redundant,IRHP000140,1,confirmed public WGS,Table 1 New row 132; Table 2 TS2 row 8903
+IR-HC-114,IR-HC114,SAMN41503803,,,PRJNA1034282,First reported in this study,Discarded for LQ,IRHP000304,0,confirmed public WGS,Table 1 New row 239; Table 2 TS2 row 8904
+IR-HC-164,IR-HC164,SAMN38511276,,,PRJNA1034282,First reported in this study,Discarded as redundant,IRHP000026,1,confirmed public WGS,Table 1 New row 18; Table 2 TS2 row 8905
+IR-HC-172-Hp,IR-HC172-Hp,SAMN38511364,,,PRJNA1034282,First reported in this study,Discarded as redundant,IRHP000114,0,confirmed public WGS,Table 1 New row 106; Table 2 TS2 row 8906
+IR-HC-173,IR-HC173,SAMN41503815,,,PRJNA1034282,First reported in this study,Discarded for LQ,IRHP000316,0,confirmed public WGS,Table 1 New row 244; Table 2 TS2 row 8907
+IR-OC-1046,IR-OC1046,SAMN38511291,,,PRJNA1034282,First reported in this study,Discarded as redundant,IRHP000041,1,confirmed public WGS,Table 1 New row 33; Table 2 TS2 row 8908
+IR-HC-180,IR-HC180,SAMN41503793,,,PRJNA1034282,First reported in this study,Discarded for LQ,IRHP000294,0,confirmed public WGS,Table 1 New row 238; Table 2 TS2 row 8909
+IR-OC-1051,IR-OC1051,SAMN38511456,,,PRJNA1034282,First reported in this study,Discarded as redundant,IRHP000206,1,confirmed public WGS,Table 1 New row 198; Table 2 TS2 row 8910
+IR-HC-236,IR-HC236,SAMN38511371,,,PRJNA1034282,First reported in this study,Discarded as redundant,IRHP000121,1,confirmed public WGS,Table 1 New row 113; Table 2 TS2 row 8911
+IR-OC-1031,IR-OC1031,SAMN41503819,,,PRJNA1034282,First reported in this study,Discarded for LQ,IRHP000320,0,confirmed public WGS,Table 1 New row 247; Table 2 TS2 row 8912
+IR-OC-232,IR-OC232,SAMN38511307,,,PRJNA1034282,First reported in this study,Discarded as redundant,IRHP000057,1,confirmed public WGS,Table 1 New row 49; Table 2 TS2 row 8913
+IR-OC-237,IR-OC237,SAMN38511431,,,PRJNA1034282,First reported in this study,Discarded as redundant,IRHP000181,1,confirmed public WGS,Table 1 New row 173; Table 2 TS2 row 8914
+IR-OC-273,IR-OC273,SAMN38511464,,,PRJNA1034282,First reported in this study,Discarded as redundant,IRHP000214,1,confirmed public WGS,Table 1 New row 206; Table 2 TS2 row 8915
+IR-OC-314,IR-OC314,SAMN41503805,,,PRJNA1034282,First reported in this study,Discarded for LQ,IRHP000306,0,confirmed public WGS,Table 1 New row 241; Table 2 TS2 row 8916
+IR-OC-557,IR-OC557,SAMN41503804,,,PRJNA1034282,First reported in this study,Discarded for LQ,IRHP000305,0,confirmed public WGS,Table 1 New row 240; Table 2 TS2 row 8917
+IR-OC-664,IR-OC664,SAMN38511378,,,PRJNA1034282,First reported in this study,Discarded as redundant,IRHP000128,1,confirmed public WGS,Table 1 New row 120; Table 2 TS2 row 8918
+IR-OC-793,IR-OC793,SAMN38511476,,,PRJNA1034282,First reported in this study,Discarded as redundant,IRHP000226,1,confirmed public WGS,Table 1 New row 218; Table 2 TS2 row 8919
